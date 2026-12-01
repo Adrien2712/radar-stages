@@ -5836,7 +5836,7 @@
 "key": "1781",
 "level": "B",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -20738,42 +20738,6 @@
 "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Raleigh-NC/Leasing-Summer-2027-Internship---Raleigh--NC_REQ539937",
 "via": "YourFinanceJob · Summer internships"
 },
-"45e64422b44fb800": {
-"category": "Private Equity",
-"close_checked": true,
-"closed": "2026-11-01T20:28:48+00:00",
-"company": "KKR",
-"cycle": "Summer",
-"details": {
-"country": "États-Unis",
-"documents": [
-"Relevés de notes"
-],
-"duration": "10 sem.",
-"grad_years": [
-2027,
-2028
-],
-"start": "2027-06",
-"team": "Private Equity"
-},
-"details_tried": true,
-"first_seen": "2026-10-13T00:35:06+00:00",
-"hq": "New York",
-"id": "45e64422b44fb800",
-"key": "staged-6149022004",
-"level": "A",
-"location": "Boston",
-"missing": 3,
-"posted": "2026-10-12",
-"region": "New York / US",
-"seed": false,
-"skey": "KKR#greenhouse#staged",
-"source": "greenhouse",
-"tier": "1",
-"title": "2027 Summer Analyst Program - Human Capital",
-"url": "https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6149022004"
-},
 "4602274e667b4d3e": {
 "category": "Banque BB",
 "company": "Goldman Sachs",
@@ -23433,28 +23397,6 @@
 "tier": "2",
 "title": "Assurance - Intern (Summer 2027)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Bermuda/Assurance---Intern--Summer-2027-_758858WD"
-},
-"4e786a2bd31618fd": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T20:28:48+00:00",
-"company": "Morgan Stanley",
-"cycle": "Summer",
-"first_seen": "2026-10-05T12:21:45+00:00",
-"hq": "New York",
-"id": "4e786a2bd31618fd",
-"key": "20853",
-"level": "B",
-"location": "",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": true,
-"skey": "Morgan Stanley#oleeo#morganstanley",
-"source": "oleeo",
-"tier": "1",
-"title": "2027 Operations Summer Analyst Program (Baltimore)",
-"url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/20853-2027-Operations-Summer-Analyst-Program-Baltimore/en-GB"
 },
 "4e79495a8f7fd3e5": {
 "category": "Banque BB",
@@ -46064,29 +46006,6 @@
 "title": "Stage - Transfer Pricing - Roma [TAX]",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Rome/Stage---Transfer-Pricing---Roma--TAX-_776731WD-1"
 },
-"99f2e9e778eb431e": {
-"category": "Banque BB",
-"close_checked": true,
-"closed": "2026-11-01T20:28:48+00:00",
-"company": "Goldman Sachs",
-"cycle": "Summer",
-"details": {},
-"first_seen": "2026-10-05T11:47:54+00:00",
-"hq": "New York",
-"id": "99f2e9e778eb431e",
-"key": "183360_GS_CAMPUS",
-"level": "A",
-"location": "Santiago",
-"missing": 3,
-"posted": null,
-"region": "Autre / NC",
-"seed": true,
-"skey": "Goldman Sachs#goldman#",
-"source": "goldman",
-"tier": "1",
-"title": "2027 | Americas | Santiago | Investment Banking | Summer Analyst",
-"url": "https://higher.gs.com/roles/183360"
-},
 "99fb25ea70d56fd8": {
 "category": "Boutique M&A",
 "closed": "2026-11-24T17:57:47+00:00",
@@ -67828,6 +67747,32 @@
 "title": "Financial Planner Relationship Intern",
 "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/KIRKLAND-Quebec-Canada/Financial-Planner-Relationship-Intern_R-0000193376-1"
 },
+"df8dfb00b1ad7e82": {
+"category": "Banque BB",
+"company": "Deutsche Bank",
+"cycle": "Off-cycle",
+"details": {
+"start": "2027-01",
+"team": "DCM"
+},
+"details_tried": true,
+"first_seen": "2026-12-01T20:30:52+00:00",
+"hq": "Frankfurt",
+"id": "df8dfb00b1ad7e82",
+"key": "76942",
+"level": "A",
+"location": "Madrid",
+"missing": 0,
+"posted": "2026-12-01",
+"region": "Europe (autre)",
+"seed": true,
+"skey": "Deutsche Bank#beesite#api-deutschebank.beesite.de",
+"source": "beesite",
+"text_saved": true,
+"tier": "1",
+"title": "Offcycle Professional Practice Programme IBCM DCM (Jan-June 2027)",
+"url": "https://careers.db.com/professionals/search-roles/#/professional/job/76942"
+},
 "df9769806f25c958": {
 "category": "Transaction Services",
 "company": "PwC",
@@ -75429,6 +75374,7 @@
 "f83319634c8b9d28": {
 "category": "M&A Mid-Market",
 "close_checked": true,
+"closed": "2026-12-01T20:30:52+00:00",
 "company": "Lincoln International",
 "cycle": "Summer",
 "details": {
@@ -75442,7 +75388,7 @@
 "key": "lincolninternational-8402833",
 "level": "A",
 "location": "Atlanta, GA; Dallas, TX; New York, NY ",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-19",
 "region": "New York / US",
 "seed": true,
@@ -77795,7 +77741,7 @@
 },
 "last_deep": "2026-12-01T19:45:35+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-01T20:15:37+00:00",
+"last_full": "2026-12-01T20:30:52+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -78188,7 +78134,7 @@
 "https://hgcapital.com/join-us": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 78,
+"fails": 79,
 "highlights": [],
 "history": [],
 "lines": [
@@ -79503,7 +79449,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -79511,7 +79457,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79519,7 +79465,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -79528,7 +79474,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -79537,7 +79483,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -79545,7 +79491,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79553,7 +79499,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -79561,7 +79507,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -79570,7 +79516,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -79579,7 +79525,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 64,
 "raw": 52
 },
@@ -79587,7 +79533,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 75,
 "raw": 57
 },
@@ -79595,7 +79541,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 251,
 "raw": 227
 },
@@ -79603,7 +79549,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 730,
 "raw": 246
 },
@@ -79611,7 +79557,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 47,
 "raw": 32
 },
@@ -79619,16 +79565,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 36,
 "raw": 34
 },
 "Bank of America#oleeo#bankcampuscareers": {
-"cooldown_until": "2026-12-01T20:16:43+00:00",
+"cooldown_until": "2026-12-01T21:16:37+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2026-12-01T16:30:53+00:00",
-"fails": 4,
+"fails": 5,
 "last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 125,
 "raw": 33
@@ -79640,21 +79586,21 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 2088,
 "raw": 2043,
-"suspect": 2
+"suspect": 3
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 784,
-"raw": 307
+"raw": 306
 },
 "Barings#workday#barings.wd1/Early_Talent|Barings": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 48,
 "raw": 44
 },
@@ -79662,7 +79608,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -79670,15 +79616,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 203,
-"raw": 154
+"raw": 157
 },
 "Blue Owl#workday#blueowl.wd1/blueowl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 55,
 "raw": 54
 },
@@ -79686,7 +79632,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 146,
 "raw": 127
 },
@@ -79694,7 +79640,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 47,
 "raw": 31
 },
@@ -79702,7 +79648,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 55,
 "raw": 29
 },
@@ -79710,7 +79656,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 46,
 "raw": 41
 },
@@ -79718,7 +79664,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79726,7 +79672,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 77,
 "raw": 58
 },
@@ -79734,7 +79680,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79742,7 +79688,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79753,13 +79699,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 2000,
 "raw": 1999,
-"suspect": 2
+"suspect": 3
 },
 "Clipperton#workable#clipperton": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -79767,7 +79713,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -79775,7 +79721,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -79783,7 +79729,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79791,7 +79737,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 741,
 "raw": 714
 },
@@ -79799,15 +79745,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 572,
-"raw": 558
+"raw": 559
 },
 "Deutsche Bank#workday#db.wd3/DBWebsite": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1201,
 "raw": 609
 },
@@ -79815,7 +79761,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -79823,7 +79769,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 17,
 "raw": 15
 },
@@ -79831,7 +79777,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 29,
 "raw": 25
 },
@@ -79839,7 +79785,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 126,
 "raw": 49
 },
@@ -79847,7 +79793,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -79855,7 +79801,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -79863,7 +79809,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 150,
 "raw": 90
 },
@@ -79871,7 +79817,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -79879,7 +79825,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 232,
 "raw": 173
 },
@@ -79887,7 +79833,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -79895,7 +79841,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 62,
 "raw": 56
 },
@@ -79903,7 +79849,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 50,
 "raw": 49
 },
@@ -79911,7 +79857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 40,
 "raw": 32
 },
@@ -79919,7 +79865,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79928,7 +79874,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -79937,7 +79883,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 52,
 "raw": 44
 },
@@ -79945,7 +79891,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 77,
 "raw": 77
 },
@@ -79953,15 +79899,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 19,
-"raw": 12
+"raw": 11
 },
 "Houlihan Lokey#workday#hl.wd1/Campus|Corporate": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 86,
 "raw": 78
 },
@@ -79969,7 +79915,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 22,
 "raw": 19
 },
@@ -79977,7 +79923,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79985,7 +79931,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 777,
 "raw": 360
 },
@@ -79996,13 +79942,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 5000,
 "raw": 4999,
-"suspect": 2
+"suspect": 3
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 84,
 "raw": 54
 },
@@ -80010,7 +79956,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -80018,7 +79964,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 202,
 "raw": 195
 },
@@ -80026,7 +79972,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -80034,7 +79980,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80045,13 +79991,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 627,
 "raw": 571,
-"suspect": 2
+"suspect": 3
 },
 "L Catterton#workday#lcatterton.wd501/External_Career_Site": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80059,7 +80005,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 54,
 "raw": 36
 },
@@ -80067,7 +80013,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 85,
 "raw": 48
 },
@@ -80075,7 +80021,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 137,
 "raw": 84
 },
@@ -80083,7 +80029,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 137,
 "raw": 84
 },
@@ -80091,7 +80037,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -80099,7 +80045,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -80107,7 +80053,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 71,
 "raw": 60
 },
@@ -80115,7 +80061,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 116,
 "raw": 102
 },
@@ -80123,7 +80069,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 707,
 "raw": 494
 },
@@ -80131,7 +80077,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 122,
 "raw": 113
 },
@@ -80139,7 +80085,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -80147,7 +80093,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 38,
 "raw": 27
 },
@@ -80155,7 +80101,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -80163,7 +80109,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80171,7 +80117,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 94,
 "raw": 89
 },
@@ -80179,7 +80125,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 37,
 "raw": 20
 },
@@ -80187,7 +80133,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 61,
 "raw": 51
 },
@@ -80195,7 +80141,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 40,
 "raw": 35
 },
@@ -80203,7 +80149,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 10,
 "raw": 7
 },
@@ -80211,7 +80157,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 56,
 "raw": 41
 },
@@ -80219,7 +80165,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 54,
 "raw": 51
 },
@@ -80227,7 +80173,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -80235,7 +80181,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -80243,7 +80189,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 8,
 "raw": 3
 },
@@ -80251,7 +80197,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -80259,7 +80205,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 57,
 "raw": 57
 },
@@ -80270,13 +80216,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1374,
 "raw": 1225,
-"suspect": 2
+"suspect": 3
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 71,
 "raw": 15
 },
@@ -80284,7 +80230,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -80292,15 +80238,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 42,
-"raw": 39
+"raw": 40
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCGLOBAL1": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 872,
 "raw": 436
 },
@@ -80308,7 +80254,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -80316,7 +80262,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 11,
 "raw": 6
 },
@@ -80324,7 +80270,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -80332,7 +80278,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 122,
 "raw": 110
 },
@@ -80343,13 +80289,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1177,
 "raw": 912,
-"suspect": 2
+"suspect": 3
 },
 "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -80357,7 +80303,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -80365,7 +80311,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -80373,7 +80319,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -80381,7 +80327,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 65,
 "raw": 64
 },
@@ -80389,7 +80335,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 126,
 "raw": 106
 },
@@ -80397,7 +80343,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -80405,15 +80351,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1901,
-"raw": 813
+"raw": 814
 },
 "TPG#greenhouse#tpgcareers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -80421,7 +80367,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 76,
 "raw": 69
 },
@@ -80429,7 +80375,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -80437,7 +80383,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -80445,7 +80391,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 39,
 "raw": 30
 },
@@ -80453,7 +80399,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 441,
 "raw": 281
 },
@@ -80461,7 +80407,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -80469,7 +80415,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80480,13 +80426,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1728,
 "raw": 1206,
-"suspect": 2
+"suspect": 3
 },
 "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:15:37+00:00",
+"last_ok": "2026-12-01T20:30:52+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
