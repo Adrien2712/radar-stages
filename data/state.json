@@ -2522,6 +2522,7 @@
 "070a6560a886c3ee": {
 "category": "Investisseur institutionnel",
 "close_checked": true,
+"closed": "2026-12-01T20:15:37+00:00",
 "company": "BlackRock",
 "cycle": "Summer",
 "details": {
@@ -2538,7 +2539,7 @@
 "key": "11986",
 "level": "B",
 "location": "",
-"missing": 2,
+"missing": 3,
 "posted": null,
 "region": "Autre / NC",
 "seed": true,
@@ -5826,6 +5827,7 @@
 },
 "147d082b3410ef90": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Jefferies",
 "cycle": "Stage",
 "first_seen": "2026-10-20T18:55:56+00:00",
@@ -5834,7 +5836,7 @@
 "key": "1781",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -75440,7 +75442,7 @@
 "key": "lincolninternational-8402833",
 "level": "A",
 "location": "Atlanta, GA; Dallas, TX; New York, NY ",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-19",
 "region": "New York / US",
 "seed": true,
@@ -77793,7 +77795,7 @@
 },
 "last_deep": "2026-12-01T19:45:35+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-01T20:01:00+00:00",
+"last_full": "2026-12-01T20:15:37+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -78186,7 +78188,7 @@
 "https://hgcapital.com/join-us": {
 "ats": [],
 "error": "HTTPError: HTTP Error 404: Not Found",
-"fails": 77,
+"fails": 78,
 "highlights": [],
 "history": [],
 "lines": [
@@ -79501,7 +79503,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -79509,7 +79511,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79517,7 +79519,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -79526,7 +79528,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
@@ -79535,7 +79537,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 53,
 "raw": 49
 },
@@ -79543,7 +79545,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -79551,7 +79553,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -79559,7 +79561,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -79568,7 +79570,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -79577,7 +79579,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 64,
 "raw": 52
 },
@@ -79585,7 +79587,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 75,
 "raw": 57
 },
@@ -79593,7 +79595,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 251,
 "raw": 227
 },
@@ -79601,7 +79603,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 730,
 "raw": 246
 },
@@ -79609,7 +79611,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 47,
 "raw": 32
 },
@@ -79617,7 +79619,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 36,
 "raw": 34
 },
@@ -79638,13 +79640,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 2088,
 "raw": 2043,
-"suspect": 1
+"suspect": 2
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 784,
 "raw": 307
 },
@@ -79652,7 +79654,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 48,
 "raw": 44
 },
@@ -79660,7 +79662,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -79668,15 +79670,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 203,
-"raw": 155
+"raw": 154
 },
 "Blue Owl#workday#blueowl.wd1/blueowl": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 55,
 "raw": 54
 },
@@ -79684,7 +79686,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 146,
 "raw": 127
 },
@@ -79692,7 +79694,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 47,
 "raw": 31
 },
@@ -79700,7 +79702,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 55,
 "raw": 29
 },
@@ -79708,15 +79710,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 46,
-"raw": 40
+"raw": 41
 },
 "Capza#smartrecruiters#capza": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79724,7 +79726,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 77,
 "raw": 58
 },
@@ -79732,7 +79734,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -79740,7 +79742,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79751,13 +79753,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 2000,
 "raw": 1999,
-"suspect": 1
+"suspect": 2
 },
 "Clipperton#workable#clipperton": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -79765,7 +79767,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -79773,7 +79775,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -79781,7 +79783,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79789,7 +79791,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 741,
 "raw": 714
 },
@@ -79797,7 +79799,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 572,
 "raw": 558
 },
@@ -79805,15 +79807,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1201,
-"raw": 608
+"raw": 609
 },
 "Ducera Partners#greenhouse#ducerapartners|ducerapartnerscampus": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -79821,7 +79823,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 17,
 "raw": 15
 },
@@ -79829,7 +79831,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 29,
 "raw": 25
 },
@@ -79837,15 +79839,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 126,
-"raw": 51
+"raw": 49
 },
 "Evercore#smartrecruiters#Wiser|Evercore": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -79853,7 +79855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 11,
 "raw": 11
 },
@@ -79861,7 +79863,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 150,
 "raw": 90
 },
@@ -79869,7 +79871,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -79877,7 +79879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 232,
 "raw": 173
 },
@@ -79885,7 +79887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 34,
 "raw": 33
 },
@@ -79893,7 +79895,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 62,
 "raw": 56
 },
@@ -79901,15 +79903,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 50,
-"raw": 50
+"raw": 49
 },
 "Gunvor#workday#gunvor.wd3/Gunvor_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 40,
 "raw": 32
 },
@@ -79917,7 +79919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -79926,7 +79928,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -79935,15 +79937,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 52,
-"raw": 45
+"raw": 44
 },
 "HarbourVest#workday#harbourvest.wd5/HVP": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 77,
 "raw": 77
 },
@@ -79951,7 +79953,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 19,
 "raw": 12
 },
@@ -79959,7 +79961,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 86,
 "raw": 78
 },
@@ -79967,7 +79969,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 22,
 "raw": 19
 },
@@ -79975,7 +79977,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -79983,7 +79985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 777,
 "raw": 360
 },
@@ -79994,21 +79996,21 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 5000,
 "raw": 4999,
-"suspect": 1
+"suspect": 2
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 84,
-"raw": 55
+"raw": 54
 },
 "KKR#greenhouse#staged": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -80016,7 +80018,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 202,
 "raw": 195
 },
@@ -80024,7 +80026,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -80032,7 +80034,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80043,13 +80045,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 627,
 "raw": 571,
-"suspect": 1
+"suspect": 2
 },
 "L Catterton#workday#lcatterton.wd501/External_Career_Site": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80057,7 +80059,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 54,
 "raw": 36
 },
@@ -80065,7 +80067,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 85,
 "raw": 48
 },
@@ -80073,7 +80075,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 137,
 "raw": 84
 },
@@ -80081,7 +80083,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 137,
 "raw": 84
 },
@@ -80089,7 +80091,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -80097,7 +80099,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -80105,7 +80107,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 71,
 "raw": 60
 },
@@ -80113,7 +80115,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 116,
 "raw": 102
 },
@@ -80121,7 +80123,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 707,
 "raw": 494
 },
@@ -80129,7 +80131,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 122,
 "raw": 113
 },
@@ -80137,7 +80139,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -80145,7 +80147,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 38,
 "raw": 27
 },
@@ -80153,7 +80155,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -80161,7 +80163,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80169,7 +80171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 94,
 "raw": 89
 },
@@ -80177,7 +80179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 37,
 "raw": 20
 },
@@ -80185,7 +80187,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 61,
 "raw": 51
 },
@@ -80193,7 +80195,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 40,
 "raw": 35
 },
@@ -80201,7 +80203,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 10,
 "raw": 7
 },
@@ -80209,7 +80211,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 56,
 "raw": 41
 },
@@ -80217,7 +80219,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 54,
 "raw": 51
 },
@@ -80225,7 +80227,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -80233,7 +80235,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 15,
 "raw": 4
 },
@@ -80241,7 +80243,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 8,
 "raw": 3
 },
@@ -80249,7 +80251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -80257,7 +80259,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 57,
 "raw": 57
 },
@@ -80268,13 +80270,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1374,
 "raw": 1225,
-"suspect": 1
+"suspect": 2
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 71,
 "raw": 15
 },
@@ -80282,7 +80284,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 3,
 "raw": 3
 },
@@ -80290,7 +80292,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 42,
 "raw": 39
 },
@@ -80298,7 +80300,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 872,
 "raw": 436
 },
@@ -80306,7 +80308,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -80314,7 +80316,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 11,
 "raw": 6
 },
@@ -80322,7 +80324,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -80330,7 +80332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 122,
 "raw": 110
 },
@@ -80341,13 +80343,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1177,
 "raw": 912,
-"suspect": 1
+"suspect": 2
 },
 "Scotiabank#rss#https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -80355,7 +80357,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -80363,7 +80365,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -80371,7 +80373,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -80379,7 +80381,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 65,
 "raw": 64
 },
@@ -80387,7 +80389,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 126,
 "raw": 106
 },
@@ -80395,7 +80397,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -80403,15 +80405,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1901,
-"raw": 812
+"raw": 813
 },
 "TPG#greenhouse#tpgcareers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -80419,7 +80421,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 76,
 "raw": 69
 },
@@ -80427,7 +80429,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -80435,7 +80437,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -80443,7 +80445,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 39,
 "raw": 30
 },
@@ -80451,15 +80453,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 441,
-"raw": 282
+"raw": 281
 },
 "Warburg Pincus#greenhouse#warburgpincusllc": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -80467,7 +80469,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80478,13 +80480,13 @@
 "last_ok": "2026-12-01T19:45:35+00:00",
 "max_raw": 1728,
 "raw": 1206,
-"suspect": 1
+"suspect": 2
 },
 "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-01T20:01:00+00:00",
+"last_ok": "2026-12-01T20:15:37+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
