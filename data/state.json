@@ -4458,7 +4458,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-legal-operations_117631.aspx",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -17427,7 +17427,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-12-month-internship-compliance-surveillance_117639.aspx",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -78942,7 +78942,7 @@
 "last_deep": "2026-12-02T22:45:35+00:00",
 "last_deep_boards": "2026-12-02T21:01:04+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-02T23:01:02+00:00",
+"last_full": "2026-12-02T23:15:35+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -80366,10 +80366,23 @@
 "Applications for our Insight Programs open from 1st September. We recruit on a rolling basis and therefore",
 "advise you to apply as soon as possible, and in advance of the application deadline specified on the vacancy."
 ],
-"history": [],
+"history": [
+{
+"added": [
+"Nomura has three Spring Internship Insight Programs designed to help 1st",
+"The Discover Nomura Program offers 2-day classroom based insights across our Investment Banking and Global Markets divisions. The program runs in April in London and is open for all applicants via our website."
+],
+"at": "2026-12-02T23:15:35+00:00",
+"removed": [
+"Nomura has two Spring Internship Insight Programs designed to help 1st",
+"Pending performance, after your 4 days with Nomura, you will have the opportunity to be fast tracked for a 2026 summer internship program interviews."
+]
+}
+],
+"last_change": "2026-12-02T23:15:35+00:00",
 "lines": [
 "Insight Programs (EMEA only)",
-"Nomura has two Spring Internship Insight Programs designed to help 1st",
+"Nomura has three Spring Internship Insight Programs designed to help 1st",
 "developing talent from an early stage",
 "pipeline for our summer internships",
 "Applications for our Insight Programs open from 1st of September. We",
@@ -80378,7 +80391,7 @@
 "close a vacancy ahead of the initially stated deadline if all spots on the",
 "Which Insight Program am I eligible to apply to?",
 "Pending performance you will have the opportunity to be fast tracked for a 2026 summer internship program interviews.",
-"Pending performance, after your 4 days with Nomura, you will have the opportunity to be fast tracked for a 2026 summer internship program interviews.",
+"The Discover Nomura Program offers 2-day classroom based insights across our Investment Banking and Global Markets divisions. The program runs in April in London and is open for all applicants via our website.",
 "Applications for our Insight Programs open from 1st September. We recruit on a rolling basis and therefore",
 "advise you to apply as soon as possible, and in advance of the application deadline specified on the vacancy.",
 "Globally Run Internship Programs",
@@ -80400,7 +80413,7 @@
 },
 "https://www.oddo-bhf.com/fr/carrieres": {
 "ats": [],
-"error": "page vide (contenu chargé en JavaScript ?)",
+"error": "TimeoutError: The read operation timed out",
 "fails": 99,
 "highlights": [],
 "history": [],
@@ -80664,7 +80677,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80672,7 +80685,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -80725,7 +80738,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -80733,7 +80746,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -80761,6 +80774,7 @@
 "raw": 57
 },
 "Ares Management#workday#aresmgmt.wd1/External": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:16:20+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -80772,6 +80786,7 @@
 "raw": 227
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:11:20+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -80795,6 +80810,7 @@
 "raw": 32
 },
 "Bain Capital#workday#baincapital.wd1/External_Public": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:02:20+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -80809,11 +80825,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 125,
 "raw": 30
 },
 "Bank of America#workday#ghr.wd1/lateral-emea|Lateral-US": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:46:02+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -80826,6 +80843,7 @@
 "suspect": 1
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:50:02+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -80851,11 +80869,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 39,
 "raw": 36
 },
 "Blackstone#workday#blackstone.wd1/Blackstone_Campus_Careers|Blackstone_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:59:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -80878,6 +80897,7 @@
 "raw": 55
 },
 "Brookfield#workday#brookfield.wd5/brookfield": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:59:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -80925,7 +80945,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80955,11 +80975,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
 "Citi#workday#citi.wd5/2": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:03:20+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -80975,7 +80996,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -80983,7 +81004,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -80991,7 +81012,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -80999,7 +81020,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81007,7 +81028,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 741,
 "raw": 718
 },
@@ -81015,11 +81036,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 572,
 "raw": 565
 },
 "Deutsche Bank#workday#db.wd3/DBWebsite": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:46:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81034,7 +81056,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -81042,7 +81064,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -81050,7 +81072,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 29,
 "raw": 26
 },
@@ -81058,7 +81080,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 126,
 "raw": 52
 },
@@ -81066,7 +81088,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -81082,7 +81104,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 150,
 "raw": 89
 },
@@ -81090,7 +81112,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -81098,7 +81120,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 232,
 "raw": 157
 },
@@ -81117,11 +81139,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 62,
 "raw": 57
 },
 "Guggenheim Partners#workday#guggenheim.wd1/Guggenheim_Careers_Campus|Guggenheim_Undergraduate_Programs|Guggenheim_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:11:20+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81147,7 +81170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81155,7 +81178,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -81219,11 +81242,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
 "ING#workday#ing.wd3/ICSGBLCOR|ICSFRADIR": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:58:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81238,16 +81262,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 5000,
-"raw": 1206,
+"raw": 1207,
 "raw_deep": 5000
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -81255,7 +81279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -81263,7 +81287,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 202,
 "raw": 194
 },
@@ -81271,7 +81295,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -81287,6 +81311,7 @@
 "raw": 0
 },
 "KeyBanc Capital Markets#workday#keybank.wd5/External_Career_Site": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:51:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81313,7 +81338,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -81322,7 +81347,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -81331,7 +81356,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -81340,7 +81365,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -81349,7 +81374,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -81357,7 +81382,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -81376,11 +81401,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 116,
 "raw": 104
 },
 "MUFG#workday#mufgub.wd3/MUFG-Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:52:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81392,6 +81418,7 @@
 "raw": 491
 },
 "Mizuho#workday#mizuho.wd1/mizuhoamericas": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:48:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81406,11 +81433,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 37,
 "raw": 16
 },
 "Moelis & Company#workday#moelis.wd1/University-Hires|Experienced-Hires": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:01:20+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -81425,7 +81453,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 138,
 "raw": 59
 },
@@ -81441,6 +81469,7 @@
 "raw": 1
 },
 "Neuberger Berman#workday#nb.wd1/NBCareers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:50:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81455,7 +81484,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 37,
 "raw": 11
 },
@@ -81485,7 +81514,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 10,
 "raw": 7
 },
@@ -81515,7 +81544,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -81523,7 +81552,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -81542,7 +81571,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -81558,6 +81587,7 @@
 "raw": 56
 },
 "PwC#workday#pwc.wd3/Global_Campus_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:15:20+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81584,7 +81614,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -81601,6 +81631,7 @@
 "raw": 40
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCGLOBAL1": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:54:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81615,7 +81646,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -81634,11 +81665,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 33,
 "raw": 16
 },
 "Rothschild & Co#workday#rothschildandco.wd3/Rothschildandco_Interns|Rothschildandco_Lateral": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:00:02+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -81650,6 +81682,7 @@
 "raw": 110
 },
 "Santander CIB#workday#santander.wd3/SantanderCareers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:56:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81665,26 +81698,26 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
 "Sixth Street#workday#sixthstreet.wd1/sixthstreetcareers": {
-"cooldown_until": "2026-12-02T23:03:48+00:00",
+"cooldown_until": "2026-12-03T03:29:57+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-02T19:01:13+00:00",
-"fails": 3,
+"fails": 4,
 "last_ok": "2026-12-02T18:45:41+00:00",
 "max_raw": 20,
-"n429": 3,
+"n429": 4,
 "raw": 20
 },
 "Solomon Partners#greenhouse#solomonpartnersprofessionals": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -81692,7 +81725,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -81700,7 +81733,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 65,
 "raw": 63
 },
@@ -81708,7 +81741,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 126,
 "raw": 105
 },
@@ -81716,11 +81749,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 68,
 "raw": 12
 },
 "TD Securities#workday#td.wd3/TD_Bank_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T02:21:50+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -81735,11 +81769,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 21,
 "raw": 11
 },
 "Trafigura#workday#trafigura.wd3/TrafiguraCareerSite": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:51:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81765,7 +81800,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -81773,7 +81808,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 39,
 "raw": 31
 },
@@ -81793,7 +81828,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -81801,11 +81836,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
 "Wells Fargo#workday#wf.wd1/WellsFargoJobs": {
+"alerted": true,
 "cooldown_until": "2026-12-03T01:55:02+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -81821,7 +81857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T23:01:02+00:00",
+"last_ok": "2026-12-02T23:15:35+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
