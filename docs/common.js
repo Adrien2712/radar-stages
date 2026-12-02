@@ -135,7 +135,17 @@ async function initStore() {
   }
   try { [CONTACTS, NOTE, PREFS] = await Promise.all([Store.contacts(), Store.notebook(), Store.prefs()]); } catch (e) { console.error(e); }
   PREFS = PREFS || {};
+  if (!PREFS.followSeeded) {  // the big names are followed from the start (unfollow any of them on its page)
+    const now = new Date().toISOString(), firms = (DATA && DATA.firms) || null;
+    const seed = DEFAULT_FOLLOW.filter(n => !firms || firms[n]);
+    PREFS = {...PREFS, followSeeded: now, follow: {...Object.fromEntries(seed.map(n => [n, now])), ...(PREFS.follow || {})}};
+    try { await Store.savePrefs(PREFS); } catch (e) { console.error(e); }
+  }
 }
+const DEFAULT_FOLLOW = ["J.P. Morgan", "Goldman Sachs", "Morgan Stanley", "Bank of America", "Citi", "Barclays", "Deutsche Bank",
+  "BNP Paribas", "Crédit Agricole CIB", "Société Générale", "Natixis CIB",
+  "Lazard", "Rothschild & Co", "Evercore", "Centerview Partners", "PJT Partners", "Perella Weinberg Partners", "Messier & Associés",
+  "Ardian", "KKR", "Blackstone", "Apollo", "Eurazeo", "PAI Partners"];
 function loginBox() {
   if (!SB) return `<div class="notice">Pour l'instant, tout est enregistré <b>dans ce navigateur</b>.</div>`;
   if (USER) return `<div class="notice"><span class="live" style="margin:0"><span class="dot"></span>synchronisé</span><span>Connecté (${esc(USER.email)}) : tes données sont privées et synchronisées entre tes appareils.</span><span class="spacer"></span><a class="link" data-logout>Se déconnecter</a></div>`;
@@ -376,3 +386,26 @@ document.addEventListener("click", async e => {
 });
 document.addEventListener("input", e => { if (e.target.matches && e.target.matches("textarea[data-limit]")) countChars(e.target); });
 document.addEventListener("toggle", e => { if (e.target.matches && e.target.matches(".tools-fold") && e.target.open) { e.target.querySelectorAll("textarea[data-limit]").forEach(countChars); fitText(e.target); } }, true);
+
+/* ============================================================ motion: cards rise in, big figures count up */
+const REDUCED = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+function countUp(el) {
+  const m = el.textContent.trim().match(/^(\d+)(.*)$/);
+  if (!m || REDUCED) return;
+  const end = +m[1], rest = m[2], t0 = performance.now(), dur = 700;
+  if (end < 2) return;
+  const step = t => { const p = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.round(end * e) + rest; if (p < 1) requestAnimationFrame(step); };
+  el.textContent = "0" + rest; requestAnimationFrame(step);
+}
+function animateIn(root) {
+  if (!root || REDUCED) return;
+  const items = root.querySelectorAll(".fig,.block,.dom,.rows > .row,.firmcard,.linkcard,.firmcat,.kcol,.paper,.facts > div,.toolbar,.panel,details.fold");
+  let i = 0;
+  items.forEach(el => {
+    if (el.closest("details:not([open])") && el.tagName !== "DETAILS") return;
+    el.classList.remove("rise"); void el.offsetWidth;
+    el.style.animationDelay = Math.min(i++, 14) * 28 + "ms"; el.classList.add("rise");
+  });
+  root.querySelectorAll(".fig .n").forEach(countUp);
+}

@@ -295,3 +295,44 @@ select.field.st-1{color:var(--ink)}select.field.st-2,select.field.st-3{color:var
   .firmcards{grid-template-columns:1fr}
   .msg-top .sub{display:none}
 }
+
+/* ---------- motion */
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.rise{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+nav.tabs{position:relative}
+.ink{position:absolute;left:0;top:14px;height:calc(100% - 26px);border-radius:99px;background:var(--card-2);border:1px solid var(--line-2);opacity:0;pointer-events:none;
+  transition:transform .35s cubic-bezier(.2,.7,.2,1),width .35s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.tab{position:relative;z-index:1}
+.tab.on{background:none;border-color:transparent}
+.fig,.dom,.firmcard,.kcard{transition:border-color .2s,background .2s,transform .2s,box-shadow .2s}
+.fig[data-go]:hover,.dom:hover,.firmcard:hover{transform:translateY(-2px);box-shadow:0 10px 26px -14px rgba(0,0,0,.8)}
+.row{transition:background .15s,padding .2s}
+.rows:not(.compact) .row:hover{padding-left:24px}
+.block .row:hover,.fold .row:hover,.compact .row:hover{padding-left:0}
+.btn,.pill,.chip{transition:background .15s,border-color .15s,color .15s,transform .12s}
+.btn:active,.pill:active,.chip:active{transform:scale(.97)}
+.foryou{margin-bottom:18px;background:linear-gradient(160deg,#1c1b17,#141311 60%)}
+@media (prefers-reduced-motion:reduce){.rise{animation:none}.ink{transition:none}.fig,.dom,.firmcard,.row{transition:none;transform:none!important}}
+
+/* ---------- kanban */
+.kanban{display:grid;grid-template-columns:repeat(6,minmax(190px,1fr));gap:12px;overflow-x:auto;padding-bottom:6px;align-items:start}
+.kcol{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;min-height:180px;transition:border-color .15s,background .15s}
+.kcol.over{border-color:var(--ink-2);background:var(--card-2)}
+.kcol-h{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:2px 4px 10px}
+.kcol-h span:first-child::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:8px;background:var(--faint);vertical-align:1px}
+.kcol.st-1 .kcol-h span:first-child::before{background:var(--ink-2)}
+.kcol.st-2 .kcol-h span:first-child::before,.kcol.st-3 .kcol-h span:first-child::before{background:var(--check)}
+.kcol.st-4 .kcol-h span:first-child::before{background:var(--ok)}
+.kcol.st-5 .kcol-h span:first-child::before{background:var(--no)}
+.kcard{background:var(--card-2);border:1px solid var(--line-2);border-radius:11px;padding:11px;margin-bottom:8px;cursor:grab}
+.kcard:hover{border-color:var(--ink-2);transform:translateY(-1px)}
+.kcard.dragging{opacity:.4}
+.kcard-top{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.kcard .logo{width:30px;height:30px;font-size:12px;border-radius:8px}
+.kcard .firm{display:block;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2)}
+.kcard .t{display:block;font-size:13px;line-height:1.35;margin-top:2px;color:var(--ink)}
+.kcard .t:hover,.kcard .firm:hover{color:#fff}
+.kcard-b{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:10px}
+.kst{background:var(--bg);border:1px solid var(--line);border-radius:7px;font-size:11.5px;padding:3px 4px;color:var(--ink-2);max-width:96px}
+.kempty{font-size:12px;color:var(--faint);text-align:center;padding:22px 6px;border:1px dashed var(--line);border-radius:10px}
+@media (max-width:860px){.kanban{grid-template-columns:repeat(6,minmax(200px,78vw))}}

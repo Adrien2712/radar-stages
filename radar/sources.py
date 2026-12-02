@@ -30,7 +30,7 @@ def run_terms(fn, terms, per_term):
     import concurrent.futures as cf
     with cf.ThreadPoolExecutor(3) as ex:
         list(ex.map(lambda t: fn(t, per_term), terms))
-WD_FULL_SCAN_MAX = 400  # below this many postings, fetch the whole board
+WD_FULL_SCAN_MAX = 120  # below this many postings, fetch the whole board (above: keyword searches)
 
 
 def _clean(s):
@@ -121,7 +121,7 @@ def workday(src):
         elif first.get("total", 0) <= WD_FULL_SCAN_MAX:
             collect("", WD_FULL_SCAN_MAX)
         else:
-            run_terms(collect, terms_for(src), 40 if src.get("fast") else 100)
+            run_terms(collect, FAST_TERMS, 40)  # Workday rate-limits: the short list of keywords only
     return list(jobs.values())
 
 

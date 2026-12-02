@@ -10,6 +10,7 @@ import csv
 import hashlib
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -153,6 +154,7 @@ def fingerprint(state):
     for v in s["sources"].values():
         v.pop("last_ok", None)
         v.pop("raw", None)
+        v.pop("raw_deep", None)
         v.pop("suspect", None)
         v.pop("max_raw", None)
     return hashlib.sha1(json.dumps(s, sort_keys=True).encode()).hexdigest()
@@ -246,6 +248,8 @@ def scan(force=None):
     # Mode: every 5 min the ★ firms only ("fast"); every ~15 min everything ("full"); every hour whole boards ("deep")
     full = force in ("full", "deep") or (force != "fast" and minutes_since(state.get("last_full")) >= 14)
     deep = full and (force == "deep" or minutes_since(state.get("last_deep")) >= 55)
+    # whole Workday / Oracle boards: every 6 h only (Workday answers "429 Too Many Requests" when read too often)
+    deep_boards = full and (force == "deep" or minutes_since(state.get("last_deep_boards")) >= 355)
     mode = "deep" if deep else "full" if full else "fast"
     rows = all_sources(companies, state)
     if not full:
@@ -261,13 +265,15 @@ def scan(force=None):
             sk0 = skey(r)
             r["known"] = {j["key"]: {"title": j["title"], "company": j["company"], "location": j.get("location", "")}
                           for j in jobs.values() if j.get("skey") == sk0}
-        if deep and r["source"] in ("workday", "oracle"):
+        if deep_boards and r["source"] in ("workday", "oracle"):
             r["deep"] = True
         if not full:
             r["fast"] = True
         s = state["sources"].get(skey(r), {})
         if s.get("cooldown_until", "") > now:  # backing off after an anti-robot check
             continue
+        if r["source"] == "workday" and r.get("tier") != "1" and minutes_since(s.get("last_ok")) < 40 and not r.get("deep"):
+            continue  # Workday rate-limits: firms outside tier 1 every ~45 min is plenty
         active.append(r)
     print(f"Scan {mode} : {len(active)} sources")
 
@@ -287,21 +293,27 @@ def scan(force=None):
             src["fails"] = min(src.get("fails", 0) + 1, 999)
             src["error"] = payload
             src.setdefault("fail_since", now)
-            pause = 45 if "anti-robot" in payload else 10 if "429" in payload else 0
+            if "429" in payload:  # asked to slow down: 30 min, then 1 h, 2 h, 4 h (+ a few random minutes)
+                src["n429"] = src.get("n429", 0) + 1
+            pause = 45 if "anti-robot" in payload else (30 * 2 ** min(src["n429"] - 1, 3) + random.randint(0, 15)) if "429" in payload else 0
             if pause:  # the site asks us to slow down: skip it for a while instead of insisting
                 src["cooldown_until"] = (datetime.now(timezone.utc) + timedelta(minutes=pause)).replace(microsecond=0).isoformat()
             print(f"  ✗ {name:40s} {payload}")
             continue
-        prev = src.get("raw") or 0
+        rawkey = "raw_deep" if c.get("deep") else "raw"  # whole-board reads vs keyword searches: compare like with like
+        prev = src.get(rawkey) or 0
+        if c["source"] in ("workday", "oracle") and "raw_deep" not in src:
+            prev = 0  # counts from before the 6-hourly whole-board reads: not comparable
         if prev >= 10 and len(payload) < prev * 0.5 and src.get("suspect", 0) < 6 and not c.get("deep"):
             src["suspect"] = src.get("suspect", 0) + 1
             print(f"  ? {name:40s} {len(payload)} offres au lieu de ~{prev}, scan ignoré")
             continue
         src.pop("suspect", None)
         src.pop("cooldown_until", None)
+        src.pop("n429", None)
         src.pop("fail_since", None)
         seeding = first_run or reseed or (not src.get("ever_ok") and not c.get("auto"))
-        src.update({"fails": 0, "error": None, "ever_ok": True, "last_ok": now, "raw": len(payload)})
+        src.update({"fails": 0, "error": None, "ever_ok": True, "last_ok": now, rawkey: len(payload)})
         src["max_raw"] = max(src.get("max_raw", 0), len(payload))
         if payload:
             src.pop("zero_since", None)
@@ -374,9 +386,11 @@ def scan(force=None):
                 to_check.append((j, not partial))
         print(f"  ✓ {name:40s} {len(payload):4d} offres lues, {len(seen_now):3d} stages ({secs}s)")
 
+    if full and not first_run:
+        health_alerts(state)
     confirm_closures(to_check, now)
-    fill_posted_dates(jobs, budget=300 if full else 60)
-    fill_details(jobs, budget=150 if full else 40, folder=OFFERS_DIR)
+    fill_posted_dates(jobs, budget=80 if full else 30)
+    fill_details(jobs, budget=60 if full else 20, folder=OFFERS_DIR)
     upgraded = upgrade_levels(jobs, now)
     new += [j for j in upgraded if j not in new]
 
@@ -391,6 +405,8 @@ def scan(force=None):
         state["last_full"] = now
         if deep:
             state["last_deep"] = now
+        if deep_boards:
+            state["last_deep_boards"] = now
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
     for jid in [k for k, j in jobs.items() if j.get("closed") and j["closed"] < cutoff]:
@@ -413,6 +429,33 @@ def scan(force=None):
         print(f"État mis à jour ({len(new)} nouvelles offres) en {time.time() - t0:.0f} s.")
     else:
         print(f"Aucun changement ({time.time() - t0:.0f} s).")
+
+
+def health_alerts(state):
+    """One Telegram message when a source has been failing for 24 h, and one when it works again."""
+    down, back = {}, set()
+    for k, s in state["sources"].items():
+        name = k.split("#")[0]
+        if s.get("fails") and minutes_since(s.get("fail_since")) >= 24 * 60 and not s.get("alerted"):
+            err = s.get("error") or ""
+            down[name] = ("en pause : le site demande au radar de ralentir" if re.search(r"429|anti-robot", err)
+                          else "page introuvable : le site a peut-être changé d'adresse" if re.search(r"404|410", err)
+                          else "ne répond plus")
+            s["alerted"] = True
+        elif not s.get("fails") and s.pop("alerted", None):
+            back.add(name)
+    back -= set(down)
+    msg = []
+    if down:
+        msg.append("🩺 <b>Source en panne depuis 24 h</b>\n" + "\n".join(f"• {notify.esc(n)} — {why}" for n, why in sorted(down.items()))
+                   + "\n<i>Le radar continue de réessayer ; les autres boîtes ne sont pas touchées.</i>")
+    if back:
+        msg.append("✅ <b>De nouveau lue</b> : " + ", ".join(notify.esc(n) for n in sorted(back)))
+    if msg:
+        try:
+            notify.send("\n\n".join(msg))
+        except Exception as e:
+            print("Alerte Telegram impossible :", e)
 
 
 def confirm_closures(items, now, budget=40):
@@ -688,7 +731,10 @@ def stats(state, companies, out):
     rows = all_sources(companies, state)
     readable = [c for c in rows if c.get("source") in FETCHERS]
     ok = [c for c in readable if state["sources"].get(skey(c), {}).get("ever_ok") and not state["sources"].get(skey(c), {}).get("fails")]
-    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails")})
+    def paused(s):  # the site asked us to slow down (429, anti-robot check): not broken, just on pause
+        return bool(re.search(r"429|anti-robot", s.get("error") or ""))
+    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and not paused(state["sources"][skey(c)])})
+    pause = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and paused(state["sources"][skey(c)])} - set(down))
     week = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     fresh = [j for j in out if not j.get("seed") and j.get("first_seen", "") >= week]
     lat = [(date.fromisoformat(j["first_seen"][:10]) - date.fromisoformat(j["posted"][:10])).days
@@ -696,7 +742,7 @@ def stats(state, companies, out):
     spotted = {j["company"] for j in out if not j.get("closed")}
     return {"last_full": state.get("last_full"), "week_total": len(fresh),
             "week_cibles": sum(1 for j in fresh if j["section"] == "cible"),
-            "sources_ok": len({c["name"] for c in ok}), "sources_total": len({c["name"] for c in readable}), "down": down,
+            "sources_ok": len({c["name"] for c in ok}), "sources_total": len({c["name"] for c in readable}), "down": down, "paused": pause,
             "same_day": [sum(1 for x in lat if x <= 0), len(lat)],
             "firms_spotted": len(spotted), "firms_checked": len({c["name"] for c in ok})}
 

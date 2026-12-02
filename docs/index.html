@@ -8,15 +8,16 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612021030">
+<link rel="stylesheet" href="style.css?v=202612021400">
 </head>
 <body>
 <header>
   <div class="wrap">
     <div class="bar"><span class="mark">Radar <i>stages</i></span><span class="live" id="live"></span></div>
-    <nav class="tabs" id="tabs">
+    <nav class="tabs" id="tabs"><span class="ink" id="ink"></span>
       <button class="tab on" data-v="home">Accueil</button>
       <button class="tab" data-v="favoris">Favoris<sup id="n-favoris"></sup></button>
+      <button class="tab" data-v="eligibles">Éligibles<sup id="n-eligibles"></sup></button>
       <button class="tab" data-v="cibles">Mes cibles<sup id="n-cibles"></sup></button>
       <button class="tab" data-v="petites">Petites boîtes<sup id="n-petites"></sup></button>
       <button class="tab" data-v="toutes">Toutes les offres</button>
@@ -31,6 +32,7 @@
 <main class="wrap">
   <section class="view" id="v-home"></section>
   <section class="view" id="v-favoris" hidden></section>
+  <section class="view" id="v-eligibles" hidden></section>
   <section class="view" id="v-cibles" hidden></section>
   <section class="view" id="v-petites" hidden></section>
   <section class="view" id="v-toutes" hidden></section>
@@ -41,13 +43,15 @@
 </main>
 
 <dialog id="cdlg"></dialog>
+<dialog id="adlg"></dialog>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
-<script src="common.js?v=202612021030"></script>
+<script src="common.js?v=202612021400"></script>
 <script>
 /* ============================================================ state */
 let VIEW = "home";
-const F = {cibles: {dom: "IB", sub: "", q: "", country: ""}, petites: {dom: "", q: ""}, toutes: {q: ""}, springs: {st: "open", sector: ""}};
+const F = {cibles: {dom: "IB", sub: "", q: "", country: ""}, petites: {dom: "", q: ""}, toutes: {q: ""}, springs: {st: "open", sector: ""}, eligibles: {sec: "", dom: "", q: ""},
+           suivi: {type: "", view: local.get("radar-appview", "kanban")}};
 const PAGE = 60;
 let EXPAND = {};
 
@@ -99,6 +103,12 @@ function shortlistHTML() {  // firms the radar can't read, grouped by category, 
   </div>`).join("")}</div>`;
 }
 
+function forYou(jobs) {
+  const rank = j => (isFav(j) ? 1000 : 0) + (isFollowed(j.company) ? 400 : 0) + (j.section === "cible" ? 200 : 0)
+    + (isNew(j) ? 120 : Date.now() - new Date(seenAt(j) || 0) < 7 * 864e5 ? 60 : 0);
+  return collapse(jobs.filter(j => eligOf(j) === "eligible" && j.section !== "autre" && !isHidden(j)).sort(sortNew))
+    .sort((a, b) => rank(b) - rank(a));
+}
 function vHome() {
   const J = DATA.jobs.filter(open);
   const cib = J.filter(j => j.section === "cible");
@@ -122,6 +132,9 @@ function vHome() {
       ${fig("Springs", springsOpen.length, `ouvertes · ${P.filter(p => p.status === "à venir" && p.days <= 30).length} attendues sous 30 j`, "springs")}
       ${fig("Contacts", due.length, `relance${due.length > 1 ? "s" : ""} à faire · ${CONTACTS.length} contact${CONTACTS.length > 1 ? "s" : ""}`, "contacts")}
     </div>
+    <div class="block foryou"><div class="block-h"><h2>Pour toi</h2><a data-go="eligibles">Toutes les éligibles →</a></div>
+      <p class="sub" style="margin:4px 0 2px">Uniquement les offres où tu es éligible. Tes favoris et tes boîtes suivies passent devant, puis tes cibles, puis les plus récentes.</p>
+      ${list("foryou", (pf => forYou(J).filter(j => (pf[j.company] = (pf[j.company] || 0) + 1) <= 2))({}).slice(0, 8), {compact: true, empty: "Aucune offre éligible pour l'instant."})}</div>
     <div class="cols">
       <div class="block"><div class="block-h"><h2>Dernières offres</h2><a data-go="cibles">Mes cibles →</a></div>${list("home", latest, {compact: true, meta: false})}</div>
       <div>
@@ -140,6 +153,28 @@ function vHome() {
       <div class="block"><div class="block-h"><h2>Mon suivi</h2><a data-go="suivi">Ouvrir →</a></div>
         ${exc.length ? exc.map(([k, l]) => `<div class="eyebrow" style="margin-top:14px">${k}</div><p style="font-family:var(--serif);font-size:17px;line-height:1.6;color:var(--ink-2);white-space:pre-line;margin:6px 0 14px">${esc(l.join("\n"))}</p>`).join("") : `<p class="sub">Ton carnet est vide.</p>`}</div>
     </div>`;
+}
+
+function vEligibles() {
+  const f = F.eligibles;
+  const all = DATA.jobs.filter(j => open(j) && j.section !== "autre" && eligOf(j) === "eligible");
+  const jobs = forYou(all.filter(j => (!f.sec || j.section === f.sec) && (!f.dom || j.domain === f.dom) && matchQ(j, f.q)));
+  const n = k => all.filter(j => !isHidden(j) && j.domain === k).length;
+  $("v-eligibles").innerHTML = `
+    <h1 class="title">Éligibles</h1>
+    <p class="lede">Toutes les offres de finance où tu coches tout : dates, durée, année de diplôme, langues. Tes favoris et tes boîtes suivies en premier.</p>
+    <div class="figures">
+      ${fig("Éligibles", all.filter(j => !isHidden(j)).length, `dont ${all.filter(j => !isHidden(j) && j.section === "cible").length} dans tes cibles`, "", "accent")}
+      ${fig("Investment Banking", n("IB"), "LevFin, ECM/DCM, restructuring…")}
+      ${fig("M&A", n("M&A"), "boutiques et mid-market")}
+      ${fig("Private Equity", n("PE"), "fonds et dette privée")}
+    </div>
+    <div class="toolbar">
+      <div class="seg">${[["", "Toutes"], ["cible", "Mes cibles"], ["petite", "Petites boîtes"]].map(([k, l]) => `<button data-esec="${k}" class="${f.sec === k ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="chips">${[["", "Tout"], ["IB", "IB"], ["M&A", "M&A"], ["PE", "PE"]].map(([k, l]) => `<button class="chip ${f.dom === k ? "on" : ""}" data-edom="${k}">${l}</button>`).join("")}</div>
+      <span class="spacer"></span><input class="field search" type="search" placeholder="Rechercher" value="${esc(f.q)}" data-f="eligibles.q">
+    </div>
+    ${list("elig", jobs, {empty: "Aucune offre éligible avec ces filtres."})}`;
 }
 
 async function vFavoris() {
@@ -311,23 +346,54 @@ function vSuivi() {
   const st = USER ? "synchronisé" : "dans ce navigateur";
   const paper = (k, title, hint, ph) => `<div class="paper"><div class="paper-h"><span><span class="eyebrow">${title}</span><span class="sub" style="margin-left:10px">${hint}</span></span><span class="saved" id="saved-${k}">${st}</span></div>
     <textarea class="notebook" data-note="${k}" placeholder="${ph}">${esc(NOTE[k])}</textarea></div>`;
-  const apps = Object.entries(PREFS.apps || {}).sort((a, b) => (b[1].added || "").localeCompare(a[1].added || ""));
+  const f = F.suivi;
+  const allApps = Object.entries(PREFS.apps || {}).sort((a, b) => (b[1].added || "").localeCompare(a[1].added || ""));
+  const apps = allApps.filter(([, a]) => !f.type || appType(a) === f.type);
   $("v-suivi").innerHTML = `
     <h1 class="title">Mon suivi</h1>
     <p class="lede">Les offres que tu suis depuis le radar, puis tes deux carnets : les springs d'un côté, les vraies candidatures de stage de l'autre. Tout est enregistré automatiquement.</p>
     ${loginBox()}
-    <div class="section-h" style="margin-top:30px"><h2>Candidatures suivies</h2><span class="sub">ajoutées avec « + Suivre » ou « ✓ J'ai postulé » sur une offre</span></div>
-    <div class="tablewrap panel"><table><thead><tr><th></th><th>Boîte</th><th>Poste</th><th>Statut</th><th>Ajoutée</th><th>Postulé</th><th></th></tr></thead>
+    <div class="section-h" style="margin-top:30px"><h2>Candidatures suivies</h2><span class="sub">« + Suivre » ou « ✓ J'ai postulé » sur une offre, ou ajoute-en une trouvée ailleurs</span></div>
+    <div class="toolbar">
+      <div class="seg">${[["kanban", "Kanban"], ["table", "Tableau"]].map(([k, l]) => `<button data-aview="${k}" class="${f.view === k ? "on" : ""}">${l}</button>`).join("")}</div>
+      <div class="seg">${[["", "Tout"], ["spring", "Springs"], ["stage", "Stages"]].map(([k, l]) => `<button data-atype="${k}" class="${f.type === k ? "on" : ""}">${l}<sup>${allApps.filter(([, a]) => !k || appType(a) === k).length}</sup></button>`).join("")}</div>
+      <span class="spacer"></span><button class="btn small" data-newapp>+ Ajouter une candidature</button>
+    </div>
+    ${f.view === "kanban" ? kanbanHTML(apps) : `<div class="tablewrap panel"><table><thead><tr><th></th><th>Boîte</th><th>Poste</th><th>Statut</th><th>Ajoutée</th><th>Postulé</th><th></th></tr></thead>
     <tbody>${apps.map(([id, a]) => `<tr><td style="width:52px"><a href="${esc(firmPage(a.company))}">${logo(a.company)}</a></td>
-      <td><a class="link" href="${esc(firmPage(a.company))}">${esc(a.company)}</a></td><td><a href="offre.html?id=${encodeURIComponent(id)}">${esc(a.title)}</a></td>
+      <td><a class="link" href="${esc(firmPage(a.company))}">${esc(a.company)}</a></td><td><a href="${esc(appLink(id, a))}" ${id.startsWith("m") ? 'target="_blank" rel="noopener"' : ""}>${esc(a.title)}</a></td>
       <td><select class="field st-${APP_STATUSES.indexOf(a.status)}" data-appst="${esc(id)}">${APP_STATUSES.map(x => `<option ${x === a.status ? "selected" : ""}>${x}</option>`).join("")}</select></td>
       <td class="mono sub">${a.added ? fmt(a.added) : "—"}</td><td class="mono sub">${a.applied ? fmt(a.applied) : "—"}</td>
       <td style="text-align:right"><button class="btn ghost small" data-unapp="${esc(id)}" title="Retirer du suivi">Retirer</button></td></tr>`).join("")
-      || `<tr><td colspan="7" class="empty">Rien pour l'instant. Ouvre une offre et clique « + Suivre » ou « ✓ J'ai postulé ».</td></tr>`}</tbody></table></div>
+      || `<tr><td colspan="7" class="empty">Rien pour l'instant. Ouvre une offre et clique « + Suivre » ou « ✓ J'ai postulé ».</td></tr>`}</tbody></table></div>`}
     <div class="grid2 suivi">
       ${paper("springs", "Springs", "spring weeks, insight programmes", "Ex. 2 déc. — Goldman Sachs Spring Week : candidature envoyée, HireVue à faire avant le 10…")}
       ${paper("stages", "Candidatures", "stages de césure, off-cycle", "Ex. 3 déc. — Lazard M&A Paris (juil. 2027) : candidature envoyée, test en ligne reçu…")}
     </div>`;
+}
+
+const appType = a => a.type || (/spring|insight|discovery|immersion|week|open day|exploration/i.test(a.title || "") ? "spring" : "stage");
+const appLink = (id, a) => id.startsWith("m") ? (a.url || firmPage(a.company)) : `offre.html?id=${encodeURIComponent(id)}`;
+function kanbanHTML(apps) {
+  return `<div class="kanban">${APP_STATUSES.map((st, i) => { const items = apps.filter(([, a]) => (a.status || "À postuler") === st);
+    return `<div class="kcol st-${i}" data-drop="${st}"><div class="kcol-h"><span>${st}</span><span class="mono">${items.length}</span></div>
+      ${items.map(([id, a]) => `<div class="kcard" draggable="true" data-drag="${esc(id)}">
+        <div class="kcard-top">${logo(a.company)}<span><a class="firm" href="${esc(firmPage(a.company))}">${esc(a.company)}</a>
+          <a class="t" href="${esc(appLink(id, a))}" ${id.startsWith("m") ? 'target="_blank" rel="noopener"' : ""}>${esc(a.title)}</a></span></div>
+        <div class="kcard-b"><span class="mono sub">${a.applied ? "postulé " + fmt(a.applied) : "ajoutée " + fmt(a.added || todayISO())}</span>
+          <select class="kst" data-appst="${esc(id)}" aria-label="Statut">${APP_STATUSES.map(x => `<option ${x === st ? "selected" : ""}>${x}</option>`).join("")}</select></div>
+      </div>`).join("") || `<div class="kempty">${i === 0 ? "« + Suivre » sur une offre" : "Glisse une carte ici"}</div>`}</div>`; }).join("")}</div>`;
+}
+function appForm() {
+  $("adlg").innerHTML = `<form method="dialog" id="aform">
+    <h2 class="title" style="font-size:28px;margin-bottom:22px">Nouvelle candidature</h2>
+    <div class="grid2"><label class="f">Boîte<input name="company" required list="firmlist"></label><label class="f">Poste<input name="title" required placeholder="Ex. Spring Week 2027, stage M&A off-cycle…"></label></div>
+    <datalist id="firmlist">${Object.keys(DATA.firms || {}).sort().map(n => `<option value="${esc(n)}">`).join("")}</datalist>
+    <label class="f">Lien de l'offre<input name="url" type="url" placeholder="https://…"></label>
+    <div class="grid2"><label class="f">Type<select name="type"><option value="stage">Stage</option><option value="spring">Spring / insight</option></select></label>
+      <label class="f">Statut<select name="status">${APP_STATUSES.map(x => `<option>${x}</option>`).join("")}</select></label></div>
+    <div class="actions"><button class="btn ghost" value="cancel" formnovalidate>Annuler</button><button class="btn" value="save">Ajouter</button></div></form>`;
+  $("adlg").showModal();
 }
 
 function vStats() {
@@ -348,6 +414,7 @@ function vStats() {
         <li><span>Dernier scan</span><span id="statscan" class="mono">—</span></li>
         <li><span>Sources qui répondent</span><span class="mono">${s.sources_ok ?? "—"} / ${s.sources_total ?? "—"}</span></li>
         <li><span>Sources en panne</span><span>${(s.down || []).length ? esc(s.down.join(", ")) : "aucune"}</span></li>
+        <li><span>En pause</span><span>${(s.paused || []).length ? `${esc(s.paused.join(", "))}<div class="sub">Le site a demandé au radar de ralentir : il réessaie tout seul un peu plus tard.</div>` : "aucune"}</span></li>
         <li><span>Boîtes à vérifier à la main</span><span class="mono">${(DATA.shortlist || []).length} · ${seenWeek} vues cette semaine</span></li>
       </ul></div>
     <div class="section-h"><h2>Boîtes à vérifier à la main</h2><span class="sub">Le radar ne peut pas lire leur site : ouvre-les de temps en temps, puis clique « Vérifié ».</span></div>
@@ -356,23 +423,30 @@ function vStats() {
 }
 
 /* ============================================================ routing */
-const VIEWS = {home: vHome, favoris: vFavoris, cibles: vCibles, petites: vPetites, toutes: vToutes, springs: vSprings, contacts: vContacts, suivi: vSuivi, stats: vStats};
-function render() {
+const VIEWS = {home: vHome, favoris: vFavoris, eligibles: vEligibles, cibles: vCibles, petites: vPetites, toutes: vToutes, springs: vSprings, contacts: vContacts, suivi: vSuivi, stats: vStats};
+function moveInk() {
+  const t = document.querySelector(".tab.on"), ink = $("ink");
+  if (!t || !ink) return;
+  ink.style.width = t.offsetWidth + "px"; ink.style.transform = `translateX(${t.offsetLeft}px)`; ink.style.opacity = 1;
+}
+function render(fresh) {
   Object.keys(VIEWS).forEach(v => $("v-" + v).hidden = v !== VIEW);
   document.querySelectorAll(".tab").forEach(t => { t.classList.toggle("on", t.dataset.v === VIEW); if (t.dataset.v === VIEW) t.scrollIntoView({block: "nearest", inline: "center"}); });
-  VIEWS[VIEW]();
+  Promise.resolve(VIEWS[VIEW]()).then(() => { if (fresh) animateIn($("v-" + VIEW)); });
+  moveInk();
   const J = DATA.jobs.filter(open);
   $("n-cibles").textContent = J.filter(j => j.section === "cible" && isNew(j)).length || "";
   $("n-petites").textContent = J.filter(j => j.section === "petite" && isNew(j)).length || "";
   $("n-springs").textContent = (DATA.programmes || []).filter(p => p.status === "ouverte").length || "";
+  $("n-eligibles").textContent = J.filter(j => j.section !== "autre" && eligOf(j) === "eligible" && !isHidden(j) && isNew(j)).length || "";
   $("n-favoris").textContent = J.filter(j => isFollowed(j.company) && !isHidden(j) && isNew(j)).length || "";
   $("n-contacts").textContent = CONTACTS.filter(c => c.next_followup && c.next_followup <= todayISO()).length || "";
 }
-function go(v) { VIEW = v; EXPAND = {}; history.replaceState(null, "", "#" + v); render(); window.scrollTo({top: 0}); }
+function go(v) { VIEW = v; EXPAND = {}; history.replaceState(null, "", "#" + v); render(true); window.scrollTo({top: 0}); }
 
 /* ============================================================ events */
 document.addEventListener("click", async e => {
-  const t = e.target.closest("[data-v],[data-go],[data-dom],[data-sub],[data-pdom],[data-sst],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-href],[data-logout],[data-unapp]");
+  const t = e.target.closest("[data-v],[data-go],[data-dom],[data-sub],[data-pdom],[data-sst],[data-more],[data-check],[data-newc],[data-c],[data-delc],[data-href],[data-logout],[data-unapp],[data-esec],[data-edom],[data-aview],[data-atype],[data-newapp]");
   if (!t) return;
   const d = t.dataset;
   if (d.v || d.go) return go(d.v || d.go);
@@ -382,6 +456,11 @@ document.addEventListener("click", async e => {
   if (d.sst) { F.springs.st = d.sst; return render(); }
   if (d.more) { EXPAND[d.more] = true; return render(); }
   if (d.check) { await flip("checked", d.check, true); return render(); }
+  if (d.esec !== undefined) { F.eligibles.sec = d.esec; EXPAND = {}; return render(); }
+  if (d.edom !== undefined) { F.eligibles.dom = d.edom; EXPAND = {}; return render(); }
+  if (d.aview) { F.suivi.view = d.aview; local.set("radar-appview", d.aview); return render(true); }
+  if (d.atype !== undefined) { F.suivi.type = d.atype; return render(); }
+  if (d.newapp !== undefined) return appForm();
   if (d.unapp) { await flip("apps", d.unapp, false); return render(); }
   if (d.newc !== undefined) return contactForm();
   if (d.c) return contactForm(CONTACTS.find(c => String(c.id) === d.c));
@@ -406,7 +485,7 @@ document.addEventListener("input", e => {
 document.addEventListener("change", async e => {
   if (e.target.dataset && e.target.dataset.appst) {
     const id = e.target.dataset.appst, a = {...PREFS.apps[id], status: e.target.value};
-    if (a.status === "Postulé" && !a.applied) a.applied = todayISO();
+    if (a.status !== "À postuler" && !a.applied) a.applied = todayISO();
     await flip("apps", id, true, a); return render();
   }
   const k = e.target.dataset && e.target.dataset.f;
@@ -419,6 +498,28 @@ document.addEventListener("submit", async e => {
   const {data, error} = await SB.auth.signInWithPassword({email: f.get("email"), password: f.get("pw")});
   if (error) { $("loginmsg").textContent = "Identifiants incorrects."; return; }
   USER = data.user; await initStore(); render();
+});
+$("adlg").addEventListener("close", async () => {
+  if ($("adlg").returnValue !== "save") return;
+  const f = Object.fromEntries(new FormData($("aform")));
+  const id = "m" + Date.now().toString(36);
+  await flip("apps", id, true, {company: f.company.trim(), title: f.title.trim(), url: f.url.trim(), type: f.type, status: f.status,
+    added: todayISO(), applied: f.status !== "À postuler" ? todayISO() : ""});
+  render();
+});
+/* kanban: drag a card to another column (or use its little status menu) */
+document.addEventListener("dragstart", e => { const c = e.target.closest && e.target.closest("[data-drag]"); if (!c) return; e.dataTransfer.setData("text/plain", c.dataset.drag); c.classList.add("dragging"); });
+document.addEventListener("dragend", e => { document.querySelectorAll(".dragging,.over").forEach(x => x.classList.remove("dragging", "over")); });
+document.addEventListener("dragover", e => { const col = e.target.closest && e.target.closest("[data-drop]"); if (!col) return; e.preventDefault();
+  document.querySelectorAll(".kcol.over").forEach(x => x !== col && x.classList.remove("over")); col.classList.add("over"); });
+document.addEventListener("drop", async e => {
+  const col = e.target.closest && e.target.closest("[data-drop]"); if (!col) return;
+  e.preventDefault();
+  const id = e.dataTransfer.getData("text/plain"), a = (PREFS.apps || {})[id];
+  if (!a || a.status === col.dataset.drop) return render();
+  const b = {...a, status: col.dataset.drop};
+  if (b.status !== "À postuler" && !b.applied) b.applied = todayISO();
+  await flip("apps", id, true, b); render();
 });
 $("cdlg").addEventListener("close", async () => {
   if ($("cdlg").returnValue !== "save") return;
@@ -436,8 +537,9 @@ $("cdlg").addEventListener("close", async () => {
   try { await loadData(); } catch (e) { $("v-home").innerHTML = `<p class="empty">Pas encore de données.</p>`; return; }
   await initStore();
   const h = location.hash.slice(1); if (VIEWS[h]) VIEW = h;
-  render(); showLive();
-  if (document.fonts) document.fonts.ready.then(() => { const t = document.querySelector(".tab.on"); if (t) t.scrollIntoView({block: "nearest", inline: "center"}); });
+  render(true); showLive();
+  addEventListener("resize", moveInk);
+  if (document.fonts) document.fonts.ready.then(() => { const t = document.querySelector(".tab.on"); if (t) t.scrollIntoView({block: "nearest", inline: "center"}); moveInk(); });
   addEventListener("hashchange", () => { const v = location.hash.slice(1); if (VIEWS[v] && v !== VIEW) go(v); });
   setInterval(showLive, 60e3);
   const refresh = async () => { await loadData(); AUTRES = null; showLive(); if (VIEW !== "suivi" && !$("cdlg").open && document.activeElement.type !== "search") render(); };
