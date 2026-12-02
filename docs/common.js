@@ -154,6 +154,18 @@ function loginBox() {
     <input class="field" name="pw" type="password" placeholder="Mot de passe" required autocomplete="current-password">
     <button class="btn small">Se connecter</button><span class="sub" id="loginmsg"></span></form></div>`;
 }
+async function logout() {
+  // "local": forget the session on this browser without asking the server first. The default ("global") asks
+  // Supabase, and if that call fails the session is kept, so the page reloads still connected.
+  try { await SB.auth.signOut({scope: "local"}); } catch (e) { console.error(e); }
+  try { Object.keys(localStorage).filter(k => /^sb-.*-auth-token/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) {}
+  USER = null;
+}
+function accountHTML() {
+  if (!SB) return "";
+  return USER ? `<button class="acct" data-logout title="${esc(USER.email)}"><span class="dot"></span>Connecté · <u>Se déconnecter</u></button>`
+    : `<button class="acct off" data-go="suivi">Se connecter</button>`;
+}
 async function savePrefs() { try { await Store.savePrefs(PREFS); } catch (e) { console.error(e); alert("Impossible d'enregistrer : " + e.message); } }
 
 /* ============================================================ favourites, followed firms, hidden offers, tracked applications */
