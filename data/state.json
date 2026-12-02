@@ -8501,6 +8501,8 @@
 "seed": false,
 "skey": "Forvis Mazars#greenhouse#forvismazars",
 "source": "greenhouse",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Werkstudent Wirtschaftsprüfung ab Januar/Februar 2027 (all genders) ",
 "upgraded": true,
@@ -9232,10 +9234,6 @@
 "cycle": "Summer",
 "details": {
 "country": "États-Unis",
-"documents": [
-"CV",
-"Lettre de motivation"
-],
 "duration": "10 sem.",
 "grad_years": [
 2028,
@@ -9256,6 +9254,8 @@
 "seed": true,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Fall Interest Form - Internship Program Summer 2028",
 "upgraded": true,
@@ -9695,6 +9695,8 @@
 "seed": true,
 "skey": "Forvis Mazars#greenhouse#forvismazars",
 "source": "greenhouse",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Praktikant Wirtschaftsprüfung ab März (all genders) ",
 "upgraded": true,
@@ -12230,6 +12232,8 @@
 "seed": false,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_saved": true,
+"text_tried": true,
 "tier": "1",
 "title": "2027 Finance Summer Analyst Programme (Glasgow)",
 "upgraded": true,
@@ -26579,11 +26583,7 @@
 "category": "Autre (agrégateur)",
 "company": "Nordea",
 "cycle": "Summer",
-"details": {
-"country": "Suède",
-"deadline": "2026-10-25",
-"team": "M&A / IBD"
-},
+"details": {},
 "details_tried": true,
 "first_seen": "2026-10-11T14:04:23+00:00",
 "hq": "",
@@ -26597,6 +26597,8 @@
 "seed": false,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Summer Internship 2027",
 "upgraded": true,
@@ -32582,7 +32584,6 @@
 "company": "Forvis Mazars",
 "cycle": "Stage",
 "details": {
-"start": "2026-11",
 "team": "M&A / IBD"
 },
 "details_tried": true,
@@ -32598,6 +32599,8 @@
 "seed": true,
 "skey": "Forvis Mazars#greenhouse#forvismazars",
 "source": "greenhouse",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Praktikum / Werkstudent Interne Revision & IKS (all genders) ",
 "upgraded": true,
@@ -35277,10 +35280,7 @@
 "category": "Autre (agrégateur)",
 "company": "Aurora Energy Research",
 "cycle": "Off-cycle",
-"details": {
-"country": "Brésil",
-"team": "M&A / IBD"
-},
+"details": {},
 "details_tried": true,
 "first_seen": "2026-10-09T14:00:25+00:00",
 "hq": "",
@@ -35294,6 +35294,8 @@
 "seed": true,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Energy Modelling Intern (with preference for women)",
 "upgraded": true,
@@ -40680,6 +40682,7 @@
 "seed": false,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_tried": true,
 "tier": "3",
 "title": "STAGE - R&D Analyse Hydrolube par RMN/Spéctométrie de Masse H/F (69)",
 "upgraded": true,
@@ -41121,6 +41124,8 @@
 "seed": true,
 "skey": "Forvis Mazars#greenhouse#forvismazars",
 "source": "greenhouse",
+"text_saved": true,
+"text_tried": true,
 "tier": "3",
 "title": "Praktikant / Werkstudent Steuerberatung (all genders)",
 "upgraded": true,
@@ -42914,7 +42919,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-analyste-m-a-large-cap-stage-h-f_117025.aspx",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -52537,7 +52542,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-analyste-m-a-midcap-stage-h-f_117024.aspx",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -58187,6 +58192,7 @@
 "seed": false,
 "skey": "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week",
 "source": "aggregator",
+"text_tried": true,
 "tier": "3",
 "title": "2027 Summer Credit & Collections Intern",
 "upgraded": true,
@@ -59160,6 +59166,8 @@
 "seed": true,
 "skey": "BlackRock#oleeo#blackrock",
 "source": "oleeo",
+"text_saved": true,
+"text_tried": true,
 "tier": "2",
 "title": "2027 Off cycle Internship Program EMEA",
 "upgraded": true,
@@ -80439,7 +80447,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -80447,7 +80455,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -80520,11 +80528,11 @@
 "raw": 34
 },
 "Bank of America#oleeo#bankcampuscareers": {
-"cooldown_until": "2026-12-02T11:16:04+00:00",
+"cooldown_until": "2026-12-02T12:02:09+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2026-12-01T16:30:53+00:00",
-"fails": 19,
+"fails": 20,
 "last_ok": "2026-12-01T16:15:35+00:00",
 "max_raw": 125,
 "raw": 33
@@ -80671,7 +80679,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80707,7 +80715,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -80731,7 +80739,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 572,
 "raw": 561
 },
@@ -80758,7 +80766,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -80774,7 +80782,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 126,
 "raw": 49
 },
@@ -80782,7 +80790,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -80809,7 +80817,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -80817,7 +80825,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 232,
 "raw": 176
 },
@@ -80866,7 +80874,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80874,7 +80882,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 6,
 "raw": 0,
 "zero_since": "2026-11-10T10:52:10+00:00"
@@ -80960,13 +80968,14 @@
 "last_ok": "2026-12-02T11:15:36+00:00",
 "max_raw": 5000,
 "raw": 1201,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -80974,7 +80983,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -81032,7 +81041,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 36
@@ -81041,7 +81050,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -81050,7 +81059,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 84
@@ -81059,7 +81068,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 84
@@ -81068,7 +81077,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 43,
 "raw": 40
 },
@@ -81125,7 +81134,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 37,
 "raw": 3
 },
@@ -81144,7 +81153,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -81204,7 +81213,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 10,
 "raw": 7
 },
@@ -81242,7 +81251,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -81261,7 +81270,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -81353,7 +81362,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -81454,7 +81463,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -81511,7 +81520,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-02T11:15:36+00:00",
+"last_ok": "2026-12-02T11:16:56+00:00",
 "max_raw": 5,
 "raw": 5
 },
