@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boîte — Radar</title>
+<meta name="theme-color" content="#0e0d0b">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0d0b'/><circle cx='16' cy='16' r='8' fill='none' stroke='%23ece7de' stroke-width='1.6'/><circle cx='16' cy='16' r='2.4' fill='%23ece7de'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=202612021030">
+</head>
+<body>
+<header>
+  <div class="wrap"><div class="bar" style="padding-bottom:18px"><a class="mark" href="./">Radar <i>stages</i></a><span class="live" id="live"></span></div></div>
+</header>
+<main class="wrap" id="page" style="max-width:960px;padding-bottom:90px"><p class="empty">Chargement…</p></main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="common.js?v=202612021030"></script>
+<script>
+(async () => {
+  const name = new URLSearchParams(location.search).get("n") || "";
+  await loadData();
+  await initStore();
+  showLive();
+  const f = firmInfo(name), C = cleanName(name);
+  document.title = `${name} — Radar`;
+  const all = [...new Map([...DATA.jobs, ...await loadAutres()].map(j => [j.id, j])).values()].filter(j => j.company === name && !j.closed).sort(sortNew);
+  const main = all.filter(j => j.section !== "autre"), other = all.filter(j => j.section === "autre");
+  const springs = (DATA.programmes || []).filter(p => (p.firm || p.company) === name || p.company === name);
+  const contacts = CONTACTS.filter(c => (c.firm || "").trim().toLowerCase() === name.toLowerCase() || (c.firm || "").trim().toLowerCase() === C.toLowerCase());
+  const apps = Object.entries(PREFS.apps || {}).filter(([, a]) => a.company === name);
+  const ctx = {company: name, title: "", domain: (main[0] || {}).domain || "", sub: (main[0] || {}).sub || "", category: f.category || ""};
+  const elig = main.filter(j => eligOf(j) === "eligible").length;
+  const link = (href, label, sub) => `<a class="linkcard" href="${esc(href)}" target="_blank" rel="noopener"><b>${label} <span>↗</span></b><span class="sub">${sub}</span></a>`;
+  const pills = () => `<button class="pill ${isFollowed(name) ? "on" : ""}" data-follow>${isFollowed(name) ? "✓ Boîte suivie" : "Suivre cette boîte"}</button>
+    <button class="pill quiet" data-hide-firm>${(PREFS.hiddenFirms || {})[name] ? "Réafficher ses offres" : "Masquer toutes ses offres"}</button>`;
+  const rowsOf = (key, jobs) => `<div class="rows">${jobs.slice(0, 10).map(j => offerRow(j, {tag: false})).join("")}
+    ${jobs.length > 10 ? `<button class="more" data-more="${key}">Afficher les ${jobs.length - 10} autres</button><div hidden data-rest="${key}">${jobs.slice(10).map(j => offerRow(j, {tag: false})).join("")}</div>` : ""}</div>`;
+
+  $("page").innerHTML = `
+    <a class="back" href="./" onclick="if (history.length > 1) { history.back(); return false; }">← Retour</a>
+    <div class="offer-hero">${logo(name)}<div>
+      <div class="eyebrow">${esc([f.category, f.tier ? "tier " + f.tier : "", f.hq, f.cible ? "dans tes cibles" : ""].filter(Boolean).join(" · "))}</div>
+      <h1 class="title" style="margin-top:8px">${esc(name)}</h1>
+      <p class="lede">${main.length} offre${main.length > 1 ? "s" : ""} ouverte${main.length > 1 ? "s" : ""} · ${elig} éligible${elig > 1 ? "s" : ""}${springs.length ? ` · ${springs.length} programme${springs.length > 1 ? "s" : ""} spring` : ""}${other.length ? ` · ${other.length} autre${other.length > 1 ? "s" : ""} stage${other.length > 1 ? "s" : ""}` : ""}</p>
+      <div class="pills" id="pills">${pills()}</div>
+    </div></div>
+
+    <div class="linkgrid">
+      ${link(alumniSearch(name), "Alumni EDHEC", `les anciens de l'EDHEC qui y travaillent`)}
+      ${f.url ? link(f.url, "Site carrières", "toutes ses offres officielles") : ""}
+      ${link(dealsNews(name), "Deals récents", "l'actualité de ses transactions")}
+      ${link(glassdoorSearch(name), "Glassdoor", "avis et questions d'entretien")}
+      ${link(linkedinJobs(name), "Offres LinkedIn", "ses stages publiés sur LinkedIn")}
+      ${link(linkedinCompany(name), "Page LinkedIn", "équipes, effectif, actualités")}
+    </div>
+
+    <div class="section-h"><h2>Offres ouvertes</h2><span class="sub">${main.length}</span></div>
+    ${main.length ? rowsOf("main", main) : `<p class="empty panel">Aucune offre ouverte repérée pour l'instant${f.url ? ` : jette un œil à <a class="link" href="${esc(f.url)}" target="_blank" rel="noopener">son site carrières</a>` : ""}. Le radar te prévient sur Telegram dès qu'il y en a une.</p>`}
+    ${other.length ? `<details class="fold"><summary>Autres stages (${other.length})</summary>${rowsOf("other", other)}</details>` : ""}
+    ${springs.length ? `<div class="section-h"><h2>Springs</h2><span class="sub">${springs.length}</span></div>
+      <div class="tablewrap panel"><table><tbody>${springs.map(p => `<tr class="click" data-href="${esc(p.job_url || p.url || "")}"><td>${esc(p.program)}<div class="sub">${esc((p.sectors || []).join(" · "))}</div></td>
+        <td class="mono sub">${fmt(p.expected_open)}</td><td style="text-align:right">${p.status === "ouverte" ? `<span class="el eligible">Ouverte</span>` : `<span class="sub">${esc(p.status)}</span>`}</td></tr>`).join("")}</tbody></table></div>` : ""}
+
+    <div class="grid2" style="margin-top:28px">
+      <div class="block"><div class="block-h"><h2>Mon réseau ici</h2><a href="./#contacts">Contacts →</a></div>
+        ${contacts.length ? `<ul class="list">${contacts.map(c => `<li><span>${esc(c.name)}</span><span class="sub">${esc([c.role, c.team].filter(Boolean).join(" · "))}</span>${c.next_followup ? `<span class="mono sub" style="margin-left:auto">relance ${fmt(c.next_followup)}</span>` : ""}</li>`).join("")}</ul>`
+          : `<p class="sub">Personne pour l'instant. Commence par les <a class="link" href="${esc(alumniSearch(name))}" target="_blank" rel="noopener">alumni EDHEC chez ${esc(C)} ↗</a>, puis ajoute-les dans Contacts.</p>`}
+        <div class="eyebrow" style="margin-top:16px">Mes candidatures ici</div>
+        ${apps.length ? `<ul class="list">${apps.map(([id, a]) => `<li><span class="el">${esc(a.status)}</span><a href="offre.html?id=${encodeURIComponent(id)}">${esc(a.title)}</a></li>`).join("")}</ul>` : `<p class="sub">Aucune pour l'instant.</p>`}</div>
+      <div class="block"><div class="block-h"><h2>Mes notes</h2><span class="saved" id="saved">${USER ? "synchronisé" : "dans ce navigateur"}</span></div>
+        <textarea class="notebook firmnote" id="notes" placeholder="Pourquoi ${esc(C)} ? Deals récents, secteurs, culture, ce que t'ont dit les alumni, questions à poser…">${esc((PREFS.notes || {})[name] || "")}</textarea></div>
+    </div>
+    ${templatesHTML(ctx)}
+    ${prepHTML(ctx)}`;
+
+  $("notes").addEventListener("input", e => {
+    $("saved").textContent = "…";
+    clearTimeout(window._n);
+    window._n = setTimeout(async () => { await flip("notes", name, !!e.target.value.trim(), e.target.value); $("saved").textContent = "enregistré à " + hhmm(new Date()); }, 800);
+  });
+  document.addEventListener("click", async e => {
+    const m = e.target.closest("[data-more]");
+    if (m) { const r = document.querySelector(`[data-rest="${m.dataset.more}"]`); r.hidden = false; r.style.display = "contents"; m.remove(); return; }
+    const h = e.target.closest("[data-href]");
+    if (h) { if (h.dataset.href) window.open(h.dataset.href, "_blank", "noopener"); return; }
+    if (e.target.closest("[data-follow]")) await flip("follow", name, !isFollowed(name));
+    else if (e.target.closest("[data-hide-firm]")) await flip("hiddenFirms", name, !(PREFS.hiddenFirms || {})[name]);
+    else return;
+    $("pills").innerHTML = pills();
+  });
+})();
+</script>
+</body>
+</html>

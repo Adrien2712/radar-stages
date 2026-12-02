@@ -244,3 +244,54 @@ dialog .grid2{gap:14px}
 .suivi .paper{margin-top:22px}
 .suivi .notebook{min-height:58vh}
 @media (max-width:860px){.suivi .notebook{min-height:40vh}.suivi .paper-h .sub{display:none}}
+
+/* ---------- favourites, firm pages, messages, interview prep */
+.star{color:var(--check);margin-right:6px}
+.tag{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);border:1px solid var(--line-2);padding:1px 6px;border-radius:4px;margin-left:8px;vertical-align:1px;white-space:nowrap}
+.offer-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;align-items:center}
+.offer-actions .track{display:inline-flex;gap:10px;flex-wrap:wrap}
+.offer-hero .eyebrow a:hover{color:var(--ink)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--line-2);color:var(--ink-2);padding:6px 13px;border-radius:99px;font-size:13px;cursor:pointer;white-space:nowrap;transition:border-color .15s,color .15s,background .15s}
+.pill:hover{border-color:var(--ink-2);color:var(--ink)}
+.pill.on{background:var(--check-bg);border-color:rgba(210,182,125,.4);color:var(--check)}
+.pill.quiet{color:var(--muted);border-style:dashed}
+.linkgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 6px}
+.linkcard{display:flex;flex-direction:column;gap:4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;transition:border-color .15s,background .15s,transform .15s}
+.linkcard b{font-weight:400;font-size:15px}
+.linkcard b span{color:var(--faint);transition:color .15s}
+.linkcard:hover{border-color:var(--line-2);background:var(--card-2);transform:translateY(-1px)}
+.linkcard:hover b span{color:var(--ink)}
+.firmcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.firmcard{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px;transition:border-color .15s,background .15s}
+.firmcard:hover{border-color:var(--line-2);background:var(--card-2)}
+.firmcard b{display:block;font-weight:400}
+.firmcard .nb{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.firmcard .nb .new{margin:4px 0 0}
+.logo-a{flex:none;border-radius:10px;transition:opacity .15s}
+.logo-a:hover{opacity:.75}
+p.empty.panel{text-align:left;padding:22px}
+.firmnote{min-height:260px;padding:14px 0;font-size:16px}
+details.tools-fold{margin-top:18px}
+details.tools-fold>summary{color:var(--ink);font-family:var(--serif);font-size:21px;padding:16px 0}
+details.tools-fold>summary .sub{font-family:var(--sans)}
+details.tools-fold>summary::before{color:var(--muted);font-size:15px}
+.msg-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:16px 0 4px}
+.msgs{display:grid;gap:14px;padding:12px 0 20px}
+.msg{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.msg-h{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);background:var(--card-2)}
+.msg-h b{font-weight:400;font-size:14px}
+.msg-t{display:block;width:100%;border:0;background:transparent;color:var(--ink-2);padding:14px 16px;font:14px/1.6 var(--sans);resize:vertical;outline:none}
+.msg-t:focus{color:var(--ink)}
+.qa{border-bottom:1px solid var(--line)}
+.qa summary{cursor:pointer;list-style:none;padding:12px 0 12px 22px;position:relative;color:var(--ink)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::before{content:"+";position:absolute;left:0;font-family:var(--mono);color:var(--faint)}
+.qa[open] summary::before{content:"−"}
+.qa p{margin:0 0 14px 22px;color:var(--ink-2);font-size:14px;line-height:1.65;background:var(--card-2);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+select.field.st-1{color:var(--ink)}select.field.st-2,select.field.st-3{color:var(--check)}select.field.st-4{color:var(--ok)}select.field.st-5{color:var(--no)}
+@media (max-width:860px){
+  .linkgrid{grid-template-columns:1fr 1fr;gap:10px}
+  .firmcards{grid-template-columns:1fr}
+  .msg-top .sub{display:none}
+}

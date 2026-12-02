@@ -676,6 +676,9 @@ def save(state, companies, cfg):
                    "stats": stats(state, companies, out),
                    "programmes": programme_status(load_programmes(state, companies), state["jobs"], companies, today,
                                                   state["sources"], (state.get("l3vlup") or {}).get("rows")),
+                   "firms": {c["name"]: {"category": c.get("category", ""), "tier": c.get("tier", ""), "hq": c.get("hq", ""),
+                                         "url": c.get("careers_url", ""), "cible": bool(c.get("cible"))} for c in companies},
+                   "profile": {k: v for k, v in (cfg.get("profile") or {}).items() if k in ("graduation_year", "available_from", "available_to")},
                    "supabase": {k: v for k, v in (cfg.get("supabase") or {}).items() if k in ("url", "anon_key")}},
                   f, ensure_ascii=False, separators=(",", ":"))
 
