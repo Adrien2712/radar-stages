@@ -345,6 +345,93 @@ def oleeo(src):
     return list(out.values())
 
 
+# ---------------------------------------------------------------- Banks' own careers sites
+# Several Workday boards now sit behind a Cloudflare anti-robot check: these read the banks' own careers sites instead
+# (pages their robots.txt allows), which list the same postings.
+def bofa(src):
+    """Bank of America students & internships portal. source_id: campus (student roles only)."""
+    out, start = [], 0
+    while start < 1000:
+        d = get_json(f"https://careers.bankofamerica.com/services/campusjobssearchservlet?start={start}&rows=100&search=getAllJobs")
+        jl = d.get("jobsList") or []
+        for j in jl:
+            posted = None
+            try:
+                posted = datetime.strptime(j.get("postedDate") or "", "%m/%d/%Y").date().isoformat()
+            except ValueError:
+                pass
+            out.append({"key": j.get("jobRequisitionId") or j["jcrURL"], "title": j.get("postingTitle", ""),
+                        "location": j.get("location") or j.get("primaryLocation") or "",
+                        "url": "https://careers.bankofamerica.com" + j["jcrURL"], "posted": posted,
+                        "description": j.get("jobDescriptionExternal") or ""})
+        start += 100
+        if not jl or start >= (d.get("totalMatches") or 0):
+            return out
+    return out
+
+
+def radancy(src):
+    """Radancy / TalentBrew careers sites (search.jobs.barclays...). source_id: host. Keyword searches."""
+    host, out = src["source_id"], {}
+
+    def collect(term, _max):
+        q = ("ActiveFacetID=0&CurrentPage=1&RecordsPerPage=100&Keywords=" + quote(term) + "&SearchResultsModuleName=Search+Results"
+             "&SearchFiltersModuleName=Search+Filters&SortCriteria=0&SortDirection=0&SearchType=5")
+        h = get_json(f"https://{host}/search-jobs/results?{q}").get("results") or ""
+        for href, title, loc in re.findall(r'<a href="(/job/[^"]+)"[^>]*>(.*?)</a>\s*<div class="job-location">(.*?)</div>', h, re.S):
+            key = href.rstrip("/").split("/")[-1]
+            out.setdefault(key, {"key": key, "title": _clean(title), "location": _clean(loc),
+                                 "url": f"https://{host}{href}", "posted": None})
+    run_terms(collect, terms_for(src), 100)
+    return list(out.values())
+
+
+def phenom(src):
+    """Phenom People careers sites (jobs.rbc.com, jobs.bmo.com...). source_id: base URL with locale, e.g.
+    jobs.rbc.com/ca/en. The search page carries its first results as JSON (10 per page)."""
+    base, out = "https://" + src["source_id"].strip("/"), {}
+
+    def collect(term, max_items):
+        frm = 0
+        while frm < max_items:
+            h = get_text(f"{base}/search-results?keywords={quote(term)}" + (f"&from={frm}" if frm else ""))
+            m = re.search(r"phApp\.ddo\s*=\s*(\{.*?\});\s*phApp", h, re.S)
+            if not m:
+                raise ValueError("page Phenom inattendue")
+            r = json.loads(m.group(1)).get("eagerLoadRefineSearch") or {}
+            jobs = (r.get("data") or {}).get("jobs") or []
+            for j in jobs:
+                jid = j.get("jobId") or j.get("jobSeqNo")
+                out.setdefault(jid, {"key": jid, "title": j.get("title", ""), "location": j.get("location") or j.get("city") or "",
+                                     "url": f"{base}/job/{jid}", "posted": _date(j.get("postedDate"))})
+            frm += 10
+            if len(jobs) < 10 or frm >= (r.get("totalHits") or 0):
+                return
+            time.sleep(0.5)
+    for t in ["intern", "internship", "summer", "off-cycle", "co-op", "analyst program"]:
+        collect(t, 60)
+    return list(out.values())
+
+
+def sitemap(src):
+    """Every posting listed in a careers site's sitemap (Citi: its robots.txt keeps robots out of the search pages,
+    the sitemap is the door it offers). source_url: sitemap; source_id: regex of posting URLs, with groups
+    (city slug, title slug)."""
+    xml = get_text(src["source_url"])
+    rx = re.compile(src["source_id"])
+    out = {}
+    for loc in re.findall(r"<loc>([^<]+)</loc>", xml):
+        m = rx.search(loc)
+        if not m:
+            continue
+        city, slug = m.group(1), m.group(2)
+        title = re.sub(r"\s+", " ", slug.replace("-", " ")).strip()
+        title = " ".join(w if w.isupper() or any(ch.isdigit() for ch in w) else w.capitalize() for w in title.split())
+        out[loc] = {"key": loc.rstrip("/").split("/")[-1], "title": title,
+                    "location": city.replace("-", " ").title(), "url": loc, "posted": None}
+    return list(out.values())
+
+
 # ---------------------------------------------------------------- Generic HTML
 _A = re.compile(r"<a\b([^>]*)>(.*?)</a>", re.S | re.I)
 
@@ -396,5 +483,5 @@ FETCHERS = {
     "workday": workday, "oracle": oracle, "greenhouse": greenhouse, "lever": lever, "ashby": ashby,
     "smartrecruiters": smartrecruiters, "recruitee": recruitee, "workable": workable, "pinpoint": pinpoint,
     "rss": rss, "teamtailor": rss, "goldman": goldman, "eightfold": eightfold, "beesite": beesite,
-    "oleeo": oleeo, "html": html_links, "watch": watch, "aggregator": yourfinancejob, "efc": efinancialcareers,
+    "oleeo": oleeo, "bofa": bofa, "radancy": radancy, "phenom": phenom, "sitemap": sitemap, "html": html_links, "watch": watch, "aggregator": yourfinancejob, "efc": efinancialcareers,
 }

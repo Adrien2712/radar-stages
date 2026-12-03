@@ -272,8 +272,8 @@ def scan(force=None):
         s = state["sources"].get(skey(r), {})
         if s.get("cooldown_until", "") > now:  # backing off after an anti-robot check
             continue
-        if r["source"] == "workday" and r.get("tier") != "1" and minutes_since(s.get("last_ok")) < 40 and not r.get("deep"):
-            continue  # Workday rate-limits: firms outside tier 1 every ~45 min is plenty
+        if r["source"] in ("workday", "phenom") and r.get("tier") != "1" and minutes_since(s.get("last_ok")) < 40 and not r.get("deep"):
+            continue  # Workday rate-limits, Phenom pages are slow: firms outside tier 1 every ~45 min is plenty
         active.append(r)
     print(f"Scan {mode} : {len(active)} sources")
 
@@ -295,7 +295,7 @@ def scan(force=None):
             src.setdefault("fail_since", now)
             if "429" in payload:  # asked to slow down: 30 min, then 1 h, 2 h, 4 h (+ a few random minutes)
                 src["n429"] = src.get("n429", 0) + 1
-            pause = 45 if "anti-robot" in payload else (30 * 2 ** min(src["n429"] - 1, 3) + random.randint(0, 15)) if "429" in payload else 0
+            pause = (180 + random.randint(0, 30)) if "Cloudflare" in payload else 45 if "anti-robot" in payload else (30 * 2 ** min(src["n429"] - 1, 3) + random.randint(0, 15)) if "429" in payload else 0
             if pause:  # the site asks us to slow down: skip it for a while instead of insisting
                 src["cooldown_until"] = (datetime.now(timezone.utc) + timedelta(minutes=pause)).replace(microsecond=0).isoformat()
             print(f"  ✗ {name:40s} {payload}")
@@ -434,11 +434,15 @@ def scan(force=None):
 def health_alerts(state):
     """One Telegram message when a source has been failing for 24 h, and one when it works again."""
     down, back = {}, set()
+    read_ok = {k.split("#")[0] for k, s in state["sources"].items() if not s.get("fails") and s.get("ever_ok")}
     for k, s in state["sources"].items():
         name = k.split("#")[0]
+        if s.get("fails") and name in read_ok:
+            continue  # this firm is still read through its other source (e.g. its own careers site)
         if s.get("fails") and minutes_since(s.get("fail_since")) >= 24 * 60 and not s.get("alerted"):
             err = s.get("error") or ""
-            down[name] = ("en pause : le site demande au radar de ralentir" if re.search(r"429|anti-robot", err)
+            down[name] = ("protégé par une vérification anti-robot : le radar ne peut plus le lire" if "Cloudflare" in err
+                          else "en pause : le site demande au radar de ralentir" if re.search(r"429|anti-robot", err)
                           else "page introuvable : le site a peut-être changé d'adresse" if re.search(r"404|410", err)
                           else "ne répond plus")
             s["alerted"] = True
@@ -733,8 +737,9 @@ def stats(state, companies, out):
     ok = [c for c in readable if state["sources"].get(skey(c), {}).get("ever_ok") and not state["sources"].get(skey(c), {}).get("fails")]
     def paused(s):  # the site asked us to slow down (429, anti-robot check): not broken, just on pause
         return bool(re.search(r"429|anti-robot", s.get("error") or ""))
-    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and not paused(state["sources"][skey(c)])})
-    pause = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and paused(state["sources"][skey(c)])} - set(down))
+    read_ok = {c["name"] for c in ok}  # a firm read through at least one of its sources is not "down"
+    down = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and not paused(state["sources"][skey(c)])} - read_ok)
+    pause = sorted({c["name"] for c in readable if state["sources"].get(skey(c), {}).get("fails") and paused(state["sources"][skey(c)])} - set(down) - read_ok)
     week = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
     fresh = [j for j in out if not j.get("seed") and j.get("first_seen", "") >= week]
     lat = [(date.fromisoformat(j["first_seen"][:10]) - date.fromisoformat(j["posted"][:10])).days

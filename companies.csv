@@ -1,8 +1,11 @@
 name,category,tier,hq,cible,source,source_id,source_url,careers_url
 BNP Paribas,Banque BB,1,Paris,1,manuel,,,https://group.bnpparibas/
 Bank of America,Banque BB,1,New York,1,workday,ghr.wd1/lateral-emea|Lateral-US,,https://careers.bankofamerica.com
+Bank of America,Banque BB,1,New York,1,bofa,campus,,https://careers.bankofamerica.com
 Barclays,Banque BB,1,London,1,workday,barclays.wd3/External_Career_Site_Barclays,,https://search.jobs.barclays
+Barclays,Banque BB,1,London,1,radancy,search.jobs.barclays,,https://search.jobs.barclays
 Citi,Banque BB,1,New York,1,workday,citi.wd5/2,,https://jobs.citi.com
+Citi,Banque BB,1,New York,1,sitemap,jobs\.citi\.com/job/([^/]+)/([^/]+)/\d+/\d+,https://jobs.citi.com/sitemap.xml,https://jobs.citi.com
 Crédit Agricole CIB,Banque BB,1,Paris,1,html,/offre-de-emploi/emploi-[a-z0-9-]+_\d+\.aspx,https://jobs.ca-cib.com/offre-de-emploi/liste-offres.aspx?mode=list,https://www.ca-cib.com/careers
 Deutsche Bank,Banque BB,1,Frankfurt,1,beesite,api-deutschebank.beesite.de,,https://careers.db.com
 Goldman Sachs,Banque BB,1,New York,1,goldman,,,https://www.goldmansachs.com/careers
@@ -64,6 +67,7 @@ MUFG,Banque BB,2,Tokyo,1,workday,mufgub.wd3/MUFG-Careers,,https://www.mufgemea.c
 Mizuho,Banque BB,2,Tokyo,1,workday,mizuho.wd1/mizuhoamericas,,https://www.mizuhogroup.com/americas/careers
 Nomura,Banque BB,2,Tokyo,1,oleeo,nomuracampus,,https://www.nomura.com/careers
 RBC Capital Markets,Banque BB,2,Toronto,1,workday,rbc.wd3/RBCEARLYTALENT1,,https://jobs.rbc.com
+RBC Capital Markets,Banque BB,2,Toronto,1,phenom,jobs.rbc.com/ca/en,,https://jobs.rbc.com
 Santander CIB,Banque BB,2,Madrid,,workday,santander.wd3/SantanderCareers,,https://www.santandercib.com/careers
 Wells Fargo,Banque BB,2,New York,1,oleeo,wellsfargo,,https://www.wellsfargojobs.com
 Edmond de Rothschild Corporate Finance,Boutique M&A,2,Paris,1,manuel,,,https://www.edmond-de-rothschild.com/
@@ -116,6 +120,7 @@ KPMG,Transaction Services,2,Amstelveen,1,manuel,,,https://kpmg.com/xx/en/careers
 PwC,Transaction Services,2,London,1,workday,pwc.wd3/Global_Campus_Careers,,https://www.pwc.com/gx/en/careers.html
 BBVA CIB,Banque BB,3,Madrid,,workday,bbva.wd3/BBVA,,https://www.bbva.com/en/careers
 BMO Capital Markets,Banque BB,3,Toronto,,workday,bmo.wd3/Campus,,https://jobs.bmo.com
+BMO Capital Markets,Banque BB,3,Toronto,,phenom,jobs.bmo.com/global/en,,https://jobs.bmo.com
 ING,Banque BB,3,Amsterdam,,workday,ing.wd3/ICSGBLCOR|ICSFRADIR,,https://www.ing.jobs
 Scotiabank,Banque BB,3,Toronto,,rss,,https://jobs.scotiabank.com/services/rss/job/?locale=en_US&keywords=intern,https://jobs.scotiabank.com
 Standard Chartered,Banque BB,3,London,,rss,,https://jobs.standardchartered.com/services/rss/job/?locale=en_GB&keywords=intern,https://jobs.standardchartered.com
