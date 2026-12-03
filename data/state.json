@@ -78729,7 +78729,7 @@
 "last_deep": "2026-12-03T05:45:47+00:00",
 "last_deep_boards": "2026-12-03T03:01:03+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-03T06:15:36+00:00",
+"last_full": "2026-12-03T06:30:50+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -80466,7 +80466,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -80474,7 +80474,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -80528,7 +80528,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -80536,7 +80536,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -80577,14 +80577,14 @@
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:17:53+00:00",
+"cooldown_until": "2026-12-03T10:36:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-01T22:45:34+00:00",
 "max_raw": 730,
-"n429": 7,
+"n429": 8,
 "raw": 504,
 "suspect": 1
 },
@@ -80602,21 +80602,21 @@
 },
 "Bain Capital#workday#baincapital.wd1/External_Public": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:22:53+00:00",
+"cooldown_until": "2026-12-03T10:40:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-01T23:01:03+00:00",
 "max_raw": 36,
-"n429": 7,
+"n429": 8,
 "raw": 34
 },
 "Bank of America#oleeo#bankcampuscareers": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 125,
 "raw": 30
 },
@@ -80661,7 +80661,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -80723,21 +80723,21 @@
 "raw": 29
 },
 "Canaccord Genuity#workday#cgf.wd10/CG": {
-"cooldown_until": "2026-12-03T06:16:18+00:00",
+"cooldown_until": "2026-12-03T10:37:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T09:01:04+00:00",
-"fails": 7,
+"fails": 8,
 "last_ok": "2026-12-02T08:45:34+00:00",
 "max_raw": 46,
-"n429": 7,
+"n429": 8,
 "raw": 40
 },
 "Capza#smartrecruiters#capza": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80768,20 +80768,20 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
 "Citi#workday#citi.wd5/2": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:26:53+00:00",
+"cooldown_until": "2026-12-03T10:42:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-01T22:45:34+00:00",
 "max_raw": 2000,
-"n429": 7,
+"n429": 8,
 "raw": 2000,
 "suspect": 1
 },
@@ -80789,7 +80789,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -80797,7 +80797,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -80805,7 +80805,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -80813,7 +80813,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80821,7 +80821,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 741,
 "raw": 718
 },
@@ -80829,7 +80829,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 572,
 "raw": 563
 },
@@ -80849,7 +80849,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -80857,7 +80857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -80865,7 +80865,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 29,
 "raw": 26
 },
@@ -80873,7 +80873,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 126,
 "raw": 52
 },
@@ -80881,7 +80881,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -80901,7 +80901,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 150,
 "raw": 89
 },
@@ -80909,7 +80909,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -80917,7 +80917,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 232,
 "raw": 156
 },
@@ -80936,38 +80936,38 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 62,
 "raw": 57
 },
 "Guggenheim Partners#workday#guggenheim.wd1/Guggenheim_Careers_Campus|Guggenheim_Undergraduate_Programs|Guggenheim_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:24:53+00:00",
+"cooldown_until": "2026-12-03T10:37:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-01T23:01:03+00:00",
 "max_raw": 50,
-"n429": 7,
+"n429": 8,
 "raw": 49
 },
 "Gunvor#workday#gunvor.wd3/Gunvor_Careers": {
-"cooldown_until": "2026-12-03T06:21:53+00:00",
+"cooldown_until": "2026-12-03T10:43:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T08:01:02+00:00",
-"fails": 11,
+"fails": 12,
 "last_ok": "2026-12-02T07:45:35+00:00",
 "max_raw": 40,
-"n429": 7,
+"n429": 8,
 "raw": 32
 },
 "HPS Investment Partners#greenhouse#hpsinvestmentpartners": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -80975,7 +80975,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 7,
+"fails": 8,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -81042,7 +81042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -81062,16 +81062,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 5000,
-"raw": 1205,
+"raw": 1208,
 "raw_deep": 5000
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -81079,7 +81079,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -81087,7 +81087,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 202,
 "raw": 194
 },
@@ -81095,7 +81095,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -81138,7 +81138,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -81147,7 +81147,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -81156,7 +81156,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -81165,7 +81165,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -81174,7 +81174,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -81182,7 +81182,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -81201,7 +81201,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 116,
 "raw": 104
 },
@@ -81233,27 +81233,27 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 37,
 "raw": 16
 },
 "Moelis & Company#workday#moelis.wd1/University-Hires|Experienced-Hires": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:24:53+00:00",
+"cooldown_until": "2026-12-03T10:43:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-01T23:01:03+00:00",
 "max_raw": 38,
-"n429": 7,
+"n429": 8,
 "raw": 27
 },
 "Morgan Stanley#oleeo#morganstanley": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 138,
 "raw": 59
 },
@@ -81284,19 +81284,19 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 37,
 "raw": 11
 },
 "Oaktree Capital#workday#oaktree.wd1/Oaktree": {
-"cooldown_until": "2026-12-03T06:23:53+00:00",
+"cooldown_until": "2026-12-03T10:33:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-02T08:45:34+00:00",
-"fails": 8,
+"fails": 9,
 "last_ok": "2026-12-02T08:30:58+00:00",
 "max_raw": 61,
-"n429": 7,
+"n429": 8,
 "raw": 50
 },
 "Ontario Teachers' (OTPP)#workday#otppb.wd3/OntarioTeachers_Careers": {
@@ -81314,19 +81314,19 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 10,
 "raw": 7
 },
 "PJT Partners#workday#pjtpartners.wd1/Careers": {
-"cooldown_until": "2026-12-03T06:16:18+00:00",
+"cooldown_until": "2026-12-03T10:46:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
 "fail_since": "2026-12-02T08:01:02+00:00",
-"fails": 11,
+"fails": 12,
 "last_ok": "2026-12-02T07:45:35+00:00",
 "max_raw": 56,
-"n429": 7,
+"n429": 8,
 "raw": 41
 },
 "PSP Investments#workday#investpsp.wd3/psp_careers": {
@@ -81344,7 +81344,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -81352,26 +81352,26 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 15,
 "raw": 3
 },
 "Perella Weinberg Partners#workday#pwp.wd1/PWP_Experienced_Opportunities": {
-"cooldown_until": "2026-12-03T06:16:19+00:00",
+"cooldown_until": "2026-12-03T10:35:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T08:45:34+00:00",
-"fails": 8,
+"fails": 9,
 "last_ok": "2026-12-02T08:30:58+00:00",
 "max_raw": 8,
-"n429": 7,
+"n429": 8,
 "raw": 3
 },
 "Permira#greenhouse#permiraexternalprivate": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -81401,21 +81401,21 @@
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-03T06:15:53+00:00",
+"cooldown_until": "2026-12-03T10:40:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T02:01:03+00:00",
-"fails": 35,
+"fails": 36,
 "last_ok": "2026-12-02T01:45:43+00:00",
 "max_raw": 71,
-"n429": 7,
+"n429": 8,
 "raw": 15
 },
 "QIA#oracle#fa-esgr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -81448,7 +81448,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -81467,7 +81467,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -81500,7 +81500,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -81519,7 +81519,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -81527,7 +81527,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -81535,7 +81535,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 65,
 "raw": 63
 },
@@ -81543,7 +81543,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 126,
 "raw": 105
 },
@@ -81551,7 +81551,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -81571,7 +81571,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -81588,21 +81588,21 @@
 "raw": 69
 },
 "Triton Partners#workday#tritonpartners.wd3/External": {
-"cooldown_until": "2026-12-03T06:20:53+00:00",
+"cooldown_until": "2026-12-03T10:40:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T08:45:34+00:00",
-"fails": 8,
+"fails": 9,
 "last_ok": "2026-12-02T08:30:58+00:00",
 "max_raw": 6,
-"n429": 7,
+"n429": 8,
 "raw": 6
 },
 "Vista Equity Partners#html#/jobs/\\d+/[^/\\\"']+/job": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -81610,7 +81610,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 39,
 "raw": 31
 },
@@ -81630,7 +81630,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -81638,7 +81638,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -81659,7 +81659,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T06:15:36+00:00",
+"last_ok": "2026-12-03T06:30:50+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
