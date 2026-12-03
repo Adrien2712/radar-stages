@@ -3247,6 +3247,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "093eb4c4887193a3",
@@ -3474,11 +3475,22 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"rolling": true,
+"start": "2027-06",
+"study": [
+"année pénultième",
+"dernière année"
+],
+"team": "Restructuring"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "09f0bd9e5c42a6ad",
 "key": "102161055968",
-"level": "B",
+"level": "A",
 "location": "Zurich",
 "missing": 0,
 "posted": null,
@@ -3486,8 +3498,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Corporate Banking Summer Analyst Zurich Switzerland 2027",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/zurich/banking-corporate-banking-summer-analyst-zurich-switzerland-2027/287/102161055968"
 },
 "09f744a16432b4e9": {
@@ -5996,6 +6010,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "1359dd6ce96f00f7",
@@ -8221,6 +8236,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "1a020bbc4ae2bf01",
@@ -10425,6 +10441,13 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Stage",
+"details": {
+"grad_years": [
+2028
+],
+"team": "Markets"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "2103a11b74050da8",
@@ -10437,6 +10460,7 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Commercial Banking Internship Sao Paulo Brazil 2026",
 "url": "https://jobs.citi.com/job/sao-paulo/banking-commercial-banking-internship-sao-paulo-brazil-2026/287/102247788912"
@@ -11529,11 +11553,26 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"grad_years": [
+2027,
+2028,
+2029
+],
+"languages": [
+"finnois"
+],
+"rolling": true,
+"start": "2027-03",
+"team": "Restructuring"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "2484174d82e1b7f9",
 "key": "102161054192",
-"level": "B",
+"level": "A",
 "location": "Finland",
 "missing": 0,
 "posted": null,
@@ -11541,8 +11580,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Corporate Banking Placement Analyst Helsinki Finland 2027 March Start",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/finland/banking-corporate-banking-placement-analyst-helsinki-finland-2027-march-start/287/102161054192"
 },
 "2489679f95f62913": {
@@ -12134,6 +12175,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "25ff06095ee976e6",
@@ -12947,11 +12989,24 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028
+],
+"languages": [
+"italien"
+],
+"rolling": true,
+"start": "2027-06",
+"team": "M&A / IBD"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "28ee046a33ba0afa",
 "key": "102161052288",
-"level": "B",
+"level": "A",
 "location": "Milano",
 "missing": 0,
 "posted": null,
@@ -12959,8 +13014,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Commercial Banking Summer Analyst Milan Italy 2027",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/milano/banking-commercial-banking-summer-analyst-milan-italy-2027/287/102161052288"
 },
 "296209ddaa627101": {
@@ -13643,6 +13700,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "2b1bb384bb22f419",
@@ -14928,6 +14986,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "2f43d43bed6cc34c",
@@ -15992,6 +16051,7 @@
 "category": "Banque BB",
 "company": "BMO Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "31c3a853c23d6bce",
@@ -16245,6 +16305,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "3274c204fd8b854a",
@@ -19615,6 +19676,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "3e044df188caf4a0",
@@ -27299,6 +27361,13 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028
+]
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "56f1e6839374e498",
@@ -27311,6 +27380,7 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Chief Operating Office Summer Analyst Uk Belfast 2027",
 "url": "https://jobs.citi.com/job/belfast/chief-operating-office-summer-analyst-uk-belfast-2027/287/102161063664"
@@ -28708,11 +28778,24 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"deadline": "2026-10-30",
+"duration": "10 sem.",
+"grad_years": [
+2027,
+2028
+],
+"study": [
+"année pénultième"
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "5bca3f6a1fdb0d33",
 "key": "102161045408",
-"level": "B",
+"level": "A",
 "location": "Singapore",
 "missing": 0,
 "posted": null,
@@ -28720,8 +28803,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Commercial Banking Summer Analyst Singapore Apac 2027",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/singapore/banking-commercial-banking-summer-analyst-singapore-apac-2027/287/102161045408"
 },
 "5bf0a36f2ebfeb11": {
@@ -31119,6 +31204,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "631ae5b3e5982acc",
@@ -32740,6 +32826,19 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"deadline": "2026-10-30",
+"duration": "10 sem.",
+"grad_years": [
+2027,
+2028
+],
+"rolling": true,
+"study": [
+"année pénultième"
+]
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "690ed360ea46d465",
@@ -32752,6 +32851,7 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Commercial Banking Summer Analyst Hong Kong Apac 2027",
 "url": "https://jobs.citi.com/job/kowloon/banking-commercial-banking-summer-analyst-hong-kong-apac-2027/287/102161045376"
@@ -33376,6 +33476,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "6b2163a17024cc8d",
@@ -33590,6 +33691,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "6bbb9c39480980b7",
@@ -33754,11 +33856,24 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"grad_years": [
+2028
+],
+"languages": [
+"allemand"
+],
+"rolling": true,
+"start": "2027-06",
+"team": "M&A / IBD"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "6c1cc618ecd466ec",
 "key": "102161052496",
-"level": "B",
+"level": "A",
 "location": "Frankfurt Am Main",
 "missing": 0,
 "posted": null,
@@ -33766,8 +33881,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Commercial Banking Summer Analyst Frankfurt Germany 2027",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/frankfurt-am-main/banking-commercial-banking-summer-analyst-frankfurt-germany-2027/287/102161052496"
 },
 "6c1d9920513d7725": {
@@ -34023,6 +34140,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "6c77b54fe5099ba1",
@@ -34903,6 +35021,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "6f5ca996c88a2b9e",
@@ -36486,6 +36605,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "73856f420afe6d4f",
@@ -39644,6 +39764,7 @@
 "category": "Banque BB",
 "company": "BMO Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "7dec9635180040a4",
@@ -41293,6 +41414,7 @@
 "category": "Banque BB",
 "company": "BMO Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "827821fa7e8003b3",
@@ -44579,6 +44701,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "8dab88cbcbc8e57d",
@@ -51039,6 +51162,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "9f8068a1e8edc11b",
@@ -52251,6 +52375,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "a432fb134bcc5f3b",
@@ -54025,6 +54150,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "a9a57c893a589c8e",
@@ -54513,6 +54639,7 @@
 "category": "Banque BB",
 "company": "BMO Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "aace6ff8533110ef",
@@ -54788,11 +54915,21 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Summer",
+"details": {
+"duration": "10 sem.",
+"rolling": true,
+"study": [
+"année pénultième",
+"dernière année"
+],
+"team": "M&A / IBD"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "abd2b161a32f9f8a",
 "key": "102161051408",
-"level": "B",
+"level": "A",
 "location": "London",
 "missing": 0,
 "posted": null,
@@ -54800,8 +54937,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Financing Summer Analyst London United Kingdom 2027",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/london/banking-financing-summer-analyst-london-united-kingdom-2027/287/102161051408"
 },
 "abe3a5a010a69f5d": {
@@ -58189,11 +58328,24 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Stage",
+"details": {
+"languages": [
+"néerlandais"
+],
+"rolling": true,
+"start": "2027-01",
+"study": [
+"année pénultième",
+"dernière année"
+],
+"team": "Restructuring"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "b6a6869b21089f3f",
 "key": "102161056240",
-"level": "B",
+"level": "A",
 "location": "Amsterdam",
 "missing": 0,
 "posted": null,
@@ -58201,8 +58353,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Corporate Banking Placement Analyst Amsterdam The Netherlands 2027 January June Start",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/amsterdam/banking-corporate-banking-placement-analyst-amsterdam-the-netherlands-2027-january-june-start/287/102161056240"
 },
 "b6ac59a2e7d1b1fb": {
@@ -60941,6 +61095,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "be342b4228680a1b",
@@ -72824,6 +72979,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "e1c7e4ea564e801f",
@@ -73608,6 +73764,7 @@
 "category": "Banque BB",
 "company": "BMO Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "e3d8b4fa2f5c698b",
@@ -75087,6 +75244,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Stage",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "e7c1dc518636f1bf",
@@ -76578,11 +76736,22 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Stage",
+"details": {
+"duration": "6 mois",
+"rolling": true,
+"start": "2027-03",
+"study": [
+"année pénultième",
+"dernière année"
+],
+"team": "Restructuring"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "ece2ced242d8e147",
 "key": "102161052320",
-"level": "B",
+"level": "A",
 "location": "Copenhagen",
 "missing": 0,
 "posted": null,
@@ -76590,8 +76759,10 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Banking Corporate Banking Placement Analyst Copenhagen Denmark 2027 January Start",
+"upgraded": true,
 "url": "https://jobs.citi.com/job/copenhagen/banking-corporate-banking-placement-analyst-copenhagen-denmark-2027-january-start/287/102161052320"
 },
 "eced312e466e7ea2": {
@@ -77381,6 +77552,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "eeb5eb1277391a1c",
@@ -78260,6 +78432,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "f12ea0ec524b5fc4",
@@ -80203,6 +80376,10 @@
 "category": "Banque BB",
 "company": "Citi",
 "cycle": "Stage",
+"details": {
+"start": "2026-03"
+},
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "New York",
 "id": "f7f7aae7c50f0a60",
@@ -80215,6 +80392,7 @@
 "seed": true,
 "skey": "Citi#sitemap#jobs\\.citi\\.com/job/([^/]+)/([^/]+)/\\d+/\\d+",
 "source": "sitemap",
+"text_saved": true,
 "tier": "1",
 "title": "Estagio Exclusivo Pcd Markets Internship Sao Paulo Brazil 2026",
 "url": "https://jobs.citi.com/job/sao-paulo/estagio-exclusivo-pcd-markets-internship-sao-paulo-brazil-2026/287/102161042928"
@@ -80379,6 +80557,7 @@
 "category": "Banque BB",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
+"details_tried": true,
 "first_seen": "2026-12-03T08:30:51+00:00",
 "hq": "Toronto",
 "id": "f881feabfcc67286",
@@ -82799,10 +82978,10 @@
 "at": "2026-12-03T06:45:36+00:00",
 "rows": []
 },
-"last_deep": "2026-12-03T07:45:36+00:00",
+"last_deep": "2026-12-03T08:45:44+00:00",
 "last_deep_boards": "2026-12-03T03:01:03+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-03T08:30:51+00:00",
+"last_full": "2026-12-03T08:45:44+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -84539,7 +84718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -84547,7 +84726,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 23,
 "raw": 12
 },
@@ -84602,7 +84781,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -84610,12 +84789,13 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
 },
 "Apollo#workday#athene.wd5/Apollo_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:29:55+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -84699,7 +84879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 27,
 "raw": 27
 },
@@ -84707,7 +84887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 125,
 "raw": 30
 },
@@ -84728,7 +84908,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 263,
 "raw": 263
 },
@@ -84760,7 +84940,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -84836,11 +85016,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
 "Carlyle#workday#carlyle.wd1/Carlyle": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:18:55+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -84867,7 +85048,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84875,7 +85056,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 3067,
 "raw": 3067
 },
@@ -84896,7 +85077,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -84904,7 +85085,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -84912,7 +85093,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -84920,7 +85101,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84928,7 +85109,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 741,
 "raw": 718
 },
@@ -84936,7 +85117,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 572,
 "raw": 564
 },
@@ -84956,7 +85137,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -84964,7 +85145,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -84972,7 +85153,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 29,
 "raw": 26
 },
@@ -84980,7 +85161,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 126,
 "raw": 52
 },
@@ -84988,7 +85169,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -85005,7 +85186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 150,
 "raw": 88
 },
@@ -85013,7 +85194,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -85021,11 +85202,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 232,
 "raw": 156
 },
 "Golub Capital#workday#golubcapital.wd501/Golub_Capital_Careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:21:55+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -85040,7 +85222,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 62,
 "raw": 57
 },
@@ -85072,7 +85254,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -85080,7 +85262,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 16,
+"fails": 17,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -85149,7 +85331,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -85169,7 +85351,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 5000,
 "raw": 1207,
 "raw_deep": 5000
@@ -85178,7 +85360,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 84,
 "raw": 55
 },
@@ -85186,7 +85368,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -85194,7 +85376,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 202,
 "raw": 194
 },
@@ -85202,7 +85384,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -85246,7 +85428,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -85255,7 +85437,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -85264,7 +85446,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -85273,7 +85455,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -85282,7 +85464,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -85290,7 +85472,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -85310,7 +85492,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 116,
 "raw": 104
 },
@@ -85342,7 +85524,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 37,
 "raw": 16
 },
@@ -85362,7 +85544,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 138,
 "raw": 59
 },
@@ -85394,11 +85576,12 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 37,
 "raw": 11
 },
 "Oaktree Capital#workday#oaktree.wd1/Oaktree": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:33:05+00:00",
 "error": "HTTPError: HTTP Error 429: Too Many Requests",
 "ever_ok": true,
@@ -85424,7 +85607,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -85441,6 +85624,7 @@
 "raw": 41
 },
 "PSP Investments#workday#investpsp.wd3/psp_careers": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:18:55+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -85455,7 +85639,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -85463,7 +85647,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -85482,7 +85666,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -85526,7 +85710,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -85567,7 +85751,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -85587,7 +85771,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -85620,7 +85804,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -85639,7 +85823,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -85647,7 +85831,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -85655,7 +85839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 65,
 "raw": 63
 },
@@ -85663,7 +85847,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 126,
 "raw": 105
 },
@@ -85671,7 +85855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -85691,7 +85875,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -85708,6 +85892,7 @@
 "raw": 69
 },
 "Triton Partners#workday#tritonpartners.wd3/External": {
+"alerted": true,
 "cooldown_until": "2026-12-03T10:40:05+00:00",
 "error": "Throttled: 429 myworkdayjobs.com demande de ralentir : en pause",
 "ever_ok": true,
@@ -85722,7 +85907,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -85730,7 +85915,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 39,
 "raw": 31
 },
@@ -85750,7 +85935,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -85758,7 +85943,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -85779,7 +85964,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T08:30:51+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
@@ -85787,9 +85972,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-03T07:45:36+00:00",
+"last_ok": "2026-12-03T08:45:44+00:00",
 "max_raw": 118,
-"raw": 115
+"raw": 117
 }
 },
 "supabase_ping": "2026-12-02T13:15:35+00:00",
