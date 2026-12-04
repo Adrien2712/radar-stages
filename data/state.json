@@ -84279,7 +84279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -84287,7 +84287,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -84369,7 +84369,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 28,
 "raw": 26
 },
@@ -84377,7 +84377,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 125,
 "raw": 28
 },
@@ -84396,9 +84396,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 270,
-"raw": 243
+"raw": 213
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-04T17:22:51+00:00",
@@ -84474,7 +84474,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 55,
 "raw": 32,
 "raw_deep": 32
@@ -84523,7 +84523,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84531,7 +84531,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 3084,
 "raw": 3057
 },
@@ -84566,7 +84566,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -84590,7 +84590,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 577,
 "raw": 568
 },
@@ -84616,7 +84616,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -84632,7 +84632,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -84640,7 +84640,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -84665,7 +84665,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -84673,7 +84673,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 232,
 "raw": 157
 },
@@ -84722,7 +84722,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84731,7 +84731,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 149,
+"fails": 150,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -84815,13 +84815,14 @@
 "last_ok": "2026-12-04T17:15:39+00:00",
 "max_raw": 5000,
 "raw": 1210,
-"raw_deep": 4998
+"raw_deep": 4998,
+"suspect": 1
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 84,
 "raw": 53
 },
@@ -84829,7 +84830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -84881,7 +84882,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -84890,7 +84891,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -84899,7 +84900,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -84908,7 +84909,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -84917,7 +84918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 43,
 "raw": 42
 },
@@ -84975,7 +84976,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 37,
 "raw": 16
 },
@@ -84995,7 +84996,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -85051,7 +85052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -85091,7 +85092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -85110,7 +85111,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -85205,7 +85206,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -85304,7 +85305,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -85358,7 +85359,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T17:15:39+00:00",
+"last_ok": "2026-12-04T17:21:16+00:00",
 "max_raw": 5,
 "raw": 5
 },
