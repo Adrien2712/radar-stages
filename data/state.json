@@ -63444,6 +63444,7 @@
 },
 "c81b683619f680a0": {
 "category": "Boutique M&A",
+"close_checked": true,
 "company": "Moelis & Company",
 "cycle": "Spring / Insight",
 "details": {
@@ -63461,7 +63462,7 @@
 "key": "508",
 "level": "A",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "London / UK",
 "seed": false,
@@ -83990,7 +83991,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -83998,7 +83999,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -84079,7 +84080,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 28,
 "raw": 26
 },
@@ -84087,7 +84088,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 125,
 "raw": 28
 },
@@ -84106,9 +84107,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 270,
-"raw": 236
+"raw": 206
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-05T00:06:48+00:00",
@@ -84185,7 +84186,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 55,
 "raw": 31,
 "raw_deep": 32
@@ -84232,7 +84233,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84240,7 +84241,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 3084,
 "raw": 3071
 },
@@ -84275,7 +84276,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -84299,7 +84300,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 577,
 "raw": 569
 },
@@ -84325,7 +84326,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -84341,7 +84342,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -84349,7 +84350,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -84374,7 +84375,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -84382,7 +84383,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 232,
 "raw": 156
 },
@@ -84433,7 +84434,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84442,7 +84443,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 176,
+"fails": 177,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -84527,13 +84528,14 @@
 "last_ok": "2026-12-04T23:45:38+00:00",
 "max_raw": 5000,
 "raw": 1225,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 84,
 "raw": 53
 },
@@ -84541,7 +84543,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -84597,7 +84599,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -84606,7 +84608,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 85,
 "raw": 48,
 "raw_deep": 48
@@ -84615,7 +84617,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -84624,7 +84626,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 137,
 "raw": 85,
 "raw_deep": 85
@@ -84633,7 +84635,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 43,
 "raw": 42
 },
@@ -84689,9 +84691,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 37,
-"raw": 16
+"raw": 15
 },
 "Moelis & Company#workday#moelis.wd1/University-Hires|Experienced-Hires": {
 "cooldown_until": "2026-12-05T00:31:48+00:00",
@@ -84707,7 +84709,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -84765,7 +84767,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -84801,7 +84803,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -84820,7 +84822,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -84916,7 +84918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -85015,7 +85017,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -85069,7 +85071,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-04T23:45:38+00:00",
+"last_ok": "2026-12-04T23:58:51+00:00",
 "max_raw": 5,
 "raw": 5
 },
