@@ -83658,10 +83658,10 @@
 "Alantra#workday#alantra.wd3/Alantra": {
 "alerted": true,
 "cooldown_until": "2026-12-05T07:23:40+00:00",
-"error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "ever_ok": true,
 "fail_since": "2026-12-02T02:45:44+00:00",
-"fails": 46,
+"fails": 47,
 "last_ok": "2026-12-02T02:30:48+00:00",
 "max_raw": 53,
 "n429": 8,
@@ -83692,7 +83692,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -83700,7 +83700,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -83728,10 +83728,10 @@
 },
 "Ares Management#workday#aresmgmt.wd1/External": {
 "cooldown_until": "2026-12-05T07:25:40+00:00",
-"error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 3,
+"fails": 4,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 251,
 "raw": 110
@@ -83781,7 +83781,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 28,
 "raw": 26
 },
@@ -83789,7 +83789,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 125,
 "raw": 28
 },
@@ -83808,9 +83808,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 270,
-"raw": 236
+"raw": 206
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-05T10:45:49+00:00",
@@ -83887,7 +83887,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 55,
 "raw": 31,
 "raw_deep": 31
@@ -83934,7 +83934,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -83942,7 +83942,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 3084,
 "raw": 3069
 },
@@ -83977,7 +83977,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -84001,7 +84001,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 577,
 "raw": 568
 },
@@ -84027,7 +84027,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -84043,7 +84043,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -84051,7 +84051,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -84076,7 +84076,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -84084,7 +84084,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 232,
 "raw": 156
 },
@@ -84135,7 +84135,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84144,7 +84144,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 207,
+"fails": 208,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -84227,13 +84227,14 @@
 "last_ok": "2026-12-05T07:15:34+00:00",
 "max_raw": 5000,
 "raw": 1221,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "Jefferies#oleeo#jefferies": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 84,
 "raw": 53
 },
@@ -84241,7 +84242,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -84295,7 +84296,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -84304,7 +84305,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 85,
 "raw": 47,
 "raw_deep": 48
@@ -84313,7 +84314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 137,
 "raw": 84,
 "raw_deep": 85
@@ -84322,7 +84323,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 137,
 "raw": 84,
 "raw_deep": 85
@@ -84331,7 +84332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 43,
 "raw": 42
 },
@@ -84387,16 +84388,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 37,
 "raw": 15
 },
 "Moelis & Company#workday#moelis.wd1/University-Hires|Experienced-Hires": {
 "cooldown_until": "2026-12-05T07:19:40+00:00",
-"error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
+"error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 3,
+"fails": 4,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 38,
 "raw": 25
@@ -84405,7 +84406,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -84463,7 +84464,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -84499,7 +84500,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -84518,7 +84519,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -84614,7 +84615,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -84713,7 +84714,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -84767,7 +84768,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-05T07:15:34+00:00",
+"last_ok": "2026-12-05T07:28:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
