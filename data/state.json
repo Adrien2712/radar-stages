@@ -26882,7 +26882,7 @@
 "key": "744000160867459",
 "level": "A",
 "location": "London, GB",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-10",
 "region": "London / UK",
 "seed": false,
@@ -79881,10 +79881,10 @@
 "at": "2026-12-07T06:45:33+00:00",
 "rows": []
 },
-"last_deep": "2026-12-07T08:45:35+00:00",
+"last_deep": "2026-12-07T09:45:35+00:00",
 "last_deep_boards": "2026-12-07T09:01:02+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-07T09:30:52+00:00",
+"last_full": "2026-12-07T09:45:35+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -80300,9 +80300,27 @@
 "error": null,
 "fails": 0,
 "highlights": [
+"9900665 Technology Application Strategy [L7] 1",
+"9900372 Messaging and Firmwide Applications [L8] 1",
+"DB2 Application Database Administrator - Assistant Vice President",
+"Applications Development Senior Programmer Analyst",
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "history": [
+{
+"added": [
+"9900677 Unsecured Lending - Open Market and Cross Sell [L6] 1",
+"9900665 Technology Application Strategy [L7] 1",
+"9900372 Messaging and Firmwide Applications [L8] 1",
+"Senior Java, Spring Boot and Apache Kafka Engineer",
+"DB2 Application Database Administrator - Assistant Vice President",
+"Applications Development Senior Programmer Analyst",
+"🔗 Nouveau lien : Senior Java, Spring Boot and Apache Kafka Engineer",
+"🔗 Nouveau lien : DB2 Application Database Administrator - Assistant Vice President"
+],
+"at": "2026-12-07T09:45:35+00:00",
+"removed": []
+},
 {
 "added": [
 "🔗 Nouveau lien : Technology - Application Development, Placement Analyst, Belfast 2027",
@@ -80378,17 +80396,16 @@
 "removed": [
 "Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027"
 ]
-},
-{
-"added": [
-"🔗 Nouveau lien : Banking, Investment Banking, Summer Analyst, London – United Kingdom 2027"
-],
-"at": "2026-12-02T18:01:04+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-07T06:45:33+00:00",
+"last_change": "2026-12-07T09:45:35+00:00",
 "lines": [
+"9900677 Unsecured Lending - Open Market and Cross Sell [L6] 1",
+"9900665 Technology Application Strategy [L7] 1",
+"9900372 Messaging and Firmwide Applications [L8] 1",
+"Senior Java, Spring Boot and Apache Kafka Engineer",
+"DB2 Application Database Administrator - Assistant Vice President",
+"Applications Development Senior Programmer Analyst",
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "links": {
@@ -80400,17 +80417,9 @@
 "https://jobs.citi.com/early-career-programs-internships": "Internships",
 "https://jobs.citi.com/early-career-programs-pre-internships": "Pre-Internships",
 "https://jobs.citi.com/early-careers": "Learn About Early Careers",
-"https://jobs.citi.com/job/belfast/technology-application-development-placement-analyst-belfast-2027/287/102321783440": "Technology - Application Development, Placement Analyst, Belfast 2027",
-"https://jobs.citi.com/job/boston/banking-investment-banking-summer-analyst-boston-technology-software-us-2028/287/104034765216": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
-"https://jobs.citi.com/job/chicago/banking-investment-banking-summer-analyst-chicago-us-2028/287/104042601120": "Banking - Investment Banking, Summer Analyst, Chicago - US, 2028",
-"https://jobs.citi.com/job/houston/banking-investment-banking-summer-analyst-houston-us-2028/287/104042601312": "Banking - Investment Banking, Summer Analyst, Houston - US, 2028",
-"https://jobs.citi.com/job/new-york/banking-capital-markets-latam-summer-analyst-new-york-city-us-2028/287/104042601328": "Banking - Capital Markets LatAm, Summer Analyst, New York City - US, 2028",
-"https://jobs.citi.com/job/new-york/banking-investment-banking-latam-summer-analyst-new-york-city-us-2028/287/104042601360": "Banking - Investment Banking – LatAm Summer Analyst, New York City - US, 2028",
-"https://jobs.citi.com/job/new-york/banking-investment-banking-summer-analyst-new-york-us-2028/287/104042601824": "Banking - Investment Banking, Summer Analyst, New York - US 2028",
-"https://jobs.citi.com/job/san-francisco/banking-investment-banking-summer-analyst-san-francisco-healthcare-us-2028/287/104034765344": "Banking - Investment Banking, Summer Analyst, San Francisco Healthcare - US, 2028",
-"https://jobs.citi.com/job/san-francisco/banking-investment-banking-summer-analyst-san-francisco-technology-us-2028/287/104034779776": "Banking - Investment Banking, Summer Analyst, San Francisco Technology - US, 2028",
-"https://jobs.citi.com/job/toronto/banking-corporate-banking-corporates-summer-analyst-toronto-can-2027/287/93908517216": "Banking - Corporate Banking Corporates, Summer Analyst, Toronto - CAN, 2027",
-"https://jobs.citi.com/job/toronto/banking-investment-banking-summer-analyst-toronto-can-2028/287/104049605568": "Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028"
+"https://jobs.citi.com/job/chennai/senior-java-spring-boot-and-apache-kafka-engineer/287/104166913696": "Senior Java, Spring Boot and Apache Kafka Engineer",
+"https://jobs.citi.com/job/pune/applications-development-senior-programmer-analyst/287/104289197760": "Applications Development Senior Programmer Analyst",
+"https://jobs.citi.com/job/pune/db2-application-database-administrator-assistant-vice-president/287/104289200544": "DB2 Application Database Administrator - Assistant Vice President"
 },
 "since": "2026-10-09T14:00:25+00:00",
 "status": ""
@@ -81649,7 +81658,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -81657,7 +81666,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 23,
 "raw": 11
 },
@@ -81665,7 +81674,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "raw_deep": 0,
@@ -81710,7 +81719,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -81718,7 +81727,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -81748,11 +81757,11 @@
 },
 "Ares Management#workday#aresmgmt.wd1/External": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:40:04+00:00",
+"cooldown_until": "2026-12-07T13:06:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T10:15:35+00:00",
 "max_raw": 251,
 "raw": 109
@@ -81790,11 +81799,11 @@
 },
 "Bain Capital#workday#baincapital.wd1/External_Public": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:40:04+00:00",
+"cooldown_until": "2026-12-07T13:13:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 18,
+"fails": 19,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 36,
 "raw": 33
@@ -81803,7 +81812,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 28,
 "raw": 17
 },
@@ -81811,16 +81820,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 125,
 "raw": 19
 },
 "Bank of America#workday#ghr.wd1/lateral-emea|Lateral-US": {
-"cooldown_until": "2026-12-07T09:41:04+00:00",
+"cooldown_until": "2026-12-07T13:15:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T10:15:35+00:00",
 "max_raw": 2088,
 "raw": 254,
@@ -81830,7 +81839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 270,
 "raw": 224
 },
@@ -81859,7 +81868,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -81901,7 +81910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:01:02+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 47,
 "raw": 28,
 "raw_deep": 28
@@ -81910,7 +81919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 55,
 "raw": 32,
 "raw_deep": 32
@@ -81919,7 +81928,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:01:02+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 46,
 "raw": 37,
 "raw_deep": 37
@@ -81928,7 +81937,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81959,7 +81968,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81967,16 +81976,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 3084,
 "raw": 2989
 },
 "Citi#workday#citi.wd5/2": {
-"cooldown_until": "2026-12-07T09:36:04+00:00",
+"cooldown_until": "2026-12-07T12:47:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T10:15:35+00:00",
 "max_raw": 2000,
 "raw": 281,
@@ -81986,7 +81995,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -81994,7 +82003,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -82002,7 +82011,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -82010,7 +82019,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82018,7 +82027,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 741,
 "raw": 712
 },
@@ -82026,7 +82035,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 577,
 "raw": 564
 },
@@ -82044,7 +82053,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -82052,7 +82061,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -82060,7 +82069,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 29,
 "raw": 19
 },
@@ -82068,7 +82077,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -82076,9 +82085,10 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 9,
-"raw": 1
+"raw": 0,
+"zero_since": "2026-12-07T09:45:35+00:00"
 },
 "Fortress Investment Group#workday#fortress.wd503/Careers": {
 "cooldown_until": "2026-12-07T11:48:25+00:00",
@@ -82095,7 +82105,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 150,
 "raw": 87
 },
@@ -82103,7 +82113,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -82111,7 +82121,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 232,
 "raw": 157
 },
@@ -82130,7 +82140,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 62,
 "raw": 52
 },
@@ -82161,7 +82171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82170,7 +82180,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 415,
+"fails": 416,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -82180,7 +82190,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:01:02+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 52,
 "raw": 48,
 "raw_deep": 48
@@ -82222,11 +82232,11 @@
 },
 "ICG#workday#icg.wd3/external_careers": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:37:22+00:00",
+"cooldown_until": "2026-12-07T13:11:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T10:15:35+00:00",
 "max_raw": 22,
 "raw": 17
@@ -82235,17 +82245,17 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
 "ING#workday#ing.wd3/ICSGBLCOR|ICSFRADIR": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:34:04+00:00",
+"cooldown_until": "2026-12-07T12:53:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:45:35+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T10:00:57+00:00",
 "max_raw": 777,
 "raw": 202
@@ -82254,7 +82264,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 5000,
 "raw": 1213,
 "raw_deep": 5000
@@ -82263,7 +82273,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 84,
 "raw": 53
 },
@@ -82271,7 +82281,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 19,
 "raw": 8
 },
@@ -82279,7 +82289,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 203,
 "raw": 203
 },
@@ -82287,17 +82297,17 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 9,
 "raw": 2
 },
 "Kering#workday#kering.wd3/Kering": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:35:22+00:00",
+"cooldown_until": "2026-12-07T12:58:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 14,
+"fails": 15,
 "last_ok": "2026-12-05T09:45:37+00:00",
 "max_raw": 0,
 "raw": 0,
@@ -82329,7 +82339,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -82338,7 +82348,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 85,
 "raw": 46,
 "raw_deep": 46
@@ -82347,7 +82357,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82356,7 +82366,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82365,7 +82375,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -82373,7 +82383,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82391,7 +82401,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 116,
 "raw": 108
 },
@@ -82420,7 +82430,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 37,
 "raw": 15
 },
@@ -82439,7 +82449,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -82471,7 +82481,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 37,
 "raw": 11
 },
@@ -82489,11 +82499,11 @@
 },
 "Ontario Teachers' (OTPP)#workday#otppb.wd3/OntarioTeachers_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:32:04+00:00",
+"cooldown_until": "2026-12-07T12:59:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 18,
+"fails": 19,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 40,
 "raw": 31
@@ -82502,7 +82512,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -82532,7 +82542,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82540,7 +82550,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -82559,7 +82569,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -82586,11 +82596,11 @@
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:45:05+00:00",
+"cooldown_until": "2026-12-07T13:03:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-02T02:01:03+00:00",
-"fails": 64,
+"fails": 65,
 "last_ok": "2026-12-02T01:45:43+00:00",
 "max_raw": 71,
 "n429": 8,
@@ -82600,7 +82610,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -82637,7 +82647,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -82656,7 +82666,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -82673,11 +82683,11 @@
 },
 "Santander CIB#workday#santander.wd3/SantanderCareers": {
 "alerted": true,
-"cooldown_until": "2026-12-07T09:41:04+00:00",
+"cooldown_until": "2026-12-07T13:08:56+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 18,
+"fails": 19,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 1177,
 "raw": 137
@@ -82686,7 +82696,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -82706,7 +82716,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -82714,7 +82724,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -82722,7 +82732,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -82730,7 +82740,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 126,
 "raw": 109
 },
@@ -82738,7 +82748,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -82757,7 +82767,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -82787,7 +82797,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -82795,7 +82805,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 39,
 "raw": 32
 },
@@ -82803,7 +82813,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:01:02+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 441,
 "raw": 68,
 "raw_deep": 424
@@ -82812,7 +82822,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -82820,7 +82830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -82839,7 +82849,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T09:30:52+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
@@ -82847,7 +82857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:45:35+00:00",
 "max_raw": 118,
 "raw": 117
 }
