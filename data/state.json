@@ -8499,7 +8499,7 @@
 "key": "210774661",
 "level": "B",
 "location": "Shanghai, China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -21127,7 +21127,7 @@
 "key": "210761713",
 "level": "B",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -22519,7 +22519,7 @@
 "key": "210774277",
 "level": "B",
 "location": "Metro Manila, National Capital Region, Philippines",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-31",
 "region": "Autre / NC",
 "seed": true,
@@ -25029,7 +25029,7 @@
 "key": "210774061",
 "level": "B",
 "location": "New York, NY, United States",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-04",
 "region": "New York / US",
 "seed": true,
@@ -30893,7 +30893,7 @@
 "key": "210761734",
 "level": "B",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -39577,7 +39577,7 @@
 "key": "210761731",
 "level": "A",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -46141,7 +46141,7 @@
 "key": "210774659",
 "level": "B",
 "location": "Shanghai, China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -47589,6 +47589,7 @@
 },
 "9c0b49e577f20e64": {
 "category": "Banque BB",
+"closed": "2026-12-07T09:01:02+00:00",
 "company": "Citi",
 "cycle": "Stage",
 "details": {},
@@ -48549,7 +48550,7 @@
 "key": "6563",
 "level": "A",
 "location": "Italy",
-"missing": 1,
+"missing": 2,
 "posted": "2026-11-16",
 "region": "Europe (autre)",
 "seed": false,
@@ -58788,6 +58789,7 @@
 },
 "be3c81a206c7dd08": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "J.P. Morgan",
 "cycle": "Summer",
 "details": {
@@ -58813,7 +58815,7 @@
 "key": "210812896",
 "level": "A",
 "location": "Los Angeles, CA, United States",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-01",
 "region": "New York / US",
 "seed": false,
@@ -71051,7 +71053,7 @@
 "key": "210761711",
 "level": "A",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -75071,7 +75073,7 @@
 "key": "210774286",
 "level": "B",
 "location": "Metro Manila, National Capital Region, Philippines",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-31",
 "region": "Autre / NC",
 "seed": true,
@@ -79880,9 +79882,9 @@
 "rows": []
 },
 "last_deep": "2026-12-07T08:45:35+00:00",
-"last_deep_boards": "2026-12-07T03:00:56+00:00",
+"last_deep_boards": "2026-12-07T09:01:02+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-07T08:45:35+00:00",
+"last_full": "2026-12-07T09:01:02+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -80402,7 +80404,6 @@
 "https://jobs.citi.com/job/boston/banking-investment-banking-summer-analyst-boston-technology-software-us-2028/287/104034765216": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
 "https://jobs.citi.com/job/chicago/banking-investment-banking-summer-analyst-chicago-us-2028/287/104042601120": "Banking - Investment Banking, Summer Analyst, Chicago - US, 2028",
 "https://jobs.citi.com/job/houston/banking-investment-banking-summer-analyst-houston-us-2028/287/104042601312": "Banking - Investment Banking, Summer Analyst, Houston - US, 2028",
-"https://jobs.citi.com/job/los-angeles/banking-investment-banking-summer-analyst-los-angeles-us-2028/287/104034765184": "Banking - Investment Banking, Summer Analyst, Los Angeles - US, 2028",
 "https://jobs.citi.com/job/new-york/banking-capital-markets-latam-summer-analyst-new-york-city-us-2028/287/104042601328": "Banking - Capital Markets LatAm, Summer Analyst, New York City - US, 2028",
 "https://jobs.citi.com/job/new-york/banking-investment-banking-latam-summer-analyst-new-york-city-us-2028/287/104042601360": "Banking - Investment Banking – LatAm Summer Analyst, New York City - US, 2028",
 "https://jobs.citi.com/job/new-york/banking-investment-banking-summer-analyst-new-york-us-2028/287/104042601824": "Banking - Investment Banking, Summer Analyst, New York - US 2028",
@@ -81648,7 +81649,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -81656,7 +81657,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 23,
 "raw": 11
 },
@@ -81664,7 +81665,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 0,
 "raw_deep": 0,
@@ -81709,7 +81710,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -81717,7 +81718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -81802,7 +81803,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 28,
 "raw": 17
 },
@@ -81810,7 +81811,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 125,
 "raw": 19
 },
@@ -81829,7 +81830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 270,
 "raw": 224
 },
@@ -81858,7 +81859,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -81900,7 +81901,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:15:39+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 47,
 "raw": 28,
 "raw_deep": 28
@@ -81909,7 +81910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 55,
 "raw": 32,
 "raw_deep": 32
@@ -81918,7 +81919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:15:39+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 46,
 "raw": 37,
 "raw_deep": 37
@@ -81927,7 +81928,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81958,7 +81959,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -81966,9 +81967,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 3084,
-"raw": 2983
+"raw": 2989
 },
 "Citi#workday#citi.wd5/2": {
 "cooldown_until": "2026-12-07T09:36:04+00:00",
@@ -81985,7 +81986,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -81993,7 +81994,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -82001,7 +82002,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -82009,7 +82010,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82017,15 +82018,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 741,
-"raw": 711
+"raw": 712
 },
 "Deutsche Bank#beesite#api-deutschebank.beesite.de": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 577,
 "raw": 564
 },
@@ -82043,7 +82044,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -82051,7 +82052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 17,
 "raw": 17
 },
@@ -82059,7 +82060,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 29,
 "raw": 19
 },
@@ -82067,7 +82068,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -82075,7 +82076,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 9,
 "raw": 1
 },
@@ -82094,7 +82095,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 150,
 "raw": 87
 },
@@ -82102,7 +82103,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -82110,7 +82111,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 232,
 "raw": 157
 },
@@ -82129,7 +82130,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 62,
 "raw": 52
 },
@@ -82160,7 +82161,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82169,7 +82170,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 412,
+"fails": 413,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -82179,7 +82180,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:15:39+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 52,
 "raw": 48,
 "raw_deep": 48
@@ -82234,7 +82235,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82253,7 +82254,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 5000,
 "raw": 1212,
 "raw_deep": 5000
@@ -82262,7 +82263,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 84,
 "raw": 53
 },
@@ -82270,7 +82271,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 19,
 "raw": 8
 },
@@ -82278,7 +82279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 203,
 "raw": 203
 },
@@ -82286,7 +82287,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 9,
 "raw": 2
 },
@@ -82328,7 +82329,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -82337,7 +82338,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 85,
 "raw": 46,
 "raw_deep": 46
@@ -82346,7 +82347,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82355,7 +82356,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82364,7 +82365,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -82372,7 +82373,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82390,9 +82391,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 116,
-"raw": 109
+"raw": 108
 },
 "MUFG#workday#mufgub.wd3/MUFG-Careers": {
 "cooldown_until": "2026-12-07T10:12:49+00:00",
@@ -82419,7 +82420,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 37,
 "raw": 15
 },
@@ -82438,7 +82439,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -82470,7 +82471,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 37,
 "raw": 11
 },
@@ -82501,7 +82502,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -82531,7 +82532,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82539,7 +82540,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -82558,7 +82559,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -82599,7 +82600,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -82636,7 +82637,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -82655,7 +82656,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 33,
 "raw": 16
 },
@@ -82685,7 +82686,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -82705,7 +82706,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -82713,7 +82714,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -82721,7 +82722,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 65,
 "raw": 62
 },
@@ -82729,7 +82730,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 126,
 "raw": 109
 },
@@ -82737,7 +82738,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -82756,7 +82757,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 21,
 "raw": 11
 },
@@ -82786,7 +82787,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -82794,7 +82795,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 39,
 "raw": 32
 },
@@ -82802,7 +82803,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:15:39+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 441,
 "raw": 68,
 "raw_deep": 424
@@ -82811,7 +82812,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -82819,7 +82820,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -82838,7 +82839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-07T08:45:35+00:00",
+"last_ok": "2026-12-07T09:01:02+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
