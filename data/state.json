@@ -34364,6 +34364,7 @@
 "707ca4bc1cc0e3e0": {
 "category": "Transaction Services",
 "close_checked": true,
+"closed": "2026-12-08T16:15:34+00:00",
 "company": "Deloitte",
 "cycle": "Stage",
 "first_seen": "2026-11-03T17:21:23+00:00",
@@ -34372,7 +34373,7 @@
 "key": "744000159393829",
 "level": "B",
 "location": "Maastricht Airport, NL",
-"missing": 2,
+"missing": 3,
 "posted": "2026-11-03",
 "region": "Autre / NC",
 "seed": true,
@@ -80455,7 +80456,7 @@
 "last_deep": "2026-12-08T16:01:04+00:00",
 "last_deep_boards": "2026-12-08T15:01:07+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-08T16:01:04+00:00",
+"last_full": "2026-12-08T16:15:34+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -81182,27 +81183,37 @@
 },
 "https://www.ardian.com/join-us": {
 "ats": [
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Secondaries---Primaries-Intern---July-2027---Frankfurt--M-F-_JR1002222",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Capital-Markets-Stage---Mars-2027---Paris--H-F-_JR1002111",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Fund-Finance-Co-Investment-Apprentice---Septembre-2026---Paris--M-F-_JR1001819",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Group-Finance-Analyst---Budget---Reporting---CDD--H-F-_JR1002276",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Infrastructure-Nature-Based-Solutions-Stage---Mars-2027-I-Paris--M-F-_JR1002117",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Investor-Relations-Syndication-Stage---Mars-2027---Paris--M-F-_JR1002130",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Tokyo/Compliance-Manager---Tokyo--Japan--M-F-_JR1002289-1",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Zurich/Customized-Solutions-Intern---March---July-2027---Zurich--M-F-_JR1002285",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Analyst_JR1002045",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Secondaries---Primaries-Intern---April-2027---Frankfurt--M-F-_JR1002221",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Luxembourg/Compliance-Analyst-Intern---July-2027---Luxembourg--M-F-_JR1002297",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Data-Scientist-Analyst---Secondaries---Primaries_JR1001880",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Infrastructure-Intern---February-2027-I-NYC_JR1002214",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Real-Estate-Intern---Fall-2026---NYC_JR1002277",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Data-Sciencist-Stage---Mars-2027---Paris--H-F-_JR1002090",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Learning-Intern_JR1002186",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Co-investment-Stage---Juillet-2027---Paris--M-F-_JR1002339",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2028---SF_JR1002268",
 "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login"
 ],
 "error": null,
 "fails": 0,
 "highlights": [],
 "history": [
+{
+"added": [
+"🔗 Nouveau lien : Secondaries & Primaries Intern – September 2026 I NYC",
+"🔗 Nouveau lien : Infrastructure Intern – February 2027 I NYC",
+"🔗 Nouveau lien : Secondaries & Primaries Intern - Summer 2028 | SF",
+"🔗 Nouveau lien : Legal Intern - July 2027 | London"
+],
+"at": "2026-12-08T16:15:34+00:00",
+"removed": []
+},
 {
 "added": [
 "🔗 Nouveau lien : Secondaries & Primaries Intern – Summer 2028 I NYC",
@@ -81275,19 +81286,9 @@
 ],
 "at": "2026-12-08T10:45:36+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Secondaries & Primaries Intern – January 2026 I Montreal",
-"🔗 Nouveau lien : Private Credit Intern - December 2026 | London",
-"🔗 Nouveau lien : Secondaries & Primaries Intern – September 2027 I NYC",
-"🔗 Nouveau lien : Secondaries & Primaries Intern – September 2026 I NYC"
-],
-"at": "2026-12-08T08:45:35+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-08T15:45:44+00:00",
+"last_change": "2026-12-08T16:15:34+00:00",
 "lines": [
 "Follow Ardian Jobs & Internships",
 "Manage or create my candidate space",
@@ -81295,9 +81296,13 @@
 "Close the alert banner"
 ],
 "links": {
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213": "Secondaries & Primaries Intern – September 2026 I Montreal",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267": "Secondaries & Primaries Intern – Summer 2028 I NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346": "Corporate Finance Intern - January 2027 | London",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364": "Legal Intern - July 2027 | London",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Infrastructure-Intern---February-2027-I-NYC_JR1002214": "Infrastructure Intern – February 2027 I NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Real-Estate-Intern---Fall-2026---NYC_JR1002277": "Real Estate Intern - Fall 2026 | NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891": "Secondaries & Primaries Intern – September 2026 I NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760": "Secondaries & Primaries Intern – Summer 2027 I NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2028---SF_JR1002268": "Secondaries & Primaries Intern - Summer 2028 | SF",
 "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login": "My Candidate Space",
 "https://www.ardian.com/expertise": "Discover",
 "https://www.ardian.com/firm": "Discover",
@@ -81305,7 +81310,7 @@
 "https://www.ardian.com/news-insights": "Discover",
 "https://www.ardian.com/news-insights/all": "All news & insights",
 "https://www.ardian.com/news-insights/article/how-serve-business-efficiency-hr": "How to serve business efficiency in HR",
-"https://www.ardian.com/news-insights/article/meet-architects-ardian-elimane-ndoye-compliance-managing-director": "Meet the Architects of Ardian: Elimane Ndoye, Compliance Managing Director",
+"https://www.ardian.com/news-insights/article/meet-architects-ardian-janine-paustian-investment-manager": "Meet the Architects of Ardian: Janine Paustian, Investment Manager",
 "https://www.ardian.com/news-insights/article/our-practices-are-evolving-reflect-our-scale": "Our practices are evolving to reflect our scale",
 "https://www.ardian.com/news-insights/article/women-private-equity-accelerating-movement": "Women in private equity: accelerating the movement",
 "https://www.ardian.com/news-insights/articles": "ARTICLES",
@@ -82241,7 +82246,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -82249,7 +82254,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 23,
 "raw": 11
 },
@@ -82257,7 +82262,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1,
 "raw": 0,
 "raw_deep": 0,
@@ -82301,7 +82306,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -82309,7 +82314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -82350,11 +82355,11 @@
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
 "alerted": true,
-"cooldown_until": "2026-12-08T16:11:19+00:00",
+"cooldown_until": "2026-12-08T19:19:57+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-01T23:15:34+00:00",
-"fails": 84,
+"fails": 85,
 "last_ok": "2026-12-01T22:45:34+00:00",
 "max_raw": 730,
 "n429": 8,
@@ -82365,7 +82370,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T15:30:53+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 85,
 "raw": 84
 },
@@ -82393,7 +82398,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 28,
 "raw": 18
 },
@@ -82401,7 +82406,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 125,
 "raw": 20
 },
@@ -82420,7 +82425,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 270,
 "raw": 253
 },
@@ -82436,11 +82441,11 @@
 },
 "Barings#workday#barings.wd1/Early_Talent|Barings": {
 "alerted": true,
-"cooldown_until": "2026-12-08T16:05:18+00:00",
+"cooldown_until": "2026-12-08T19:44:57+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:45:35+00:00",
-"fails": 23,
+"fails": 24,
 "last_ok": "2026-12-05T10:00:57+00:00",
 "max_raw": 48,
 "raw": 44
@@ -82449,7 +82454,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -82499,7 +82504,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 55,
 "raw": 34,
 "raw_deep": 34
@@ -82517,7 +82522,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82548,7 +82553,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82556,7 +82561,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 3084,
 "raw": 3035
 },
@@ -82575,7 +82580,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -82583,7 +82588,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -82591,7 +82596,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -82599,7 +82604,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -82607,7 +82612,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 741,
 "raw": 708
 },
@@ -82615,7 +82620,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 577,
 "raw": 558
 },
@@ -82633,7 +82638,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -82641,7 +82646,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 18,
 "raw": 18
 },
@@ -82649,15 +82654,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 29,
-"raw": 19
+"raw": 18
 },
 "Evercore#oleeo#evercore": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -82665,7 +82670,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -82683,7 +82688,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 150,
 "raw": 88
 },
@@ -82691,7 +82696,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 14,
 "raw": 12
 },
@@ -82699,7 +82704,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 232,
 "raw": 167
 },
@@ -82718,7 +82723,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 62,
 "raw": 45
 },
@@ -82735,11 +82740,11 @@
 },
 "Gunvor#workday#gunvor.wd3/Gunvor_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-08T16:13:19+00:00",
+"cooldown_until": "2026-12-08T19:24:57+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 23,
+"fails": 24,
 "last_ok": "2026-12-05T09:45:37+00:00",
 "max_raw": 40,
 "raw": 34,
@@ -82749,7 +82754,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -82758,7 +82763,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 539,
+"fails": 540,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -82809,11 +82814,11 @@
 },
 "ICG#workday#icg.wd3/external_careers": {
 "alerted": true,
-"cooldown_until": "2026-12-08T16:02:18+00:00",
+"cooldown_until": "2026-12-08T19:33:57+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:30:48+00:00",
-"fails": 23,
+"fails": 24,
 "last_ok": "2026-12-05T10:15:35+00:00",
 "max_raw": 22,
 "raw": 17
@@ -82822,7 +82827,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82841,7 +82846,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 5000,
 "raw": 1217,
 "raw_deep": 4999
@@ -82850,7 +82855,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 84,
 "raw": 37
 },
@@ -82858,7 +82863,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 19,
 "raw": 8
 },
@@ -82866,7 +82871,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 209,
 "raw": 209
 },
@@ -82874,7 +82879,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T17:01:05+00:00"
@@ -82917,7 +82922,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 54,
 "raw": 37,
 "raw_deep": 37
@@ -82926,7 +82931,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 85,
 "raw": 46,
 "raw_deep": 46
@@ -82935,7 +82940,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82944,7 +82949,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 137,
 "raw": 83,
 "raw_deep": 83
@@ -82953,7 +82958,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 43,
 "raw": 41
 },
@@ -82961,7 +82966,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -82980,7 +82985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 116,
 "raw": 113
 },
@@ -83008,7 +83013,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 37,
 "raw": 16
 },
@@ -83026,7 +83031,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -83043,11 +83048,11 @@
 },
 "Neuberger Berman#workday#nb.wd1/NBCareers": {
 "alerted": true,
-"cooldown_until": "2026-12-08T16:04:19+00:00",
+"cooldown_until": "2026-12-08T19:37:57+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-04T21:01:12+00:00",
-"fails": 27,
+"fails": 28,
 "last_ok": "2026-12-04T20:45:35+00:00",
 "max_raw": 94,
 "raw": 88,
@@ -83057,7 +83062,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -83087,7 +83092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -83116,7 +83121,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -83124,7 +83129,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 15,
 "raw": 3
 },
@@ -83143,7 +83148,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -83183,7 +83188,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -83192,9 +83197,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T15:30:53+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 118,
-"raw": 111
+"raw": 114
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCEARLYTALENT1": {
 "cooldown_until": "2026-12-08T18:55:14+00:00",
@@ -83220,7 +83225,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -83239,7 +83244,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 33,
 "raw": 18
 },
@@ -83268,7 +83273,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -83288,7 +83293,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -83296,7 +83301,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -83304,7 +83309,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 65,
 "raw": 65
 },
@@ -83312,7 +83317,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 126,
 "raw": 108
 },
@@ -83320,7 +83325,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 68,
 "raw": 12
 },
@@ -83339,7 +83344,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 21,
 "raw": 10
 },
@@ -83369,7 +83374,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -83377,7 +83382,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 39,
 "raw": 31
 },
@@ -83394,7 +83399,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -83402,7 +83407,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -83421,7 +83426,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-08T16:01:04+00:00",
+"last_ok": "2026-12-08T16:15:34+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
