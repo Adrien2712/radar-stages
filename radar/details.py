@@ -461,7 +461,7 @@ def store_text(job, text, folder):
     job["text_saved"] = True
 
 
-def fill_details(jobs, budget=150, folder=None):
+def fill_details(jobs, budget=150, folder=None, workday=150):
     """Fetch descriptions for target offers that don't have details yet (once per offer)."""
     from .classify import NON_TARGET
     todo = [j for j in jobs.values() if not j.get("closed") and (
@@ -470,7 +470,8 @@ def fill_details(jobs, budget=150, folder=None):
                 or (folder and j["level"] == "A" and "details" in j and not j.get("text_saved") and not j.get("text_tried")))]
     todo.sort(key=lambda j: (j.get("seed", False), j["level"], j.get("first_seen", "")), reverse=False)
     todo.sort(key=lambda j: (bool(j.get("seed")), j["level"]))  # new offers first, then target ones
-    todo = todo[:budget]
+    wd = [j for j in todo if "myworkdayjobs.com" in j.get("url", "")][:workday]  # Workday: a few, during its turn only
+    todo = [j for j in todo if "myworkdayjobs.com" not in j.get("url", "")][:budget] + wd
     if not todo:
         return 0
 

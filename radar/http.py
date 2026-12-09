@@ -12,7 +12,7 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 TIMEOUT = 25
 
 # Shared platforms that rate-limit by IP: few requests at a time and a short pause after each one.
-_POLITE = {"myworkdayjobs.com": (threading.BoundedSemaphore(4), 0.3)}
+_POLITE = {"myworkdayjobs.com": (threading.BoundedSemaphore(3), 0.5)}
 # Once one site (one host: one firm's board) answers "429 Too Many Requests" a few times, stop asking it for the
 # rest of the run. Counted per host, not per platform: one firm saying "slow down" must not pause the others.
 _429 = {}

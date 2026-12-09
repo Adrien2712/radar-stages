@@ -250,6 +250,10 @@ def scan(force=None):
     deep = full and (force == "deep" or minutes_since(state.get("last_deep")) >= 55)
     # whole Workday / Oracle boards: every 6 h only (Workday answers "429 Too Many Requests" when read too often)
     deep_boards = full and (force == "deep" or minutes_since(state.get("last_deep_boards")) >= 355)
+    # Workday: Cloudflare started blocking us once scans went from ~3 a day to ~100 a day (Dec 2026). Back to a calm
+    # rhythm: Workday boards every 3 h (small boards whole, big ones through a short keyword list), no whole-board reads
+    # of big boards any more (hundreds of requests each); everything else stays every 15 min.
+    wd_turn = full and (force == "deep" or minutes_since(state.get("last_workday")) >= 175)
     mode = "deep" if deep else "full" if full else "fast"
     rows = all_sources(companies, state)
     if not full:
@@ -265,15 +269,17 @@ def scan(force=None):
             sk0 = skey(r)
             r["known"] = {j["key"]: {"title": j["title"], "company": j["company"], "location": j.get("location", "")}
                           for j in jobs.values() if j.get("skey") == sk0}
-        if deep_boards and r["source"] in ("workday", "oracle"):
+        if r["source"] == "workday" and not wd_turn:
+            continue
+        if deep_boards and r["source"] == "oracle":
             r["deep"] = True
         if not full:
             r["fast"] = True
         s = state["sources"].get(skey(r), {})
         if s.get("cooldown_until", "") > now:  # backing off after an anti-robot check
             continue
-        if r["source"] in ("workday", "phenom") and r.get("tier") != "1" and minutes_since(s.get("last_ok")) < 40 and not r.get("deep"):
-            continue  # Workday rate-limits, Phenom pages are slow: firms outside tier 1 every ~45 min is plenty
+        if r["source"] == "phenom" and r.get("tier") != "1" and minutes_since(s.get("last_ok")) < 40 and not r.get("deep"):
+            continue  # Phenom pages are slow: firms outside tier 1 every ~45 min is plenty
         active.append(r)
     print(f"Scan {mode} : {len(active)} sources")
 
@@ -389,8 +395,9 @@ def scan(force=None):
     if full and not first_run:
         health_alerts(state)
     confirm_closures(to_check, now)
-    fill_posted_dates(jobs, budget=80 if full else 30)
-    fill_details(jobs, budget=60 if full else 20, folder=OFFERS_DIR)
+    if wd_turn:  # exact Workday dates: only during the 3-hourly Workday turn, a few at a time
+        fill_posted_dates(jobs, budget=25)
+    fill_details(jobs, budget=60 if full else 20, folder=OFFERS_DIR, workday=25 if wd_turn else 0)
     upgraded = upgrade_levels(jobs, now)
     new += [j for j in upgraded if j not in new]
 
@@ -407,6 +414,8 @@ def scan(force=None):
             state["last_deep"] = now
         if deep_boards:
             state["last_deep_boards"] = now
+        if wd_turn:
+            state["last_workday"] = now
 
     cutoff = (datetime.now(timezone.utc) - timedelta(days=KEEP_CLOSED_DAYS)).isoformat()
     for jid in [k for k, j in jobs.items() if j.get("closed") and j["closed"] < cutoff]:
@@ -577,7 +586,7 @@ def fill_posted_dates(jobs, budget=300):  # noqa: E302
         except Exception:
             return j, None
 
-    with cf.ThreadPoolExecutor(12) as ex:
+    with cf.ThreadPoolExecutor(2) as ex:
         for j, d in ex.map(one, todo):
             j["posted_tried"] = True
             if d:
