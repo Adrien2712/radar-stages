@@ -5904,6 +5904,7 @@
 },
 "130306176405f641": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Standard Chartered",
 "cycle": "Stage",
 "details": {
@@ -5926,7 +5927,7 @@
 "key": "https://jobs.standardchartered.com/job/Shanghai-Transaction-Services-Intern-Shanghai-2027/1369587857/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "level": "A",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Corée / Asie",
 "seed": false,
@@ -9545,6 +9546,7 @@
 },
 "1f4fc7b83501a369": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Standard Chartered",
 "cycle": "Stage",
 "details": {
@@ -9567,7 +9569,7 @@
 "key": "https://jobs.standardchartered.com/job/Dubai-Strategic-Advisory%C2%A0&-Solutions%C2%A0Intern-UAE-2027-%28UAE-National%29/1369588457/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "level": "A",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Moyen-Orient",
 "seed": false,
@@ -51534,6 +51536,7 @@
 },
 "a4b2e36b1eb378e6": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "Standard Chartered",
 "cycle": "Stage",
 "details": {
@@ -51556,7 +51559,7 @@
 "key": "https://jobs.standardchartered.com/job/Frankfurt-Coverage-Banking%C2%A0Intern-Germany-2027/1369585457/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "level": "A",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Europe (autre)",
 "seed": false,
@@ -81844,8 +81847,8 @@
 "last_deep": "2026-12-11T23:01:01+00:00",
 "last_deep_boards": "2026-12-11T21:01:01+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-11T23:01:01+00:00",
-"last_workday": "2026-12-11T20:15:34+00:00",
+"last_full": "2026-12-11T23:15:33+00:00",
+"last_workday": "2026-12-11T23:15:33+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
 "ats": [
@@ -83671,11 +83674,11 @@
 "schema": 3,
 "sources": {
 "3i#workday#3i.wd103/Intern_Career|Direct_Hire": {
-"cooldown_until": "2026-12-11T20:32:02+00:00",
+"cooldown_until": "2026-12-12T02:28:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 5,
 "raw": 5
@@ -83684,7 +83687,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -83692,7 +83695,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -83700,18 +83703,18 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 0,
 "raw_deep": 0,
 "zero_since": "2026-10-30T12:46:00+00:00"
 },
 "Alantra#workday#alantra.wd3/Alantra": {
-"cooldown_until": "2026-12-11T20:27:01+00:00",
+"cooldown_until": "2026-12-12T02:29:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 53,
 "raw": 49,
@@ -83733,7 +83736,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -83753,7 +83756,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -83761,7 +83764,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -83778,11 +83781,11 @@
 "raw": 52
 },
 "Ardian#workday#ardian.wd103/ArdianCareers": {
-"cooldown_until": "2026-12-11T20:34:01+00:00",
+"cooldown_until": "2026-12-12T02:34:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 75,
 "raw": 54,
@@ -83803,16 +83806,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 4,
 "raw": 4
 },
 "BBVA CIB#workday#bbva.wd3/BBVA": {
-"cooldown_until": "2026-12-11T20:18:02+00:00",
+"cooldown_until": "2026-12-12T02:29:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 730,
 "raw": 66
@@ -83821,7 +83824,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -83829,16 +83832,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T22:30:46+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 86,
 "raw": 83
 },
 "BMO Capital Markets#workday#bmo.wd3/Campus": {
-"cooldown_until": "2026-12-11T20:44:02+00:00",
+"cooldown_until": "2026-12-12T02:26:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 47,
 "raw": 40
@@ -83858,7 +83861,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 28,
 "raw": 21
 },
@@ -83866,7 +83869,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 125,
 "raw": 24
 },
@@ -83885,16 +83888,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 270,
 "raw": 259
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
-"cooldown_until": "2026-12-11T20:45:01+00:00",
+"cooldown_until": "2026-12-12T02:23:59+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 784,
 "raw": 167
@@ -83914,7 +83917,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -83956,7 +83959,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 47,
 "raw": 26,
 "raw_deep": 27
@@ -83965,7 +83968,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 55,
 "raw": 34,
 "raw_deep": 34
@@ -83974,7 +83977,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 46,
 "raw": 32,
 "raw_deep": 33
@@ -83983,7 +83986,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84013,7 +84016,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84021,9 +84024,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 3093,
-"raw": 3072
+"raw": 3062
 },
 "Citi#workday#citi.wd5/2": {
 "cooldown_until": "2026-12-11T23:32:52+00:00",
@@ -84040,7 +84043,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -84048,7 +84051,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -84056,7 +84059,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -84064,7 +84067,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84072,7 +84075,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 741,
 "raw": 701
 },
@@ -84080,16 +84083,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 577,
 "raw": 557
 },
 "Deutsche Bank#workday#db.wd3/DBWebsite": {
-"cooldown_until": "2026-12-11T20:17:02+00:00",
+"cooldown_until": "2026-12-12T02:27:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 1201,
 "raw": 222
@@ -84098,7 +84101,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 11,
 "raw": 8
 },
@@ -84106,7 +84109,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -84114,7 +84117,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 66,
 "raw": 65
 },
@@ -84122,7 +84125,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 29,
 "raw": 18
 },
@@ -84130,7 +84133,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 126,
 "raw": 60
 },
@@ -84138,7 +84141,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -84147,7 +84150,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 11,
 "raw": 9,
 "raw_deep": 9
@@ -84156,7 +84159,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 150,
 "raw": 83
 },
@@ -84164,7 +84167,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 14,
 "raw": 13
 },
@@ -84172,7 +84175,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 232,
 "raw": 162
 },
@@ -84191,27 +84194,27 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 62,
 "raw": 49
 },
 "Guggenheim Partners#workday#guggenheim.wd1/Guggenheim_Careers_Campus|Guggenheim_Undergraduate_Programs|Guggenheim_Careers": {
 "alerted": true,
-"cooldown_until": "2026-12-11T20:42:01+00:00",
+"cooldown_until": "2026-12-12T02:23:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-05T10:45:35+00:00",
-"fails": 38,
+"fails": 39,
 "last_ok": "2026-12-05T10:00:57+00:00",
 "max_raw": 50,
 "raw": 49
 },
 "Gunvor#workday#gunvor.wd3/Gunvor_Careers": {
-"cooldown_until": "2026-12-11T20:40:02+00:00",
+"cooldown_until": "2026-12-12T02:22:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 40,
 "raw": 33,
@@ -84221,7 +84224,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -84230,7 +84233,7 @@
 "error": "URLError: <urlopen error [Errno -5] No address associated with hostname>",
 "ever_ok": true,
 "fail_since": "2026-12-03T04:45:35+00:00",
-"fails": 860,
+"fails": 861,
 "last_ok": "2026-12-03T04:30:50+00:00",
 "max_raw": 6,
 "raw": 0,
@@ -84240,7 +84243,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 52,
 "raw": 50,
 "raw_deep": 48
@@ -84284,16 +84287,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0
 },
 "ICG#workday#icg.wd3/external_careers": {
-"cooldown_until": "2026-12-11T20:42:01+00:00",
+"cooldown_until": "2026-12-12T02:18:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 22,
 "raw": 16
@@ -84302,26 +84305,25 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 3,
 "raw": 2
 },
 "ING#workday#ing.wd3/ICSGBLCOR|ICSFRADIR": {
-"cooldown_until": "2026-12-11T20:19:02+00:00",
+"cooldown_until": "2026-12-12T02:25:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 777,
 "raw": 196
 },
 "J.P. Morgan#oracle#jpmc.fa.oraclecloud.com/CX_1001": {
-"error": "HTTPError: HTTP Error 302: Moved Temporarily",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-11T23:01:01+00:00",
-"fails": 1,
-"last_ok": "2026-12-11T22:45:33+00:00",
+"fails": 0,
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 5000,
 "raw": 1181,
 "raw_deep": 5000
@@ -84330,7 +84332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -84338,7 +84340,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 84,
 "raw": 39
 },
@@ -84346,7 +84348,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -84354,7 +84356,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 213,
 "raw": 211
 },
@@ -84362,17 +84364,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 9,
 "raw": 3
 },
 "Kering#workday#kering.wd3/Kering": {
-"cooldown_until": "2026-12-11T20:22:02+00:00",
-"error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
+"error": null,
 "ever_ok": true,
-"fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
-"last_ok": "2026-12-11T08:15:39+00:00",
+"fails": 0,
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0,
 "raw_deep": 0
@@ -84403,7 +84403,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 54,
 "raw": 39,
 "raw_deep": 39
@@ -84412,7 +84412,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 85,
 "raw": 40,
 "raw_deep": 40
@@ -84421,7 +84421,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 137,
 "raw": 79,
 "raw_deep": 79
@@ -84430,7 +84430,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 137,
 "raw": 79,
 "raw_deep": 79
@@ -84439,7 +84439,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 43,
 "raw": 40
 },
@@ -84447,16 +84447,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 3,
 "raw": 2
 },
 "Lombard Odier#workday#lombardodier.wd3/Lombard_Odier_Careers": {
-"cooldown_until": "2026-12-11T20:37:02+00:00",
+"cooldown_until": "2026-12-12T02:41:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 71,
 "raw": 62
@@ -84465,16 +84465,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 116,
 "raw": 115
 },
 "MUFG#workday#mufgub.wd3/MUFG-Careers": {
-"cooldown_until": "2026-12-11T20:35:01+00:00",
+"cooldown_until": "2026-12-12T02:26:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 707,
 "raw": 200
@@ -84483,7 +84483,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -84502,7 +84502,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 37,
 "raw": 17
 },
@@ -84520,16 +84520,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 138,
 "raw": 58
 },
 "Muzinich & Co#workday#muzinich.wd5/muzinichcareers": {
-"cooldown_until": "2026-12-11T20:23:02+00:00",
+"cooldown_until": "2026-12-12T02:27:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 1,
 "raw": 1,
@@ -84551,7 +84551,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 37,
 "raw": 14
 },
@@ -84559,7 +84559,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -84567,7 +84567,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -84584,11 +84584,11 @@
 "raw_deep": 50
 },
 "Ontario Teachers' (OTPP)#workday#otppb.wd3/OntarioTeachers_Careers": {
-"cooldown_until": "2026-12-11T20:20:02+00:00",
+"cooldown_until": "2026-12-12T02:18:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 40,
 "raw": 31
@@ -84597,7 +84597,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 10,
 "raw": 5
 },
@@ -84613,11 +84613,11 @@
 "raw": 42
 },
 "PSP Investments#workday#investpsp.wd3/psp_careers": {
-"cooldown_until": "2026-12-11T20:32:02+00:00",
+"cooldown_until": "2026-12-12T02:16:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 54,
 "raw": 47
@@ -84626,7 +84626,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -84634,7 +84634,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -84653,7 +84653,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 8,
 "raw": 8
 },
@@ -84669,21 +84669,21 @@
 "raw_deep": 55
 },
 "PwC#workday#pwc.wd3/Global_Campus_Careers": {
-"cooldown_until": "2026-12-11T20:41:02+00:00",
+"cooldown_until": "2026-12-12T02:29:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 1374,
 "raw": 161
 },
 "PwC#workday#pwc.wd3/US_Entry_Level_Careers": {
-"cooldown_until": "2026-12-11T20:28:02+00:00",
+"cooldown_until": "2026-12-12T02:46:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 71,
 "raw": 21
@@ -84692,7 +84692,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -84706,21 +84706,21 @@
 "raw": 109
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCEARLYTALENT1": {
-"cooldown_until": "2026-12-11T20:28:01+00:00",
+"cooldown_until": "2026-12-12T02:34:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 42,
 "raw": 41
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCGLOBAL1": {
-"cooldown_until": "2026-12-11T20:41:02+00:00",
+"cooldown_until": "2026-12-12T02:27:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 872,
 "raw": 144
@@ -84729,7 +84729,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -84749,27 +84749,27 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 33,
 "raw": 17
 },
 "Rothschild & Co#workday#rothschildandco.wd3/Rothschildandco_Interns|Rothschildandco_Lateral": {
-"cooldown_until": "2026-12-11T20:27:01+00:00",
+"cooldown_until": "2026-12-12T02:34:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 122,
 "raw": 106,
 "raw_deep": 112
 },
 "Santander CIB#workday#santander.wd3/SantanderCareers": {
-"cooldown_until": "2026-12-11T20:38:01+00:00",
+"cooldown_until": "2026-12-12T02:22:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 1177,
 "raw": 141
@@ -84778,7 +84778,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -84798,7 +84798,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -84806,7 +84806,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -84814,7 +84814,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -84822,7 +84822,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 67,
 "raw": 65
 },
@@ -84830,7 +84830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 126,
 "raw": 107
 },
@@ -84838,7 +84838,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 68,
 "raw": 14
 },
@@ -84846,16 +84846,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1,
 "raw": 1
 },
 "TD Securities#workday#td.wd3/TD_Bank_Careers": {
-"cooldown_until": "2026-12-11T20:27:02+00:00",
+"cooldown_until": "2026-12-12T02:28:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 1901,
 "raw": 221
@@ -84864,26 +84864,26 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 21,
 "raw": 9
 },
 "Trafigura#workday#trafigura.wd3/TrafiguraCareerSite": {
-"cooldown_until": "2026-12-11T20:26:02+00:00",
+"cooldown_until": "2026-12-12T02:28:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 78,
 "raw": 78
 },
 "Triton Partners#workday#tritonpartners.wd3/External": {
-"cooldown_until": "2026-12-11T20:38:02+00:00",
+"cooldown_until": "2026-12-12T02:34:00+00:00",
 "error": "Blocked: protégé par une vérification anti-robot (Cloudflare) : en pause",
 "ever_ok": true,
 "fail_since": "2026-12-11T11:15:35+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2026-12-11T08:15:39+00:00",
 "max_raw": 6,
 "raw": 5
@@ -84892,7 +84892,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 12,
 "raw": 10
 },
@@ -84900,7 +84900,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 39,
 "raw": 32
 },
@@ -84908,7 +84908,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T20:15:34+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 441,
 "raw": 76,
 "raw_deep": 428
@@ -84917,7 +84917,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -84925,7 +84925,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -84944,7 +84944,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 56,
 "raw": 56
 },
@@ -84952,7 +84952,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-11T23:01:01+00:00",
+"last_ok": "2026-12-11T23:15:33+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
