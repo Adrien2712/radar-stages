@@ -3253,6 +3253,7 @@
 },
 "0953eb5d7d1ce8c5": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "RBC Capital Markets",
 "cycle": "Summer",
 "first_seen": "2026-12-03T08:30:51+00:00",
@@ -3261,7 +3262,7 @@
 "key": "R-0000191660",
 "level": "B",
 "location": "San Francisco, California, United States of America",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-04",
 "region": "New York / US",
 "seed": true,
@@ -4943,7 +4944,7 @@
 "key": "R-0000194020",
 "level": "B",
 "location": "RIMOUSKI, Quebec, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-11",
 "region": "Autre / NC",
 "seed": true,
@@ -7070,7 +7071,7 @@
 "key": "175421_GS_CAMPUS",
 "level": "B",
 "location": "London",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -9359,7 +9360,7 @@
 "key": "175426_GS_CAMPUS",
 "level": "B",
 "location": "London",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "London / UK",
 "seed": true,
@@ -12441,7 +12442,7 @@
 "key": "R-0000194018",
 "level": "B",
 "location": "BAIE-COMEAU, Quebec, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-03",
 "region": "Autre / NC",
 "seed": true,
@@ -35298,6 +35299,27 @@
 "upgraded": true,
 "url": "https://karriere-de.forvismazars.com/stellensuche?gh_jid=4966266101"
 },
+"6d81e17a1e801412": {
+"category": "Banque BB",
+"company": "RBC Capital Markets",
+"cycle": "Summer",
+"details_tried": true,
+"first_seen": "2026-12-14T15:30:50+00:00",
+"hq": "Toronto",
+"id": "6d81e17a1e801412",
+"key": "R-0000193768",
+"level": "B",
+"location": "TORONTO, Ontario, Canada",
+"missing": 0,
+"posted": "2026-12-14",
+"region": "Autre / NC",
+"seed": false,
+"skey": "RBC Capital Markets#phenom#jobs.rbc.com/ca/en",
+"source": "phenom",
+"tier": "2",
+"title": "2027 Summer - CLAO, Functions Supplier Management Office Intern (4 Months)",
+"url": "https://jobs.rbc.com/ca/en/job/R-0000193768"
+},
 "6d975efb96279d3f": {
 "category": "Banque BB",
 "company": "MUFG",
@@ -37239,11 +37261,11 @@
 "7317c4ef4ef43d10": {
 "category": "Banque BB",
 "close_checked": true,
-"closed": "2026-11-25T10:49:34+00:00",
 "company": "Crédit Agricole CIB",
 "cycle": "Off-cycle",
 "details": {
 "duration": "6 mois",
+"start": "2027-01",
 "team": "M&A / IBD"
 },
 "details_tried": true,
@@ -37253,12 +37275,14 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-analyste-m-a-stage-energy-transition-h-f_117707.aspx",
 "level": "A",
 "location": "",
-"missing": 3,
+"missing": 0,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
 "skey": "Crédit Agricole CIB#html#/offre-de-emploi/emploi-[a-z0-9-]+_\\d+\\.aspx",
 "source": "html",
+"text_saved": true,
+"text_tried": true,
 "tier": "1",
 "title": "Analyste M&A Stage - Energy Transition H/F",
 "url": "https://jobs.ca-cib.com/offre-de-emploi/emploi-analyste-m-a-stage-energy-transition-h-f_117707.aspx"
@@ -48190,6 +48214,27 @@
 "title": "Consulting - SAP Mid Year Internship (May to July 2027)",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Consulting---SAP-Mid-Year-Internship--May-to-July-2027-_778971WD"
 },
+"95130de6ef9317d1": {
+"category": "Banque BB",
+"company": "RBC Capital Markets",
+"cycle": "Summer",
+"details_tried": true,
+"first_seen": "2026-12-14T15:30:50+00:00",
+"hq": "Toronto",
+"id": "95130de6ef9317d1",
+"key": "R-0000194918",
+"level": "B",
+"location": "TORONTO, Ontario, Canada",
+"missing": 0,
+"posted": "2026-12-14",
+"region": "Autre / NC",
+"seed": false,
+"skey": "RBC Capital Markets#phenom#jobs.rbc.com/ca/en",
+"source": "phenom",
+"tier": "2",
+"title": "2027 Summer - ECCO, Resilience COE Business Analyst Intern (4 Months)",
+"url": "https://jobs.rbc.com/ca/en/job/R-0000194918"
+},
 "95259e4560412d96": {
 "category": "Banque BB",
 "company": "Citi",
@@ -50528,7 +50573,7 @@
 "key": "R-0000187837",
 "level": "B",
 "location": "Putrajaya, Wilayah Persekutuan Kuala Lumpur, Malaysia",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-23",
 "region": "Autre / NC",
 "seed": true,
@@ -51854,7 +51899,7 @@
 "key": "R-0000193883",
 "level": "B",
 "location": "HANNA, Alberta, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-01",
 "region": "Autre / NC",
 "seed": true,
@@ -60531,6 +60576,26 @@
 "url": "https://www.efinancialcareers.fr/emploi-France-Abbeville-Stage_-_conseiller_client%25C3%25A8le_essentiel_-_Banque_de_financement_et_dinvestissement_-_Abbeville_Hauts-de-France_France.id25075079",
 "via": "eFinancialCareers"
 },
+"bb2ea7997bb9f50b": {
+"category": "Banque BB",
+"company": "RBC Capital Markets",
+"cycle": "Summer",
+"first_seen": "2026-12-14T15:30:50+00:00",
+"hq": "Toronto",
+"id": "bb2ea7997bb9f50b",
+"key": "R-0000194089",
+"level": "B",
+"location": "TORONTO, Ontario, Canada",
+"missing": 0,
+"posted": "2026-12-14",
+"region": "Autre / NC",
+"seed": false,
+"skey": "RBC Capital Markets#phenom#jobs.rbc.com/ca/en",
+"source": "phenom",
+"tier": "2",
+"title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
+"url": "https://jobs.rbc.com/ca/en/job/R-0000194089"
+},
 "bb3fc1c66db7df03": {
 "category": "Transaction Services",
 "closed": "2026-11-19T23:35:34+00:00",
@@ -66125,6 +66190,26 @@
 "title": "Michigan Summer 2028 Internship - Investment Banking",
 "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Michigan-Summer-2028-Internship---Investment-Banking_R260030103"
 },
+"cb3de6c651cf131a": {
+"category": "Banque BB",
+"company": "RBC Capital Markets",
+"cycle": "Summer",
+"first_seen": "2026-12-14T15:30:50+00:00",
+"hq": "Toronto",
+"id": "cb3de6c651cf131a",
+"key": "R-0000194670",
+"level": "B",
+"location": "TORONTO, Ontario, Canada",
+"missing": 0,
+"posted": "2026-12-14",
+"region": "Autre / NC",
+"seed": false,
+"skey": "RBC Capital Markets#phenom#jobs.rbc.com/ca/en",
+"source": "phenom",
+"tier": "2",
+"title": "2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)",
+"url": "https://jobs.rbc.com/ca/en/job/R-0000194670"
+},
 "cb4b055fb50bc3fa": {
 "category": "Banque BB",
 "company": "Deutsche Bank",
@@ -69067,6 +69152,7 @@
 },
 "d2f83cbcd2f704fd": {
 "category": "Banque BB",
+"close_checked": true,
 "company": "RBC Capital Markets",
 "cycle": "Stage",
 "first_seen": "2026-12-11T15:30:49+00:00",
@@ -69075,7 +69161,7 @@
 "key": "R-0000194855",
 "level": "B",
 "location": "WINDSOR, Ontario, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-11",
 "region": "Autre / NC",
 "seed": true,
@@ -75306,7 +75392,7 @@
 "key": "R-0000192008",
 "level": "A",
 "location": "San Francisco, California, United States of America",
-"missing": 0,
+"missing": 1,
 "posted": "2026-11-04",
 "region": "New York / US",
 "seed": true,
@@ -84354,7 +84440,7 @@
 "last_deep": "2026-12-14T15:01:03+00:00",
 "last_deep_boards": "2026-12-14T15:01:03+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-14T15:15:34+00:00",
+"last_full": "2026-12-14T15:30:50+00:00",
 "last_workday": "2026-12-14T14:15:36+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -85407,10 +85493,10 @@
 },
 "https://www.evercore.com/careers/students-graduates/students-graduates-europe-asia/": {
 "ats": [
+"https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/1/opp/3550-Evercore-Women-in-Finance-Event-Stockholm-Office/en-GB",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-7/candidate/jobboard/vacancy/1/adv/",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3146-2027-Analyst-1-Frankfurt-Generalist-Advisory/en-GB",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/",
-"https://jobs.smartrecruiters.com/ni/Wiser/70283804-8a3b-4744-b7ee-e0e5df870e17-evercore-women-in-finance-event-paris-office",
 "https://jobs.smartrecruiters.com/ni/Wiser/98589091-0a87-4e8f-9c44-7aeef1217f3f-financial-sponsors-group-intern-2027-evercore-",
 "https://nam10.safelinks.protection.outlook.com/?url=https%3A%2F%2Fsmrtr.io%2FB8q97&data=05%7C02%7Cattila.gulyas%40evercore.com%7C0f0c6bb2a6674409cb1108def2383e33%7Cdf2a9a6be42f47b29ebd6ce7a612e4f5%7C0%7C0%7C639214521286087854%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=ZmlkAkdBi04CtIGRFTYaTtRH%2F3EBoN3vtbpsscfcBqw%3D&reserved=0"
 ],
@@ -85423,6 +85509,13 @@
 ],
 "history": [
 {
+"added": [
+"🔗 Nouveau lien : Women in finance event"
+],
+"at": "2026-12-14T15:30:50+00:00",
+"removed": []
+},
+{
 "added": [],
 "at": "2026-11-05T17:51:45+00:00",
 "removed": [
@@ -85430,7 +85523,7 @@
 ]
 }
 ],
-"last_change": "2026-11-05T17:51:45+00:00",
+"last_change": "2026-12-14T15:30:50+00:00",
 "lines": [
 "recruitment brochure",
 "Graduate Programme",
@@ -85453,12 +85546,12 @@
 "London Spring Weeks (1st Year Students) – April 2027"
 ],
 "links": {
+"https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/1/opp/3550-Evercore-Women-in-Finance-Event-Stockholm-Office/en-GB": "Women in finance event",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-7/candidate/jobboard/vacancy/1/adv/": "Events & Fairs",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-1/brand-6/candidate/so/pm/1/pl/2/opp/3146-2027-Analyst-1-Frankfurt-Generalist-Advisory/en-GB": "here",
 "https://evercore.tal.net/vx/lang-en-GB/mobile-0/channel-1/appcentre-ext/brand-6/candidate/jobboard/vacancy/2/adv/": "here",
 "https://investors.evercore.com/news-events/events-presentations": "Events & Presentations",
 "https://investors.evercore.com/news-events/news-releases": "News",
-"https://jobs.smartrecruiters.com/ni/Wiser/70283804-8a3b-4744-b7ee-e0e5df870e17-evercore-women-in-finance-event-paris-office": "Women in finance event",
 "https://jobs.smartrecruiters.com/ni/Wiser/98589091-0a87-4e8f-9c44-7aeef1217f3f-financial-sponsors-group-intern-2027-evercore-": "here",
 "https://www.evercore.com/careers/students-graduates/": "Students & Graduates"
 },
@@ -86221,7 +86314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -86229,7 +86322,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -86271,7 +86364,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -86291,7 +86384,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -86299,7 +86392,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -86342,7 +86435,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 4,
 "raw": 4
 },
@@ -86361,7 +86454,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -86398,7 +86491,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 28,
 "raw": 20
 },
@@ -86406,7 +86499,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 125,
 "raw": 23
 },
@@ -86425,7 +86518,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 270,
 "raw": 255
 },
@@ -86454,7 +86547,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -86523,7 +86616,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -86553,7 +86646,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -86561,7 +86654,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 3093,
 "raw": 3011
 },
@@ -86580,7 +86673,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -86588,7 +86681,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -86596,7 +86689,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -86604,7 +86697,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -86612,15 +86705,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 741,
-"raw": 695
+"raw": 696
 },
 "Deutsche Bank#beesite#api-deutschebank.beesite.de": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 577,
 "raw": 563
 },
@@ -86638,7 +86731,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 11,
 "raw": 7
 },
@@ -86646,7 +86739,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 19,
 "raw": 19
 },
@@ -86654,7 +86747,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 66,
 "raw": 65
 },
@@ -86662,15 +86755,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 29,
-"raw": 21
+"raw": 24
 },
 "Evercore#oleeo#evercore": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -86678,7 +86771,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -86696,7 +86789,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 150,
 "raw": 85
 },
@@ -86704,7 +86797,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 14,
 "raw": 14
 },
@@ -86712,7 +86805,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 236,
 "raw": 157
 },
@@ -86729,7 +86822,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 62,
 "raw": 48
 },
@@ -86760,7 +86853,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -86823,7 +86916,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -86841,7 +86934,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -86860,16 +86953,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 5000,
-"raw": 1183,
+"raw": 1187,
 "raw_deep": 4999
 },
 "JMI Equity#lever#jmi": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -86877,7 +86970,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 84,
 "raw": 39
 },
@@ -86885,7 +86978,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -86893,15 +86986,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 213,
-"raw": 210
+"raw": 209
 },
 "Kepler Cheuvreux#teamtailor#keplercheuvreux": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -86941,7 +87034,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 54,
 "raw": 39,
 "raw_deep": 39
@@ -86950,7 +87043,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 85,
 "raw": 40,
 "raw_deep": 40
@@ -86959,7 +87052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 137,
 "raw": 79,
 "raw_deep": 79
@@ -86968,7 +87061,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 137,
 "raw": 79,
 "raw_deep": 79
@@ -86977,7 +87070,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 43,
 "raw": 39
 },
@@ -86985,7 +87078,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -87004,7 +87097,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 116,
 "raw": 116
 },
@@ -87022,7 +87115,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -87041,7 +87134,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 37,
 "raw": 15
 },
@@ -87059,7 +87152,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -87090,7 +87183,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -87098,7 +87191,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -87106,7 +87199,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -87137,7 +87230,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -87167,7 +87260,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -87175,7 +87268,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -87194,7 +87287,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -87233,7 +87326,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -87242,9 +87335,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T14:45:40+00:00",
-"max_raw": 122,
-"raw": 122
+"last_ok": "2026-12-14T15:30:50+00:00",
+"max_raw": 126,
+"raw": 126
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCEARLYTALENT1": {
 "cooldown_until": "2026-12-14T17:31:00+00:00",
@@ -87270,7 +87363,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87289,7 +87382,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 33,
 "raw": 17
 },
@@ -87319,7 +87412,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -87338,7 +87431,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -87346,7 +87439,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87354,7 +87447,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -87362,7 +87455,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 67,
 "raw": 66
 },
@@ -87370,7 +87463,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 126,
 "raw": 113
 },
@@ -87378,7 +87471,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 68,
 "raw": 14
 },
@@ -87386,7 +87479,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87405,7 +87498,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -87435,7 +87528,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -87443,7 +87536,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 39,
 "raw": 33
 },
@@ -87460,7 +87553,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -87468,7 +87561,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87486,7 +87579,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 56,
 "raw": 56
 },
@@ -87494,7 +87587,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-14T15:15:34+00:00",
+"last_ok": "2026-12-14T15:30:50+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
