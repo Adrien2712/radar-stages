@@ -24446,6 +24446,44 @@
 "title": "Intern/Trainee",
 "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Bandar-Seri-Begawan/Intern-Trainee_400990WD"
 },
+"4a78f11a4aaa78fe": {
+"category": "M&A Mid-Market",
+"company": "William Blair",
+"cycle": "Summer",
+"details": {
+"deadline": "2027-01-15",
+"documents": [
+"CV"
+],
+"grad_years": [
+2028
+],
+"start": "2027-08",
+"team": "M&A / IBD",
+"tests": [
+"SHL",
+"Tests en ligne",
+"Superday"
+]
+},
+"details_tried": true,
+"first_seen": "2026-12-16T19:01:07+00:00",
+"hq": "Chicago",
+"id": "4a78f11a4aaa78fe",
+"key": "williamblair-5326167007",
+"level": "A",
+"location": "EMEA",
+"missing": 0,
+"posted": "2026-12-16",
+"region": "London / UK",
+"seed": false,
+"skey": "William Blair#greenhouse#williamblair",
+"source": "greenhouse",
+"text_saved": true,
+"tier": "2",
+"title": "London Investment Banking Summer Analyst, Secondary Advisory",
+"url": "https://www.williamblair.com/Careers/job-description?gh_jid=5326167007"
+},
 "4a8a800c00932ada": {
 "category": "Banque BB",
 "company": "RBC Capital Markets",
@@ -85713,7 +85751,7 @@
 "last_deep": "2026-12-16T18:30:52+00:00",
 "last_deep_boards": "2026-12-16T15:01:03+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-16T18:45:33+00:00",
+"last_full": "2026-12-16T19:01:07+00:00",
 "last_workday": "2026-12-16T17:30:50+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -86145,11 +86183,24 @@
 "error": null,
 "fails": 0,
 "highlights": [
-"9900665 Technology Application Strategy [L7] 1",
-"9900372 Messaging and Firmwide Applications [L8] 1",
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "history": [
+{
+"added": [
+"Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
+"🔗 Nouveau lien : Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
+"🔗 Nouveau lien : Citi India Apprenticeship Program - Investment Banking",
+"🔗 Nouveau lien : Technology - Application Development, Placement Analyst, Belfast 2027",
+"🔗 Nouveau lien : Banking - Corporate Banking Corporates, Summer Analyst, Toronto - CAN, 2027"
+],
+"at": "2026-12-16T19:01:07+00:00",
+"removed": [
+"9900677 Unsecured Lending - Open Market and Cross Sell [L6] 1",
+"9900665 Technology Application Strategy [L7] 1",
+"9900372 Messaging and Firmwide Applications [L8] 1"
+]
+},
 {
 "added": [
 "9900677 Unsecured Lending - Open Market and Cross Sell [L6] 1",
@@ -86225,22 +86276,11 @@
 ],
 "at": "2026-12-15T06:00:57+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Banking - Investment Banking, Summer Analyst, Houston - US, 2028"
-],
-"at": "2026-12-15T03:00:59+00:00",
-"removed": [
-"Banking, Financing, Full Time Analyst, London - United Kingdom 2027 (Applicable for 2026 Citi Summer interns only)"
-]
 }
 ],
-"last_change": "2026-12-16T18:45:33+00:00",
+"last_change": "2026-12-16T19:01:07+00:00",
 "lines": [
-"9900677 Unsecured Lending - Open Market and Cross Sell [L6] 1",
-"9900665 Technology Application Strategy [L7] 1",
-"9900372 Messaging and Firmwide Applications [L8] 1",
+"Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
 "Explore our Early Career programs, job simulations, events and application process."
 ],
 "links": {
@@ -86251,7 +86291,12 @@
 "https://jobs.citi.com/early-career-programs-full-time": "Full-Time Programs",
 "https://jobs.citi.com/early-career-programs-internships": "Internships",
 "https://jobs.citi.com/early-career-programs-pre-internships": "Pre-Internships",
-"https://jobs.citi.com/early-careers": "Learn About Early Careers"
+"https://jobs.citi.com/early-careers": "Learn About Early Careers",
+"https://jobs.citi.com/job/belfast/human-resources-full-time-analyst-united-kingdom-belfast-2027-2026-summer-intern-converts-only/287/104681046416": "Human Resources - Full-Time Analyst, United Kingdom - Belfast, 2027 (2026 Summer Intern Converts Only)",
+"https://jobs.citi.com/job/belfast/technology-application-development-placement-analyst-belfast-2027/287/102321783440": "Technology - Application Development, Placement Analyst, Belfast 2027",
+"https://jobs.citi.com/job/mumbai/citi-india-apprenticeship-program-investment-banking/287/104586881504": "Citi India Apprenticeship Program - Investment Banking",
+"https://jobs.citi.com/job/toronto/banking-corporate-banking-corporates-summer-analyst-toronto-can-2027/287/93908517216": "Banking - Corporate Banking Corporates, Summer Analyst, Toronto - CAN, 2027",
+"https://jobs.citi.com/job/toronto/banking-investment-banking-summer-analyst-toronto-can-2028/287/104049605568": "Banking - Investment Banking, Summer Analyst, Toronto - CAN, 2028"
 },
 "since": "2026-10-09T14:00:25+00:00",
 "status": ""
@@ -87571,7 +87616,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87579,7 +87624,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -87621,7 +87666,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87641,7 +87686,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87649,7 +87694,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -87692,7 +87737,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -87711,7 +87756,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -87719,7 +87764,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:15:42+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 86,
 "raw": 82
 },
@@ -87748,7 +87793,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 28,
 "raw": 20
 },
@@ -87756,7 +87801,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 125,
 "raw": 23
 },
@@ -87775,7 +87820,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 270,
 "raw": 259
 },
@@ -87804,7 +87849,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -87873,7 +87918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87904,7 +87949,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87912,7 +87957,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 3093,
 "raw": 2987
 },
@@ -87931,7 +87976,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -87939,7 +87984,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -87947,7 +87992,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -87955,7 +88000,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87963,7 +88008,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 741,
 "raw": 692
 },
@@ -87971,7 +88016,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 577,
 "raw": 538
 },
@@ -87989,7 +88034,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 11,
 "raw": 7
 },
@@ -87997,7 +88042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -88005,7 +88050,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 66,
 "raw": 65
 },
@@ -88013,7 +88058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 29,
 "raw": 21
 },
@@ -88021,7 +88066,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -88029,7 +88074,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -88047,7 +88092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 150,
 "raw": 83
 },
@@ -88055,7 +88100,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 16,
 "raw": 15
 },
@@ -88063,7 +88108,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 236,
 "raw": 150
 },
@@ -88080,7 +88125,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 62,
 "raw": 49
 },
@@ -88111,7 +88156,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88174,7 +88219,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88193,7 +88238,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88212,16 +88257,16 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 5000,
-"raw": 1219,
+"raw": 1221,
 "raw_deep": 5000
 },
 "JMI Equity#lever#jmi": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88229,7 +88274,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 84,
 "raw": 40
 },
@@ -88237,7 +88282,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -88245,7 +88290,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 214,
 "raw": 213
 },
@@ -88253,7 +88298,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -88293,7 +88338,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 54,
 "raw": 39,
 "raw_deep": 39
@@ -88302,7 +88347,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 85,
 "raw": 39,
 "raw_deep": 39
@@ -88311,7 +88356,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 137,
 "raw": 78,
 "raw_deep": 78
@@ -88320,7 +88365,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 137,
 "raw": 78,
 "raw_deep": 78
@@ -88329,7 +88374,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 43,
 "raw": 36
 },
@@ -88337,7 +88382,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88356,7 +88401,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 120,
 "raw": 118
 },
@@ -88374,7 +88419,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -88393,7 +88438,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -88411,7 +88456,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -88443,7 +88488,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -88451,7 +88496,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -88459,7 +88504,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 7,
 "raw": 7
 },
@@ -88490,7 +88535,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -88520,7 +88565,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88528,7 +88573,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -88547,7 +88592,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -88588,7 +88633,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -88625,7 +88670,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88645,7 +88690,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 33,
 "raw": 17
 },
@@ -88675,7 +88720,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88695,7 +88740,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -88703,7 +88748,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88711,7 +88756,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88719,7 +88764,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 67,
 "raw": 64
 },
@@ -88727,7 +88772,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 126,
 "raw": 112
 },
@@ -88735,7 +88780,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 68,
 "raw": 10
 },
@@ -88743,7 +88788,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88762,7 +88807,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -88792,7 +88837,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 12,
 "raw": 12
 },
@@ -88800,7 +88845,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -88817,7 +88862,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -88825,7 +88870,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88843,15 +88888,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
-"max_raw": 59,
-"raw": 59
+"last_ok": "2026-12-16T19:01:07+00:00",
+"max_raw": 60,
+"raw": 60
 },
 "YourFinanceJob (agrégateur)#aggregator#spring-weeks-and-insight-days,summer-internships-list,student-and-graduate,investment-banks,boutique-advisory,private-equity-firms,france,switzerland,new-this-week": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T18:45:33+00:00",
+"last_ok": "2026-12-16T19:01:07+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
