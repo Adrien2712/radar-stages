@@ -25746,7 +25746,7 @@
 "key": "https://jobs.ca-cib.com/offre-de-emploi/emploi-summer-analyst-compliance_117916.aspx",
 "level": "B",
 "location": "",
-"missing": 0,
+"missing": 1,
 "posted": null,
 "region": "Autre / NC",
 "seed": false,
@@ -87392,7 +87392,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87400,7 +87400,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -87499,7 +87499,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 28,
 "raw": 20
 },
@@ -87507,7 +87507,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 125,
 "raw": 23
 },
@@ -87526,9 +87526,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 270,
-"raw": 255
+"raw": 222
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-16T11:51:17+00:00",
@@ -87655,7 +87655,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87663,7 +87663,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 3093,
 "raw": 2983
 },
@@ -87698,7 +87698,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 100,
 "raw": 100
 },
@@ -87722,7 +87722,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 577,
 "raw": 544
 },
@@ -87748,7 +87748,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -87772,7 +87772,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -87780,7 +87780,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -87808,7 +87808,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 16,
 "raw": 15
 },
@@ -87816,7 +87816,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 236,
 "raw": 153
 },
@@ -87866,7 +87866,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87970,7 +87970,8 @@
 "last_ok": "2026-12-16T11:45:36+00:00",
 "max_raw": 5000,
 "raw": 1209,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "JMI Equity#lever#jmi": {
 "error": null,
@@ -87984,7 +87985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 84,
 "raw": 39
 },
@@ -87992,7 +87993,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 19,
 "raw": 9
 },
@@ -88050,7 +88051,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 54,
 "raw": 39,
 "raw_deep": 39
@@ -88059,7 +88060,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 85,
 "raw": 39,
 "raw_deep": 39
@@ -88068,7 +88069,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 137,
 "raw": 78,
 "raw_deep": 78
@@ -88077,7 +88078,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 137,
 "raw": 78,
 "raw_deep": 78
@@ -88086,7 +88087,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 43,
 "raw": 37
 },
@@ -88150,7 +88151,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -88168,7 +88169,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 138,
 "raw": 56
 },
@@ -88247,7 +88248,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -88285,7 +88286,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -88304,7 +88305,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 8,
 "raw": 7
 },
@@ -88402,7 +88403,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 33,
 "raw": 17
 },
@@ -88519,7 +88520,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -88574,7 +88575,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-16T11:45:36+00:00",
+"last_ok": "2026-12-16T11:48:37+00:00",
 "max_raw": 5,
 "raw": 5
 },
