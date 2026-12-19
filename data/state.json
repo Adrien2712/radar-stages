@@ -88539,7 +88539,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88547,7 +88547,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -88638,9 +88638,10 @@
 "raw": 28
 },
 "Bank of America#bofa#campus": {
-"error": null,
+"error": "HTTPError: HTTP Error 403: Forbidden",
 "ever_ok": true,
-"fails": 0,
+"fail_since": "2026-12-19T02:19:14+00:00",
+"fails": 1,
 "last_ok": "2026-12-19T02:15:37+00:00",
 "max_raw": 28,
 "raw": 19
@@ -88649,7 +88650,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 125,
 "raw": 26
 },
@@ -88668,9 +88669,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 270,
-"raw": 250
+"raw": 218
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-18T23:54:33+00:00",
@@ -88791,7 +88792,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88799,7 +88800,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 3093,
 "raw": 2990
 },
@@ -88834,7 +88835,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -88859,7 +88860,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 577,
 "raw": 523
 },
@@ -88885,7 +88886,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -88909,7 +88910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -88917,7 +88918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -88943,7 +88944,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 16,
 "raw": 12
 },
@@ -88951,7 +88952,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 236,
 "raw": 142
 },
@@ -88999,7 +89000,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -89096,7 +89097,7 @@
 "error": "HTTPError: HTTP Error 302: Moved Temporarily",
 "ever_ok": true,
 "fail_since": "2026-12-16T20:00:59+00:00",
-"fails": 226,
+"fails": 227,
 "last_ok": "2026-12-16T19:45:33+00:00",
 "max_raw": 5000,
 "raw": 1217,
@@ -89114,7 +89115,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 84,
 "raw": 42
 },
@@ -89122,7 +89123,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -89178,7 +89179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 54,
 "raw": 38,
 "raw_deep": 38
@@ -89187,7 +89188,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 85,
 "raw": 37,
 "raw_deep": 37
@@ -89196,7 +89197,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 137,
 "raw": 75,
 "raw_deep": 75
@@ -89205,7 +89206,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 137,
 "raw": 75,
 "raw_deep": 75
@@ -89214,7 +89215,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 43,
 "raw": 37
 },
@@ -89276,7 +89277,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 37,
 "raw": 11
 },
@@ -89294,7 +89295,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 138,
 "raw": 60
 },
@@ -89371,7 +89372,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -89407,7 +89408,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -89426,7 +89427,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -89521,7 +89522,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -89637,7 +89638,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 21,
 "raw": 10
 },
@@ -89692,7 +89693,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-19T02:15:37+00:00",
+"last_ok": "2026-12-19T02:19:14+00:00",
 "max_raw": 5,
 "raw": 5
 },
