@@ -8238,7 +8238,7 @@
 "key": "R-0000194956",
 "level": "B",
 "location": "LAVAL, Quebec, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": false,
@@ -30890,7 +30890,7 @@
 "key": "2002",
 "level": "A",
 "location": "",
-"missing": 1,
+"missing": 2,
 "posted": null,
 "region": "Moyen-Orient",
 "seed": true,
@@ -60672,7 +60672,7 @@
 "key": "R-0000195054",
 "level": "B",
 "location": "TORONTO, Ontario, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": false,
@@ -85657,7 +85657,7 @@
 "last_deep": "2026-12-20T06:45:36+00:00",
 "last_deep_boards": "2026-12-20T03:01:18+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-20T07:01:00+00:00",
+"last_full": "2026-12-20T07:15:35+00:00",
 "last_workday": "2026-12-20T05:30:46+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -87428,7 +87428,7 @@
 "https://www.santandercib.com/careers": {
 "ats": [],
 "error": "RemoteDisconnected: Remote end closed connection without response",
-"fails": 44,
+"fails": 45,
 "highlights": [],
 "history": [],
 "lines": [
@@ -87530,7 +87530,7 @@
 "error": "HTTPError: HTTP Error 504: Gateway Time-out",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:00:58+00:00",
-"fails": 252,
+"fails": 253,
 "last_ok": "2026-12-17T15:45:42+00:00",
 "max_raw": 0,
 "raw": 0
@@ -87539,7 +87539,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -87579,7 +87579,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87596,7 +87596,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87604,7 +87604,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -87644,7 +87644,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -87662,7 +87662,7 @@
 "error": "HTTPError: HTTP Error 404: Not Found",
 "ever_ok": true,
 "fail_since": "2026-12-19T17:01:02+00:00",
-"fails": 57,
+"fails": 58,
 "last_ok": "2026-12-19T16:45:36+00:00",
 "max_raw": 2,
 "raw": 0,
@@ -87700,7 +87700,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 28,
 "raw": 19
 },
@@ -87708,7 +87708,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 125,
 "raw": 26
 },
@@ -87727,9 +87727,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 270,
-"raw": 245
+"raw": 246
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-20T05:52:24+00:00",
@@ -87755,7 +87755,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -87821,7 +87821,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87850,7 +87850,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87858,9 +87858,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 3093,
-"raw": 2972
+"raw": 2970
 },
 "Citi#workday#citi.wd5/2": {
 "cooldown_until": "2026-12-20T05:39:24+00:00",
@@ -87877,7 +87877,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -87885,7 +87885,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -87893,7 +87893,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -87902,7 +87902,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87910,7 +87910,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 741,
 "raw": 692
 },
@@ -87918,7 +87918,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 577,
 "raw": 520
 },
@@ -87936,7 +87936,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 11,
 "raw": 4
 },
@@ -87944,7 +87944,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -87952,7 +87952,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 66,
 "raw": 65
 },
@@ -87960,7 +87960,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 29,
 "raw": 19
 },
@@ -87968,7 +87968,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 126,
 "raw": 55
 },
@@ -87976,7 +87976,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -87994,7 +87994,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 150,
 "raw": 83
 },
@@ -88002,7 +88002,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 16,
 "raw": 12
 },
@@ -88010,7 +88010,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 236,
 "raw": 142
 },
@@ -88029,7 +88029,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 62,
 "raw": 51
 },
@@ -88058,7 +88058,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88118,7 +88118,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88136,7 +88136,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88154,7 +88154,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 5000,
 "raw": 1235,
 "raw_deep": 5000
@@ -88163,7 +88163,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88171,7 +88171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 84,
 "raw": 40
 },
@@ -88179,7 +88179,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 19,
 "raw": 11
 },
@@ -88187,7 +88187,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 214,
 "raw": 208
 },
@@ -88195,7 +88195,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 9,
 "raw": 3
 },
@@ -88235,7 +88235,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 54,
 "raw": 38,
 "raw_deep": 38
@@ -88244,7 +88244,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 85,
 "raw": 37,
 "raw_deep": 37
@@ -88253,7 +88253,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 137,
 "raw": 75,
 "raw_deep": 75
@@ -88262,7 +88262,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 137,
 "raw": 75,
 "raw_deep": 75
@@ -88271,7 +88271,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 43,
 "raw": 37
 },
@@ -88279,7 +88279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88297,7 +88297,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 120,
 "raw": 116
 },
@@ -88315,7 +88315,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -88333,7 +88333,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 37,
 "raw": 11
 },
@@ -88351,7 +88351,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 138,
 "raw": 59
 },
@@ -88381,7 +88381,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 37,
 "raw": 14
 },
@@ -88389,7 +88389,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -88397,7 +88397,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 7,
 "raw": 5
 },
@@ -88428,7 +88428,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -88456,7 +88456,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -88464,7 +88464,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -88483,7 +88483,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -88522,7 +88522,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -88531,7 +88531,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T06:30:49+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 174,
 "raw": 168
 },
@@ -88559,7 +88559,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88578,7 +88578,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -88607,7 +88607,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88626,7 +88626,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -88634,7 +88634,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88642,7 +88642,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88650,7 +88650,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 67,
 "raw": 65
 },
@@ -88658,7 +88658,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 126,
 "raw": 102
 },
@@ -88667,7 +88667,7 @@
 "error": "HTTPError: HTTP Error 504: Gateway Time-out",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:15:34+00:00",
-"fails": 251,
+"fails": 252,
 "last_ok": "2026-12-17T16:00:58+00:00",
 "max_raw": 68,
 "raw": 10
@@ -88676,7 +88676,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88694,7 +88694,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 21,
 "raw": 10
 },
@@ -88723,7 +88723,7 @@
 "error": "HTTPError: HTTP Error 504: Gateway Time-out",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:15:34+00:00",
-"fails": 251,
+"fails": 252,
 "last_ok": "2026-12-17T16:00:58+00:00",
 "max_raw": 12,
 "raw": 12
@@ -88732,7 +88732,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -88749,7 +88749,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -88757,7 +88757,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88775,7 +88775,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 60,
 "raw": 57
 },
@@ -88783,7 +88783,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-20T07:01:00+00:00",
+"last_ok": "2026-12-20T07:15:35+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
