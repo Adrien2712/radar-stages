@@ -74811,7 +74811,6 @@
 },
 "e028dd58d0a38019": {
 "category": "Banque BB",
-"closed": "2026-12-22T21:01:04+00:00",
 "company": "Citi",
 "cycle": "Summer",
 "details": {
@@ -87647,7 +87646,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-21T15:01:10+00:00"
@@ -87656,7 +87655,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -87758,7 +87757,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 28,
 "raw": 19
 },
@@ -87766,7 +87765,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 125,
 "raw": 27
 },
@@ -87785,9 +87784,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 270,
-"raw": 216
+"raw": 196
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2026-12-22T20:54:18+00:00",
@@ -87914,7 +87913,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87922,9 +87921,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 3093,
-"raw": 2944
+"raw": 2945
 },
 "Citi#workday#citi.wd5/2": {
 "cooldown_until": "2026-12-22T20:40:18+00:00",
@@ -87957,7 +87956,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -87982,7 +87981,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 577,
 "raw": 514
 },
@@ -88008,7 +88007,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -88032,7 +88031,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 126,
 "raw": 59
 },
@@ -88040,7 +88039,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -88066,7 +88065,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 16,
 "raw": 12
 },
@@ -88074,7 +88073,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 236,
 "raw": 142
 },
@@ -88122,7 +88121,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-22T21:01:04+00:00"
@@ -88227,7 +88226,8 @@
 "last_ok": "2026-12-22T21:01:04+00:00",
 "max_raw": 5000,
 "raw": 1253,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "JMI Equity#lever#jmi": {
 "error": null,
@@ -88241,7 +88241,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 84,
 "raw": 40
 },
@@ -88249,7 +88249,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 19,
 "raw": 13
 },
@@ -88305,7 +88305,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 54,
 "raw": 35,
 "raw_deep": 36
@@ -88314,7 +88314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 85,
 "raw": 31,
 "raw_deep": 31
@@ -88323,7 +88323,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 137,
 "raw": 66,
 "raw_deep": 67
@@ -88332,7 +88332,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 137,
 "raw": 66,
 "raw_deep": 67
@@ -88341,7 +88341,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 43,
 "raw": 39
 },
@@ -88405,7 +88405,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -88423,7 +88423,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 138,
 "raw": 58
 },
@@ -88503,7 +88503,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 10,
 "raw": 4
 },
@@ -88541,7 +88541,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -88560,7 +88560,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -88656,7 +88656,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -88775,7 +88775,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 21,
 "raw": 9
 },
@@ -88832,7 +88832,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-22T21:01:04+00:00",
+"last_ok": "2026-12-22T21:04:49+00:00",
 "max_raw": 5,
 "raw": 5
 },
