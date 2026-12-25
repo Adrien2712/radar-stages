@@ -17814,7 +17814,7 @@
 "key": "R-0000195917",
 "level": "A",
 "location": "Madrid, Spain",
-"missing": 1,
+"missing": 2,
 "posted": "2026-12-22",
 "region": "Europe (autre)",
 "seed": false,
@@ -21569,7 +21569,7 @@
 "key": "R-0000195202",
 "level": "B",
 "location": "QUÉBEC, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -23978,7 +23978,6 @@
 "49ab11d89975cc4e": {
 "category": "Banque BB",
 "close_checked": true,
-"closed": "2026-12-25T03:30:51+00:00",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
 "first_seen": "2026-12-14T05:45:35+00:00",
@@ -23987,7 +23986,7 @@
 "key": "R-0000194739",
 "level": "B",
 "location": "CHARLOTTETOWN, Prince Edward Island, Canada",
-"missing": 3,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "New York / US",
 "seed": true,
@@ -26990,7 +26989,6 @@
 "533a718744e5b0d6": {
 "category": "Banque BB",
 "close_checked": true,
-"closed": "2026-12-25T03:30:51+00:00",
 "company": "RBC Capital Markets",
 "cycle": "Summer",
 "first_seen": "2026-12-14T05:45:35+00:00",
@@ -26999,7 +26997,7 @@
 "key": "R-0000194735",
 "level": "B",
 "location": "BATHURST, New Brunswick, Canada",
-"missing": 3,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -42921,7 +42919,7 @@
 "key": "R-0000194738",
 "level": "B",
 "location": "ST. JOHN'S, Newfoundland and Labrador, Canada",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": false,
@@ -61980,7 +61978,7 @@
 "key": "R-0000195003",
 "level": "B",
 "location": "GATINEAU, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -78748,7 +78746,7 @@
 "key": "R-0000194986",
 "level": "B",
 "location": "SAINT-JEAN-SUR-RICHELIEU, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -85036,7 +85034,7 @@
 "last_deep": "2026-12-25T04:30:48+00:00",
 "last_deep_boards": "2026-12-25T03:15:39+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-25T04:45:38+00:00",
+"last_full": "2026-12-25T05:01:00+00:00",
 "last_workday": "2026-12-25T02:31:01+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -86934,7 +86932,7 @@
 "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:00:58+00:00",
-"fails": 717,
+"fails": 718,
 "last_ok": "2026-12-17T15:45:42+00:00",
 "max_raw": 0,
 "raw": 0
@@ -86943,7 +86941,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -86985,7 +86983,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87005,7 +87003,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-21T15:01:10+00:00"
@@ -87014,7 +87012,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -87057,7 +87055,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -87077,7 +87075,7 @@
 "error": "HTTPError: HTTP Error 404: Not Found",
 "ever_ok": true,
 "fail_since": "2026-12-19T17:01:02+00:00",
-"fails": 522,
+"fails": 523,
 "last_ok": "2026-12-19T16:45:36+00:00",
 "max_raw": 2,
 "raw": 0,
@@ -87087,7 +87085,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:15:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 87,
 "raw": 85
 },
@@ -87116,7 +87114,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 28,
 "raw": 19
 },
@@ -87124,7 +87122,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 125,
 "raw": 27
 },
@@ -87143,7 +87141,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 270,
 "raw": 207
 },
@@ -87174,7 +87172,8 @@
 "fails": 0,
 "last_ok": "2026-12-25T04:45:38+00:00",
 "max_raw": 39,
-"raw": 36
+"raw": 36,
+"suspect": 1
 },
 "Blackstone#workday#blackstone.wd1/Blackstone_Campus_Careers|Blackstone_Careers": {
 "alerted": true,
@@ -87241,7 +87240,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87272,7 +87271,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87280,7 +87279,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 3093,
 "raw": 2872
 },
@@ -87299,7 +87298,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -87307,7 +87306,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -87315,7 +87314,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -87324,7 +87323,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87332,7 +87331,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 741,
 "raw": 714
 },
@@ -87340,7 +87339,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 577,
 "raw": 518
 },
@@ -87358,7 +87357,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 11,
 "raw": 3
 },
@@ -87366,7 +87365,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 22,
 "raw": 21
 },
@@ -87374,7 +87373,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 66,
 "raw": 64
 },
@@ -87382,7 +87381,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 29,
 "raw": 25
 },
@@ -87390,7 +87389,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 126,
 "raw": 58
 },
@@ -87398,7 +87397,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -87418,7 +87417,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 150,
 "raw": 81
 },
@@ -87426,7 +87425,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 16,
 "raw": 13
 },
@@ -87434,7 +87433,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 236,
 "raw": 143
 },
@@ -87453,7 +87452,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 62,
 "raw": 54
 },
@@ -87484,7 +87483,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-22T21:01:04+00:00"
@@ -87548,7 +87547,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -87566,7 +87565,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -87586,7 +87585,7 @@
 "error": "HTTPError: HTTP Error 302: Moved Temporarily",
 "ever_ok": true,
 "fail_since": "2026-12-24T03:01:03+00:00",
-"fails": 108,
+"fails": 109,
 "last_ok": "2026-12-24T02:45:41+00:00",
 "max_raw": 5000,
 "raw": 1275,
@@ -87596,7 +87595,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -87604,7 +87603,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 84,
 "raw": 39
 },
@@ -87612,7 +87611,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 19,
 "raw": 12
 },
@@ -87620,7 +87619,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 214,
 "raw": 212
 },
@@ -87628,7 +87627,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 9,
 "raw": 4
 },
@@ -87670,7 +87669,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 54,
 "raw": 35,
 "raw_deep": 35
@@ -87679,7 +87678,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 85,
 "raw": 33,
 "raw_deep": 33
@@ -87688,7 +87687,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 137,
 "raw": 68,
 "raw_deep": 68
@@ -87697,7 +87696,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 137,
 "raw": 68,
 "raw_deep": 68
@@ -87706,7 +87705,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 43,
 "raw": 39
 },
@@ -87714,7 +87713,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -87733,7 +87732,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 120,
 "raw": 119
 },
@@ -87751,7 +87750,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -87770,7 +87769,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -87788,7 +87787,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -87820,7 +87819,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 37,
 "raw": 9
 },
@@ -87828,7 +87827,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -87836,7 +87835,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 7,
 "raw": 5
 },
@@ -87868,7 +87867,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -87898,7 +87897,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -87906,7 +87905,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 15,
 "raw": 1
 },
@@ -87925,7 +87924,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -87966,7 +87965,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -87975,9 +87974,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:15:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 187,
-"raw": 180
+"raw": 186
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCEARLYTALENT1": {
 "cooldown_until": "2026-12-25T02:32:24+00:00",
@@ -88003,7 +88002,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -88023,7 +88022,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -88053,7 +88052,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88073,7 +88072,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -88081,7 +88080,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88089,7 +88088,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -88097,7 +88096,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 67,
 "raw": 64
 },
@@ -88105,7 +88104,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 126,
 "raw": 118
 },
@@ -88114,7 +88113,7 @@
 "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:15:34+00:00",
-"fails": 716,
+"fails": 717,
 "last_ok": "2026-12-17T16:00:58+00:00",
 "max_raw": 68,
 "raw": 10
@@ -88123,7 +88122,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -88142,7 +88141,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -88173,7 +88172,7 @@
 "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
 "ever_ok": true,
 "fail_since": "2026-12-17T16:15:34+00:00",
-"fails": 716,
+"fails": 717,
 "last_ok": "2026-12-17T16:00:58+00:00",
 "max_raw": 12,
 "raw": 12
@@ -88182,7 +88181,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 39,
 "raw": 36
 },
@@ -88199,7 +88198,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -88207,7 +88206,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -88225,7 +88224,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 60,
 "raw": 54
 },
@@ -88233,7 +88232,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-25T04:45:38+00:00",
+"last_ok": "2026-12-25T05:01:00+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
@@ -88249,8 +88248,41 @@
 "supabase_ping": "2026-12-24T13:15:36+00:00",
 "tracker_errors": {},
 "trackr": {
-"at": "2026-12-24T05:01:03+00:00",
+"at": "2026-12-25T05:01:00+00:00",
 "rows": [
+{
+"company": "GIC",
+"expected_open": "2027-06-11",
+"last_open": "2026-06-11",
+"program": "GIC Internship Programme 2027",
+"sectors": [
+"Asset Management"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/gic"
+},
+{
+"company": "BlackRock",
+"expected_open": "2027-06-30",
+"last_open": "2026-06-30",
+"program": "2027 Spring Insight Event, EMEA",
+"sectors": [
+"Asset Management"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/blackrock"
+},
+{
+"company": "Jane Street",
+"expected_open": "2027-08-21",
+"last_open": "2026-08-21",
+"program": "FOCUS and FTTP",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/jane-street"
+},
 {
 "company": "Nomura",
 "expected_open": "2027-08-31",
@@ -88261,6 +88293,50 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/nomura"
+},
+{
+"company": "Jefferies",
+"expected_open": "2027-08-31",
+"last_open": "2026-08-31",
+"program": "2027 Spring Week Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/jefferies"
+},
+{
+"company": "G-Research",
+"expected_open": "2027-09-01",
+"last_open": "2026-09-01",
+"program": "Spring into Quant Finance 2027",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/g-research"
+},
+{
+"company": "Wells Fargo",
+"expected_open": "2027-09-04",
+"last_open": "2026-09-04",
+"program": "CIB Spring Week 2026/27",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/wells-fargo"
+},
+{
+"company": "Blackstone",
+"expected_open": "2027-09-17",
+"last_open": "2026-09-17",
+"program": "2027 Spring Insight Program",
+"sectors": [
+"Private Capital"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/blackstone"
 },
 {
 "company": "Principal Asset Management",
@@ -88285,6 +88361,94 @@
 "url": "https://app.the-trackr.com/company/blackstone"
 },
 {
+"company": "Optiver",
+"expected_open": "2027-09-28",
+"last_open": "2026-09-28",
+"program": "FutureFocus: Quants 2027",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/optiver"
+},
+{
+"company": "Rothschild & Co.",
+"expected_open": "2027-09-29",
+"last_open": "2026-09-29",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/rothschild-co"
+},
+{
+"company": "Point72",
+"expected_open": "2027-09-29",
+"last_open": "2026-09-29",
+"program": "2027 Point72 Academy Spring Insight Programme",
+"sectors": [
+"Hedge Funds"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/point72"
+},
+{
+"company": "UBS",
+"expected_open": "2027-10-01",
+"last_open": "2026-10-01",
+"program": "2027 Tomorrow's Talent & Spring Insight Program",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/ubs"
+},
+{
+"company": "Susquehanna International Group",
+"expected_open": "2027-10-01",
+"last_open": "2026-10-01",
+"program": "Discovery Programme 2027",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/susquehanna-international-group"
+},
+{
+"company": "J.P. Morgan",
+"expected_open": "2027-10-02",
+"last_open": "2026-10-02",
+"program": "2027 Spring Into JPMorganChase",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/j-p-morgan"
+},
+{
+"company": "Virtu Financial",
+"expected_open": "2027-10-04",
+"last_open": "2026-10-04",
+"program": "Women's Winternship",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/virtu-financial"
+},
+{
+"company": "Evercore",
+"expected_open": "2027-10-05",
+"last_open": "2026-10-05",
+"program": "Spring Insight (2027)",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/evercore"
+},
+{
 "company": "PwC",
 "expected_open": "2027-10-05",
 "last_open": "2026-10-05",
@@ -88294,6 +88458,160 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/pwc"
+},
+{
+"company": "Citadel",
+"expected_open": "2027-10-05",
+"last_open": "2026-10-05",
+"program": "Discover Citadel",
+"sectors": [
+"Hedge Funds"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/citadel"
+},
+{
+"company": "Future Planet Capital",
+"expected_open": "2026-10-06",
+"last_open": "2025-10-06",
+"program": "Venture Capital Micro-Internship, December 2026",
+"sectors": [
+"Private Capital"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/future-planet-capital"
+},
+{
+"company": "GSA Capital",
+"expected_open": "2027-10-08",
+"last_open": "2026-10-08",
+"program": "Insight Programme - 2027",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/gsa-capital"
+},
+{
+"company": "Maven Securities",
+"expected_open": "2027-10-09",
+"last_open": "2026-10-09",
+"program": "Women in Trading Spring Week 2027",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/maven-securities"
+},
+{
+"company": "Macquarie Group",
+"expected_open": "2027-10-12",
+"last_open": "2026-10-12",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/macquarie-group"
+},
+{
+"company": "EY",
+"expected_open": "2027-10-15",
+"last_open": "2026-10-15",
+"program": "Discover EY",
+"sectors": [
+"Professional Services"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/ey"
+},
+{
+"company": "Standard Chartered",
+"expected_open": "2027-10-16",
+"last_open": "2026-10-16",
+"program": "Insight Programme 2027",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/standard-chartered"
+},
+{
+"company": "Caledonia Investments",
+"expected_open": "2027-10-19",
+"last_open": "2026-10-19",
+"program": "2027 Summer Internship",
+"sectors": [
+"Asset Management"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/caledonia-investments"
+},
+{
+"company": "Scotiabank",
+"expected_open": "2027-10-19",
+"last_open": "2026-10-19",
+"program": "UK Women in Finance Development Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/scotiabank"
+},
+{
+"company": "Lazard",
+"expected_open": "2027-10-19",
+"last_open": "2026-10-19",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/lazard"
+},
+{
+"company": "Crédit Agricole",
+"expected_open": "2027-10-22",
+"last_open": "2026-10-22",
+"program": "Summer Internship Programme 2027",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/credit-agricole"
+},
+{
+"company": "APR Actuarial Solutions",
+"expected_open": "2027-10-23",
+"last_open": "2026-10-23",
+"program": "APR Actuarial Insight Programme",
+"sectors": [
+"Insurance"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/apr-actuarial-solutions"
+},
+{
+"company": "Houlihan Lokey",
+"expected_open": "2027-10-26",
+"last_open": "2026-10-26",
+"program": "2027 Spring Insight Week, Corporate Finance",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/houlihan-lokey"
+},
+{
+"company": "BNP Paribas",
+"expected_open": "2027-10-26",
+"last_open": "2026-10-26",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/bnp-paribas"
 },
 {
 "company": "Citi",
@@ -88329,6 +88647,83 @@
 "url": "https://app.the-trackr.com/company/dare"
 },
 {
+"company": "Deutsche Bank",
+"expected_open": "2027-11-02",
+"last_open": "2026-11-02",
+"program": "Spring Into Banking Programme 2027",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/deutsche-bank"
+},
+{
+"company": "Morgan Stanley",
+"expected_open": "2027-11-04",
+"last_open": "2026-11-04",
+"program": "2027 Company and ISG Spring Insight Event",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/morgan-stanley"
+},
+{
+"company": "HSBC",
+"expected_open": "2027-11-05",
+"last_open": "2026-11-05",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/hsbc"
+},
+{
+"company": "P&G",
+"expected_open": "2027-11-05",
+"last_open": "2026-11-05",
+"program": "Commercial Internship Week 2027 (North)",
+"sectors": [
+"Corporate"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/p-g"
+},
+{
+"company": "Scotiabank",
+"expected_open": "2027-11-08",
+"last_open": "2026-11-08",
+"program": "2027 Summer Internship",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/scotiabank"
+},
+{
+"company": "Deloitte",
+"expected_open": "2027-11-09",
+"last_open": "2026-11-09",
+"program": "Spring Into Deloitte",
+"sectors": [
+"Professional Services"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/deloitte"
+},
+{
+"company": "Fidelity International",
+"expected_open": "2027-11-13",
+"last_open": "2026-11-13",
+"program": "2027 Spring Insight Programme",
+"sectors": [
+"Asset Management"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/fidelity-international"
+},
+{
 "company": "RBC Capital Markets",
 "expected_open": "2027-11-15",
 "last_open": "2026-11-15",
@@ -88338,6 +88733,17 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/rbc-capital-markets"
+},
+{
+"company": "PA Consulting",
+"expected_open": "2027-11-16",
+"last_open": "2026-11-16",
+"program": "2027 PA Futures, Women in Consulting",
+"sectors": [
+"Consulting"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/pa-consulting"
 },
 {
 "company": "Perella Weinberg Partners",
@@ -88351,6 +88757,28 @@
 "url": "https://app.the-trackr.com/company/perella-weinberg-partners"
 },
 {
+"company": "D.E. Shaw",
+"expected_open": "2027-11-18",
+"last_open": "2026-11-18",
+"program": "London Insight Programme 2027",
+"sectors": [
+"Hedge Funds"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/d-e-shaw"
+},
+{
+"company": "Bank of America",
+"expected_open": "2027-11-20",
+"last_open": "2026-11-20",
+"program": "Spring Insight Program 2027",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/bank-of-america"
+},
+{
 "company": "Santander",
 "expected_open": "2027-11-23",
 "last_open": "2026-11-23",
@@ -88360,6 +88788,28 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/santander"
+},
+{
+"company": "Citadel",
+"expected_open": "2027-11-23",
+"last_open": "2026-11-23",
+"program": "Fixed Income and Macro Central Bank Challenge",
+"sectors": [
+"Hedge Funds"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/citadel"
+},
+{
+"company": "First Wealth",
+"expected_open": "2027-11-25",
+"last_open": "2026-11-25",
+"program": "Summer Internship 2027",
+"sectors": [
+"Asset Management"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/first-wealth"
 },
 {
 "company": "Barclays",
@@ -88406,6 +88856,17 @@
 "url": "https://app.the-trackr.com/company/gic"
 },
 {
+"company": "Piper Sandler",
+"expected_open": "2027-12-01",
+"last_open": "2026-12-01",
+"program": "2027 Spring Week Programme",
+"sectors": [
+"Investment Banking"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/piper-sandler"
+},
+{
 "company": "Houlihan Lokey",
 "expected_open": "2027-12-05",
 "last_open": "2026-12-05",
@@ -88415,6 +88876,17 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/houlihan-lokey"
+},
+{
+"company": "Capula Investment Management",
+"expected_open": "2027-12-09",
+"last_open": "2026-12-09",
+"program": "Discover Capula - London",
+"sectors": [
+"Hedge Funds"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/capula-investment-management"
 },
 {
 "company": "PKF Littlejohn",
@@ -88428,9 +88900,20 @@
 "url": "https://app.the-trackr.com/company/pkf-littlejohn"
 },
 {
+"company": "Hudson River Trading",
+"expected_open": "2027-12-12",
+"last_open": "2026-12-12",
+"program": "Explore HRT",
+"sectors": [
+"Markets & Trading"
+],
+"source": "TrackR",
+"url": "https://app.the-trackr.com/company/hudson-river-trading"
+},
+{
 "company": "DRW",
-"expected_open": "2027-12-15",
-"last_open": "2026-12-15",
+"expected_open": "2027-12-14",
+"last_open": "2026-12-14",
 "program": "Discover DRW",
 "sectors": [
 "Markets & Trading"
@@ -88637,17 +89120,6 @@
 "url": "https://app.the-trackr.com/company/mckinsey-company"
 },
 {
-"company": "Hudson River Trading",
-"expected_open": "2027-02-06",
-"last_open": "2026-02-06",
-"program": "Explore HRT",
-"sectors": [
-"Markets & Trading"
-],
-"source": "TrackR",
-"url": "https://app.the-trackr.com/company/hudson-river-trading"
-},
-{
 "company": "Allstate",
 "expected_open": "2027-02-09",
 "last_open": "2026-02-09",
@@ -88679,17 +89151,6 @@
 ],
 "source": "TrackR",
 "url": "https://app.the-trackr.com/company/millennium-management"
-},
-{
-"company": "Capula Investment Management",
-"expected_open": "2027-02-11",
-"last_open": "2026-02-11",
-"program": "Discover Capula Insight Day",
-"sectors": [
-"Hedge Funds"
-],
-"source": "TrackR",
-"url": "https://app.the-trackr.com/company/capula-investment-management"
 },
 {
 "company": "Compass Lexecon",
