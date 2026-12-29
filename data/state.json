@@ -2136,7 +2136,7 @@
 "key": "R-0000195176",
 "level": "B",
 "location": "BROSSARD, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -16620,7 +16620,7 @@
 "key": "R-0000193783",
 "level": "B",
 "location": "CHARLOTTETOWN, Prince Edward Island, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-11-27",
 "region": "New York / US",
 "seed": true,
@@ -41668,7 +41668,7 @@
 "key": "R-0000194876",
 "level": "B",
 "location": "MONTRÉAL, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -44975,7 +44975,7 @@
 "key": "R-0000194738",
 "level": "B",
 "location": "ST. JOHN'S, Newfoundland and Labrador, Canada",
-"missing": 1,
+"missing": 2,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": false,
@@ -65363,6 +65363,7 @@
 },
 "bf67139d2916f903": {
 "category": "Transaction Services",
+"close_checked": true,
 "company": "Forvis Mazars",
 "cycle": "Stage",
 "first_seen": "2026-12-07T14:01:03+00:00",
@@ -65371,7 +65372,7 @@
 "key": "forvismazars-5059881101",
 "level": "B",
 "location": "Berlin",
-"missing": 0,
+"missing": 1,
 "posted": "2026-12-07",
 "region": "Europe (autre)",
 "seed": false,
@@ -78184,7 +78185,7 @@
 "key": "R-0000195188",
 "level": "B",
 "location": "MONTRÉAL, Quebec, Canada",
-"missing": 1,
+"missing": 0,
 "posted": "2026-12-14",
 "region": "Autre / NC",
 "seed": true,
@@ -88160,10 +88161,10 @@
 "at": "2026-12-29T12:45:39+00:00",
 "rows": []
 },
-"last_deep": "2026-12-29T15:30:49+00:00",
+"last_deep": "2026-12-29T16:30:53+00:00",
 "last_deep_boards": "2026-12-29T15:15:40+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-29T16:16:00+00:00",
+"last_full": "2026-12-29T16:30:53+00:00",
 "last_workday": "2026-12-29T14:30:50+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -88484,6 +88485,16 @@
 "🔗 Nouveau lien : International internship program (V.I.E)",
 "🔗 Nouveau lien : Graduate programmes"
 ],
+"at": "2026-12-29T16:30:53+00:00",
+"removed": []
+},
+{
+"added": [
+"🔗 Nouveau lien : Students & Graduates",
+"🔗 Nouveau lien : Internships",
+"🔗 Nouveau lien : International internship program (V.I.E)",
+"🔗 Nouveau lien : Graduate programmes"
+],
 "at": "2026-12-29T15:45:38+00:00",
 "removed": []
 },
@@ -88546,19 +88557,9 @@
 ],
 "at": "2026-12-10T05:45:35+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Students & Graduates",
-"🔗 Nouveau lien : Internships",
-"🔗 Nouveau lien : International internship program (V.I.E)",
-"🔗 Nouveau lien : Graduate programmes"
-],
-"at": "2026-12-10T05:15:35+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-29T15:45:38+00:00",
+"last_change": "2026-12-29T16:30:53+00:00",
 "lines": [
 "Nathalie , Director of Learning and & Junior Recruitment",
 "“We don’t necessarily recruit you for a specific position, but instead for what you’re going to become and do. In three years, another profession will potentially open up you.”",
@@ -88571,11 +88572,11 @@
 "of our interns, work-study or V.I.E employees recommend us"
 ],
 "links": {
-"https://careers.societegenerale.com/en/internships-trainee-programs": "Internships",
-"https://careers.societegenerale.com/en/students-graduates": "Students & Graduates",
-"https://careers.societegenerale.com/en/students-graduates/graduate-programmes": "Graduate programmes",
-"https://careers.societegenerale.com/en/tips-candidates": "Tips for job seekers",
-"https://careers.societegenerale.com/en/vie": "International internship program (V.I.E)"
+"https://careers.societegenerale.com/index%2Ephp/en/internships-trainee-programs": "Internships",
+"https://careers.societegenerale.com/index%2Ephp/en/students-graduates": "Students & Graduates",
+"https://careers.societegenerale.com/index%2Ephp/en/students-graduates/graduate-programmes": "Graduate programmes",
+"https://careers.societegenerale.com/index%2Ephp/en/tips-candidates": "Tips for job seekers",
+"https://careers.societegenerale.com/index%2Ephp/en/vie": "International internship program (V.I.E)"
 },
 "since": "2026-10-09T14:00:25+00:00",
 "status": ""
@@ -90055,7 +90056,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -90097,7 +90098,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -90117,7 +90118,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-21T15:01:10+00:00"
@@ -90126,7 +90127,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -90169,7 +90170,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -90189,7 +90190,7 @@
 "error": "HTTPError: HTTP Error 404: Not Found",
 "ever_ok": true,
 "fail_since": "2026-12-19T17:01:02+00:00",
-"fails": 951,
+"fails": 952,
 "last_ok": "2026-12-19T16:45:36+00:00",
 "max_raw": 2,
 "raw": 0,
@@ -90199,9 +90200,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:45:38+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 101,
-"raw": 101
+"raw": 100
 },
 "BMO Capital Markets#workday#bmo.wd3/Campus": {
 "cooldown_until": "2026-12-29T14:51:17+00:00",
@@ -90228,7 +90229,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 28,
 "raw": 19
 },
@@ -90236,7 +90237,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 125,
 "raw": 27
 },
@@ -90255,7 +90256,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 270,
 "raw": 190
 },
@@ -90284,7 +90285,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 39,
 "raw": 12
 },
@@ -90353,7 +90354,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90384,7 +90385,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90392,7 +90393,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 3093,
 "raw": 2776
 },
@@ -90411,7 +90412,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -90419,7 +90420,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -90427,7 +90428,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -90436,7 +90437,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90444,7 +90445,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 741,
 "raw": 717
 },
@@ -90452,7 +90453,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 577,
 "raw": 513
 },
@@ -90470,7 +90471,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 11,
 "raw": 3
 },
@@ -90478,7 +90479,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -90486,7 +90487,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 66,
 "raw": 64
 },
@@ -90494,7 +90495,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 29,
 "raw": 25
 },
@@ -90502,7 +90503,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -90510,7 +90511,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -90528,15 +90529,15 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 150,
-"raw": 80
+"raw": 79
 },
 "General Atlantic#greenhouse#generalatlantic": {
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 16,
 "raw": 13
 },
@@ -90544,7 +90545,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 236,
 "raw": 143
 },
@@ -90561,7 +90562,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 62,
 "raw": 52
 },
@@ -90592,7 +90593,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-22T21:01:04+00:00"
@@ -90656,7 +90657,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -90675,7 +90676,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -90694,7 +90695,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 5000,
 "raw": 1250,
 "raw_deep": 5000
@@ -90703,7 +90704,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90711,7 +90712,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 84,
 "raw": 38
 },
@@ -90719,7 +90720,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 19,
 "raw": 12
 },
@@ -90727,7 +90728,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 214,
 "raw": 214
 },
@@ -90735,7 +90736,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 9,
 "raw": 4
 },
@@ -90775,7 +90776,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 54,
 "raw": 35,
 "raw_deep": 35
@@ -90784,7 +90785,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 85,
 "raw": 32,
 "raw_deep": 32
@@ -90793,7 +90794,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 137,
 "raw": 67,
 "raw_deep": 67
@@ -90802,7 +90803,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 137,
 "raw": 67,
 "raw_deep": 67
@@ -90811,7 +90812,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 43,
 "raw": 36
 },
@@ -90819,7 +90820,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -90838,7 +90839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 122,
 "raw": 122
 },
@@ -90856,7 +90857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -90875,7 +90876,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -90893,7 +90894,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -90925,7 +90926,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 37,
 "raw": 9
 },
@@ -90933,7 +90934,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -90941,7 +90942,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 7,
 "raw": 4
 },
@@ -90973,7 +90974,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -91003,7 +91004,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -91011,7 +91012,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 15,
 "raw": 2
 },
@@ -91030,7 +91031,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -91069,7 +91070,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -91078,9 +91079,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:45:38+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 187,
-"raw": 174
+"raw": 183
 },
 "RBC Capital Markets#workday#rbc.wd3/RBCEARLYTALENT1": {
 "cooldown_until": "2026-12-29T14:31:17+00:00",
@@ -91106,7 +91107,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -91126,7 +91127,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -91156,7 +91157,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -91176,7 +91177,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -91184,7 +91185,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -91192,7 +91193,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -91200,7 +91201,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 67,
 "raw": 62
 },
@@ -91208,7 +91209,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 126,
 "raw": 118
 },
@@ -91226,7 +91227,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -91245,7 +91246,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -91285,7 +91286,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -91302,7 +91303,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -91310,7 +91311,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -91328,7 +91329,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 60,
 "raw": 53
 },
@@ -91336,7 +91337,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T16:16:00+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
@@ -91344,7 +91345,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:30:49+00:00",
+"last_ok": "2026-12-29T16:30:53+00:00",
 "max_raw": 157,
 "raw": 136
 }
