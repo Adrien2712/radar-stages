@@ -9631,7 +9631,7 @@
 "key": "210774661",
 "level": "B",
 "location": "Shanghai, China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -23946,7 +23946,7 @@
 "key": "210761713",
 "level": "B",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -25616,7 +25616,7 @@
 "key": "210774277",
 "level": "B",
 "location": "Metro Manila, National Capital Region, Philippines",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-31",
 "region": "Autre / NC",
 "seed": true,
@@ -28461,7 +28461,7 @@
 "key": "210774061",
 "level": "B",
 "location": "New York, NY, United States",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-04",
 "region": "New York / US",
 "seed": true,
@@ -34963,7 +34963,7 @@
 "key": "210761734",
 "level": "B",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -44093,7 +44093,7 @@
 "key": "210761731",
 "level": "A",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -51643,7 +51643,7 @@
 "key": "210774659",
 "level": "B",
 "location": "Shanghai, China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-30",
 "region": "Corée / Asie",
 "seed": true,
@@ -78503,7 +78503,7 @@
 "key": "210761711",
 "level": "A",
 "location": "China",
-"missing": 0,
+"missing": 1,
 "posted": "2026-07-06",
 "region": "Autre / NC",
 "seed": true,
@@ -82920,7 +82920,7 @@
 "key": "210774286",
 "level": "B",
 "location": "Metro Manila, National Capital Region, Philippines",
-"missing": 0,
+"missing": 1,
 "posted": "2026-08-31",
 "region": "Autre / NC",
 "seed": true,
@@ -88087,9 +88087,9 @@
 "rows": []
 },
 "last_deep": "2026-12-29T14:30:50+00:00",
-"last_deep_boards": "2026-12-29T09:15:46+00:00",
+"last_deep_boards": "2026-12-29T15:15:40+00:00",
 "last_digest": "2026-12-01",
-"last_full": "2026-12-29T15:01:00+00:00",
+"last_full": "2026-12-29T15:15:40+00:00",
 "last_workday": "2026-12-29T14:30:50+00:00",
 "pages": {
 "https://careers.bankofamerica.com/en-us/students": {
@@ -88410,6 +88410,16 @@
 "🔗 Nouveau lien : International internship program (V.I.E)",
 "🔗 Nouveau lien : Graduate programmes"
 ],
+"at": "2026-12-29T15:15:40+00:00",
+"removed": []
+},
+{
+"added": [
+"🔗 Nouveau lien : Students & Graduates",
+"🔗 Nouveau lien : Internships",
+"🔗 Nouveau lien : International internship program (V.I.E)",
+"🔗 Nouveau lien : Graduate programmes"
+],
 "at": "2026-12-29T15:01:00+00:00",
 "removed": []
 },
@@ -88472,19 +88482,9 @@
 ],
 "at": "2026-12-10T04:45:35+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Students & Graduates",
-"🔗 Nouveau lien : Internships",
-"🔗 Nouveau lien : International internship program (V.I.E)",
-"🔗 Nouveau lien : Graduate programmes"
-],
-"at": "2026-12-10T02:30:54+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-29T15:01:00+00:00",
+"last_change": "2026-12-29T15:15:40+00:00",
 "lines": [
 "Nathalie , Director of Learning and & Junior Recruitment",
 "“We don’t necessarily recruit you for a specific position, but instead for what you’re going to become and do. In three years, another profession will potentially open up you.”",
@@ -88497,11 +88497,11 @@
 "of our interns, work-study or V.I.E employees recommend us"
 ],
 "links": {
-"https://careers.societegenerale.com/index%2Ephp/en/internships-trainee-programs": "Internships",
-"https://careers.societegenerale.com/index%2Ephp/en/students-graduates": "Students & Graduates",
-"https://careers.societegenerale.com/index%2Ephp/en/students-graduates/graduate-programmes": "Graduate programmes",
-"https://careers.societegenerale.com/index%2Ephp/en/tips-candidates": "Tips for job seekers",
-"https://careers.societegenerale.com/index%2Ephp/en/vie": "International internship program (V.I.E)"
+"https://careers.societegenerale.com/en/internships-trainee-programs": "Internships",
+"https://careers.societegenerale.com/en/students-graduates": "Students & Graduates",
+"https://careers.societegenerale.com/en/students-graduates/graduate-programmes": "Graduate programmes",
+"https://careers.societegenerale.com/en/tips-candidates": "Tips for job seekers",
+"https://careers.societegenerale.com/en/vie": "International internship program (V.I.E)"
 },
 "since": "2026-10-09T14:00:25+00:00",
 "status": ""
@@ -88844,11 +88844,35 @@
 "status": ""
 },
 "https://www.ardian.com/join-us": {
-"ats": [],
-"error": "URLError: <urlopen error timed out>",
-"fails": 1,
+"ats": [
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Fund-Finance-Secondaries---Primaries-Intern----starting-now---Frankfurt--M-F-_JR1002232",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Real-Estate-Private-Equity-Intern---November-2026---Q1-2027----Frankfurt--M-F-_JR1002217",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Frankfurt/Secondaries---Primaries-Intern---April-2027---Frankfurt--M-F-_JR1002221",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Luxembourg/Compliance-Analyst-Intern---July-2027---Luxembourg--M-F-_JR1002297",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Buyout-Intern---December-2026I-Milan--M-F-_JR1002317",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Milan/Infrastructure-Intern-January-2027-Milan--M-F-_JR1002358",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/JR1002386-Secondaries---Primaries-Intern---June-2027-I-Montreal_JR1002392",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---January-2026-I-Montreal_JR1002253",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Corporate-Finance-Intern_JR1002367",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Paris/Fund-Finance-Co-Investment-Apprentice---Septembre-2026---Paris--M-F-_JR1001819",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Data-Scientist-Analyst---Secondaries---Primaries_JR1001889",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2027---SF_JR1001962",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Santiago-Chile/Infrastructure-Intern---November-2026---CHL_JR1002281",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Tokyo/Compliance-Manager---Tokyo--Japan--M-F-_JR1002289-1",
+"https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login"
+],
+"error": null,
+"fails": 0,
 "highlights": [],
 "history": [
+{
+"added": [
+"🔗 Nouveau lien : Secondaries & Primaries Intern - Summer 2027 | SF"
+],
+"at": "2026-12-29T15:15:40+00:00",
+"removed": []
+},
 {
 "added": [
 "🔗 Nouveau lien : Secondaries & Primaries Intern – September 2026 I NYC",
@@ -88907,17 +88931,9 @@
 ],
 "at": "2026-12-28T10:01:01+00:00",
 "removed": []
-},
-{
-"added": [
-"🔗 Nouveau lien : Secondaries & Primaries Intern – Summer 2027 I NYC",
-"🔗 Nouveau lien : Secondaries & Primaries Intern – September 2026 I Montreal"
-],
-"at": "2026-12-28T07:15:35+00:00",
-"removed": []
 }
 ],
-"last_change": "2026-12-29T13:45:38+00:00",
+"last_change": "2026-12-29T15:15:40+00:00",
 "lines": [
 "Follow Ardian Jobs & Internships",
 "Manage or create my candidate space",
@@ -88928,11 +88944,9 @@
 "links": {
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/JR1002386-Secondaries---Primaries-Intern---June-2027-I-Montreal_JR1002392": "JR1002386 Secondaries & Primaries Intern – June 2027 I Montreal",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---January-2026-I-Montreal_JR1002253": "Secondaries & Primaries Intern – January 2026 I Montreal",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Montreal/Secondaries---Primaries-Intern---September-2026-I-Montreal_JR1002213": "Secondaries & Primaries Intern – September 2026 I Montreal",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Corporate-Finance-Intern_JR1002367": "Corporate Finance Intern - January 2027 | NYC",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---September-2026-I-NYC_JR1001891": "Secondaries & Primaries Intern – September 2026 I NYC",
-"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2027-I-New-York_JR1001760": "Secondaries & Primaries Intern – Summer 2027 I NYC",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/New-York/Secondaries---Primaries-Intern---Summer-2028-I-NYC_JR1002267": "Secondaries & Primaries Intern – Summer 2028 I NYC",
+"https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/San-Francisco/Secondaries---Primaries-Intern---Summer-2027---SF_JR1001962": "Secondaries & Primaries Intern - Summer 2027 | SF",
 "https://ardian.wd103.myworkdayjobs.com/ArdianCareers/job/Santiago-Chile/Infrastructure-Intern---November-2026---CHL_JR1002281": "Infrastructure Intern - November 2026 | CHL",
 "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/login": "My Candidate Space",
 "https://www.ardian.com/expertise": "Discover",
@@ -89957,7 +89971,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 23,
 "raw": 10
 },
@@ -89999,7 +90013,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -90019,7 +90033,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-21T15:01:10+00:00"
@@ -90028,7 +90042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -90071,7 +90085,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 5,
 "raw": 4
 },
@@ -90091,7 +90105,7 @@
 "error": "HTTPError: HTTP Error 404: Not Found",
 "ever_ok": true,
 "fail_since": "2026-12-19T17:01:02+00:00",
-"fails": 946,
+"fails": 947,
 "last_ok": "2026-12-19T16:45:36+00:00",
 "max_raw": 2,
 "raw": 0,
@@ -90130,7 +90144,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 28,
 "raw": 19
 },
@@ -90138,7 +90152,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 125,
 "raw": 27
 },
@@ -90157,7 +90171,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 270,
 "raw": 190
 },
@@ -90186,7 +90200,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 39,
 "raw": 12
 },
@@ -90255,7 +90269,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90286,7 +90300,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90294,9 +90308,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 3093,
-"raw": 2776
+"raw": 2773
 },
 "Citi#workday#citi.wd5/2": {
 "cooldown_until": "2026-12-29T14:48:17+00:00",
@@ -90313,7 +90327,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 5,
 "raw": 2
 },
@@ -90321,7 +90335,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 2,
 "raw": 2
 },
@@ -90329,7 +90343,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -90338,7 +90352,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90346,7 +90360,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 741,
 "raw": 717
 },
@@ -90354,7 +90368,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 577,
 "raw": 513
 },
@@ -90372,7 +90386,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 11,
 "raw": 3
 },
@@ -90380,7 +90394,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -90388,7 +90402,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 66,
 "raw": 64
 },
@@ -90396,7 +90410,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 29,
 "raw": 25
 },
@@ -90404,7 +90418,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 126,
 "raw": 56
 },
@@ -90412,7 +90426,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -90430,7 +90444,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 150,
 "raw": 80
 },
@@ -90438,7 +90452,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 16,
 "raw": 13
 },
@@ -90446,7 +90460,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 236,
 "raw": 143
 },
@@ -90463,7 +90477,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 62,
 "raw": 52
 },
@@ -90494,7 +90508,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-22T21:01:04+00:00"
@@ -90558,7 +90572,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -90577,7 +90591,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -90596,7 +90610,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 5000,
 "raw": 1254,
 "raw_deep": 5000
@@ -90605,7 +90619,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -90613,7 +90627,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 84,
 "raw": 38
 },
@@ -90621,7 +90635,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 19,
 "raw": 12
 },
@@ -90629,7 +90643,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 214,
 "raw": 214
 },
@@ -90637,7 +90651,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 9,
 "raw": 4
 },
@@ -90677,7 +90691,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 54,
 "raw": 35,
 "raw_deep": 35
@@ -90686,7 +90700,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 85,
 "raw": 32,
 "raw_deep": 32
@@ -90695,7 +90709,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 137,
 "raw": 67,
 "raw_deep": 67
@@ -90704,7 +90718,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 137,
 "raw": 67,
 "raw_deep": 67
@@ -90713,7 +90727,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 43,
 "raw": 36
 },
@@ -90721,7 +90735,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 3,
 "raw": 1
 },
@@ -90740,7 +90754,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 122,
 "raw": 122
 },
@@ -90758,7 +90772,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 6,
 "raw": 6
 },
@@ -90777,7 +90791,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 37,
 "raw": 12
 },
@@ -90795,7 +90809,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 138,
 "raw": 57
 },
@@ -90827,7 +90841,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 37,
 "raw": 9
 },
@@ -90835,7 +90849,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -90843,7 +90857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 7,
 "raw": 4
 },
@@ -90875,7 +90889,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -90905,7 +90919,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 3,
 "raw": 2
 },
@@ -90913,7 +90927,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 15,
 "raw": 2
 },
@@ -90932,7 +90946,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -90971,7 +90985,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 3,
 "raw": 3,
 "raw_deep": 3
@@ -91008,7 +91022,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 2,
 "raw": 1
 },
@@ -91028,7 +91042,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 33,
 "raw": 19
 },
@@ -91058,7 +91072,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -91078,7 +91092,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 4,
 "raw": 3
 },
@@ -91086,7 +91100,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -91094,7 +91108,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 20,
 "raw": 20
 },
@@ -91102,7 +91116,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 67,
 "raw": 62
 },
@@ -91110,7 +91124,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 126,
 "raw": 118
 },
@@ -91128,7 +91142,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -91147,7 +91161,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -91187,7 +91201,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 39,
 "raw": 35
 },
@@ -91204,7 +91218,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 5,
 "raw": 5
 },
@@ -91212,7 +91226,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 0,
 "raw": 0
 },
@@ -91230,7 +91244,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 60,
 "raw": 53
 },
@@ -91238,7 +91252,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2026-12-29T15:01:00+00:00",
+"last_ok": "2026-12-29T15:15:40+00:00",
 "max_raw": 1662,
 "raw": 1657
 },
