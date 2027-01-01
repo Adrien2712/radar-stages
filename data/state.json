@@ -91184,7 +91184,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-21T15:01:10+00:00"
@@ -91193,7 +91193,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 1,
 "raw": 0,
 "zero_since": "2026-10-09T16:56:31+00:00"
@@ -91291,7 +91291,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 35,
 "raw": 35
 },
@@ -91299,7 +91299,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 125,
 "raw": 43
 },
@@ -91318,9 +91318,9 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 270,
-"raw": 182
+"raw": 172
 },
 "Barclays#workday#barclays.wd3/External_Career_Site_Barclays": {
 "cooldown_until": "2027-01-01T20:51:13+00:00",
@@ -91441,7 +91441,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 1,
 "raw": 1
 },
@@ -91449,7 +91449,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 3093,
 "raw": 2668
 },
@@ -91484,7 +91484,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 100,
 "raw": 0,
 "zero_since": "2026-12-18T16:15:38+00:00"
@@ -91509,7 +91509,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 577,
 "raw": 508
 },
@@ -91535,7 +91535,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 22,
 "raw": 22
 },
@@ -91556,11 +91556,11 @@
 "raw": 25
 },
 "Evercore#oleeo#evercore": {
-"cooldown_until": "2027-01-01T18:46:16+00:00",
+"cooldown_until": "2027-01-01T19:44:27+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2027-01-01T17:00:57+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2027-01-01T16:45:33+00:00",
 "max_raw": 126,
 "raw": 53
@@ -91569,7 +91569,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 9,
 "raw": 0,
 "zero_since": "2026-12-07T09:45:35+00:00"
@@ -91597,7 +91597,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 16,
 "raw": 13
 },
@@ -91605,7 +91605,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 236,
 "raw": 210
 },
@@ -91651,7 +91651,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 2,
 "raw": 0,
 "zero_since": "2026-12-22T21:01:04+00:00"
@@ -91751,7 +91751,8 @@
 "last_ok": "2027-01-01T18:45:32+00:00",
 "max_raw": 5000,
 "raw": 1243,
-"raw_deep": 5000
+"raw_deep": 5000,
+"suspect": 1
 },
 "JMI Equity#lever#jmi": {
 "error": null,
@@ -91762,11 +91763,11 @@
 "raw": 1
 },
 "Jefferies#oleeo#jefferies": {
-"cooldown_until": "2027-01-01T18:46:16+00:00",
+"cooldown_until": "2027-01-01T19:44:27+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2027-01-01T17:00:57+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2027-01-01T16:45:33+00:00",
 "max_raw": 84,
 "raw": 34
@@ -91775,7 +91776,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 19,
 "raw": 12
 },
@@ -91829,7 +91830,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 54,
 "raw": 33,
 "raw_deep": 33
@@ -91838,7 +91839,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 85,
 "raw": 28,
 "raw_deep": 28
@@ -91847,7 +91848,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 137,
 "raw": 61,
 "raw_deep": 61
@@ -91856,7 +91857,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 137,
 "raw": 61,
 "raw_deep": 61
@@ -91865,7 +91866,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 43,
 "raw": 36
 },
@@ -91924,11 +91925,11 @@
 "raw": 106
 },
 "Moelis & Company#oleeo#moelis-careers": {
-"cooldown_until": "2027-01-01T18:46:16+00:00",
+"cooldown_until": "2027-01-01T19:44:27+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2027-01-01T17:00:57+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2027-01-01T16:45:33+00:00",
 "max_raw": 37,
 "raw": 11
@@ -91947,7 +91948,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 138,
 "raw": 70
 },
@@ -92023,7 +92024,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 10,
 "raw": 6
 },
@@ -92056,11 +92057,11 @@
 "raw": 2
 },
 "Perella Weinberg Partners#oleeo#pwpcareers": {
-"cooldown_until": "2027-01-01T18:46:16+00:00",
+"cooldown_until": "2027-01-01T19:44:27+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2027-01-01T17:00:57+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2027-01-01T16:45:33+00:00",
 "max_raw": 15,
 "raw": 2
@@ -92078,7 +92079,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 9,
 "raw": 8
 },
@@ -92168,11 +92169,11 @@
 "raw_deep": 6
 },
 "Rothschild & Co#oleeo#rothschildandco": {
-"cooldown_until": "2027-01-01T18:46:16+00:00",
+"cooldown_until": "2027-01-01T19:44:27+00:00",
 "error": "ValueError: vérification anti-robot Oleeo (réessai au prochain scan)",
 "ever_ok": true,
 "fail_since": "2027-01-01T17:00:57+00:00",
-"fails": 2,
+"fails": 3,
 "last_ok": "2027-01-01T16:45:33+00:00",
 "max_raw": 33,
 "raw": 15
@@ -92289,7 +92290,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 21,
 "raw": 8
 },
@@ -92344,7 +92345,7 @@
 "error": null,
 "ever_ok": true,
 "fails": 0,
-"last_ok": "2027-01-01T18:45:32+00:00",
+"last_ok": "2027-01-01T18:59:14+00:00",
 "max_raw": 5,
 "raw": 5
 },
